@@ -1,0 +1,2062 @@
+1	import {
+2	  d as le,
+3	  C as oe,
+4	  D as P,
+5	  l as y,
+6	  E as fe,
+7	  r as we,
+8	  o as g,
+9	  b as te,
+10	  x as N,
+11	  n as e,
+12	  t as a,
+13	  p as n,
+14	  y as d,
+15	  s as V,
+16	  aw as ye,
+17	  v as ne,
+18	  c as w,
+19	  ak as De,
+20	  af as ve,
+21	  ah as pe,
+22	  ai as he,
+23	  _ as de,
+24	  F as ie,
+25	  L as ke,
+26	  az as Ve,
+27	  aE as $e,
+28	  aD as Ce,
+29	  V as xe,
+30	  aF as Se,
+31	} from "./index-87b322fb.js";
+32	import { T as Ee } from "./TablePagination-44cde2b3.js";
+33	import { C as Pe } from "./ConfirmDeleteManagerDialog-f85a9397.js";
+34	import { n as Q } from "./toast-eeae9b3d.js";
+35	import { r as z, i as Y } from "./validators-b14f90e1.js";
+36	import { V as Te } from "./VForm-4c39e3d1.js";
+37	import { a as Z } from "./VTextField-0a25674a.js";
+38	import { V as ee } from "./VTextarea-cda6f7d5.js";
+39	import { V as me } from "./VDialog-d06e9945.js";
+40	import { d as ge } from "./newLogo-d59a1fc9.js";
+41	import { d as Me } from "./devicesStore-62b44b52.js";
+42	import { V as Ue } from "./VDataTableServer-bf515997.js";
+43	import "./form-55668c50.js";
+44	import "./VSelect-5d63176b.js";
+45	import "./VList-28c6a7e3.js";
+46	import "./createSimpleFunctional-44052aae.js";
+47	import "./VAvatar-cdc35700.js";
+48	import "./VDivider-24bd21fc.js";
+49	import "./VCheckboxBtn-acc29163.js";
+50	import "./VSelectionControl-38cab5ae.js";
+51	import "./VChip-8bb2e18a.js";
+52	import "./filter-c67effdc.js";
+53	const K = (M) => (pe("data-v-27214b75"), (M = M()), he(), M),
+54	  Be = ["dir"],
+55	  Ae = { class: "ds-dialog__header" },
+56	  Ie = { class: "ds-dialog__title" },
+57	  Le = ["aria-label"],
+58	  Ne = K(() =>
+59	    e(
+60	      "svg",
+61	      {
+62	        width: "14",
+63	        height: "14",
+64	        viewBox: "0 0 14 14",
+65	        fill: "none",
+66	        xmlns: "http://www.w3.org/2000/svg",
+67	      },
+68	      [
+69	        e("path", {
+70	          d: "M10.5 3.5L3.5 10.5M3.5 3.5L10.5 10.5",
+71	          stroke: "currentColor",
+72	          "stroke-width": "1.4",
+73	          "stroke-linecap": "round",
+74	          "stroke-linejoin": "round",
+75	        }),
+76	      ],
+77	      -1,
+78	    ),
+79	  ),
+80	  Fe = [Ne],
+81	  je = { class: "ds-dialog__body" },
+82	  We = { class: "ds-field" },
+83	  Oe = { class: "ds-label" },
+84	  Re = { key: 0, class: "device-modal__upload-preview" },
+85	  He = ["src"],
+86	  ze = { class: "device-modal__upload-info" },
+87	  Ge = { class: "device-modal__upload-change" },
+88	  Je = K(() => e("span", { class: "ds-upload__hint" }, "PNG, JPG حتى 2MB", -1)),
+89	  qe = K(() =>
+90	    e(
+91	      "svg",
+92	      {
+93	        xmlns: "http://www.w3.org/2000/svg",
+94	        width: "14",
+95	        height: "14",
+96	        viewBox: "0 0 14 14",
+97	        fill: "none",
+98	      },
+99	      [
+100	        e("path", {
+101	          d: "M10.5 3.5L3.5 10.5M3.5 3.5L10.5 10.5",
+102	          stroke: "currentColor",
+103	          "stroke-width": "1.2",
+104	          "stroke-linecap": "round",
+105	          "stroke-linejoin": "round",
+106	        }),
+107	      ],
+108	      -1,
+109	    ),
+110	  ),
+111	  Qe = [qe],
+112	  Ke = { key: 1, class: "device-modal__upload-placeholder" },
+113	  Xe = K(() =>
+114	    e(
+115	      "div",
+116	      { class: "ds-upload__icon" },
+117	      [
+118	        e(
+119	          "svg",
+120	          {
+121	            xmlns: "http://www.w3.org/2000/svg",
+122	            width: "28",
+123	            height: "28",
+124	            viewBox: "0 0 24 24",
+125	            fill: "none",
+126	            stroke: "currentColor",
+127	            "stroke-width": "1.5",
+128	            "stroke-linecap": "round",
+129	            "stroke-linejoin": "round",
+130	          },
+131	          [
+132	            e("rect", { x: "3", y: "3", width: "18", height: "18", rx: "3" }),
+133	            e("circle", { cx: "8.5", cy: "8.5", r: "1.5" }),
+134	            e("path", { d: "m21 15-5-5L5 21" }),
+135	          ],
+136	        ),
+137	      ],
+138	      -1,
+139	    ),
+140	  ),
+141	  Ye = { class: "ds-upload__hint" },
+142	  Ze = { key: 0, class: "ds-error" },
+143	  et = { class: "ds-row" },
+144	  tt = { class: "ds-field" },
+145	  st = { class: "ds-label" },
+146	  at = { key: 0, class: "ds-error" },
+147	  it = { class: "ds-field" },
+148	  lt = { class: "ds-label" },
+149	  ot = { key: 0, class: "ds-error" },
+150	  nt = { class: "ds-row" },
+151	  dt = { class: "ds-field" },
+152	  rt = { class: "ds-label" },
+153	  ct = { key: 0, class: "ds-error" },
+154	  ut = { class: "ds-field" },
+155	  _t = { class: "ds-label" },
+156	  vt = { key: 0, class: "ds-error" },
+157	  pt = { class: "ds-row" },
+158	  ht = { class: "ds-field" },
+159	  mt = { class: "ds-label" },
+160	  gt = { class: "ds-field" },
+161	  bt = { class: "ds-label" },
+162	  ft = { class: "ds-field" },
+163	  wt = { class: "ds-label" },
+164	  yt = { class: "ds-editor", dir: "rtl" },
+165	  Dt = { key: 0, class: "ds-error" },
+166	  kt = { class: "ds-field" },
+167	  Vt = { class: "ds-label" },
+168	  $t = { class: "ds-editor", dir: "ltr" },
+169	  Ct = { key: 0, class: "ds-error" },
+170	  xt = { class: "ds-row" },
+171	  St = { class: "ds-field" },
+172	  Et = { class: "ds-label" },
+173	  Pt = { class: "ds-field" },
+174	  Tt = { class: "ds-label" },
+175	  Mt = { class: "ds-toggle-row" },
+176	  Ut = { class: "device-modal__switch-label", for: "device-active-switch" },
+177	  Bt = { class: "device-modal__switch" },
+178	  At = ["checked"],
+179	  It = K(() => e("span", { class: "device-modal__slider" }, null, -1)),
+180	  Lt = { class: "ds-dialog__footer" },
+181	  Nt = ["disabled"],
+182	  Ft = ["disabled"],
+183	  jt = le({
+184	    __name: "DeviceAddEditDialog",
+185	    props: {
+186	      isDialogVisible: { type: Boolean, required: !0 },
+187	      deviceData: { type: [Object, null], required: !1, default: null },
+188	    },
+189	    emits: ["update:isDialogVisible", "success"],
+190	    setup(M, { emit: x }) {
+191	      const m = M,
+192	        { t: l, locale: G } = oe(),
+193	        I = P(() => {
+194	          var h;
+195	          return !!((h = m.deviceData) != null && h.id);
+196	        }),
+197	        b = y(!1),
+198	        F = y(),
+199	        T = y(),
+200	        o = y({
+201	          id: null,
+202	          slug: "",
+203	          title_ar: "",
+204	          title_en: "",
+205	          label_ar: "",
+206	          label_en: "",
+207	          short_description_ar: "",
+208	          short_description_en: "",
+209	          description_ar: "",
+210	          description_en: "",
+211	          content_ar: "",
+212	          content_en: "",
+213	          is_active: 1,
+214	        }),
+215	        f = y(null),
+216	        $ = y(""),
+217	        E = y(!1),
+218	        p = y({}),
+219	        U = y({
+220	          debug: "warn",
+221	          placeholder: "Type description...",
+222	          readOnly: !1,
+223	          theme: "snow",
+224	        }),
+225	        B = (h) => {
+226	          ((o.value.description_ar = h),
+227	            Y(h) || delete p.value["description.ar"]);
+228	        },
+229	        L = (h) => {
+230	          ((o.value.description_en = h),
+231	            Y(h) || delete p.value["description.en"]);
+232	        },
+233	        j = () => {
+234	          const h = l("field_required");
+235	          return (
+236	            Y(o.value.description_ar)
+237	              ? (p.value["description.ar"] = h)
+238	              : delete p.value["description.ar"],
+239	            Y(o.value.description_en)
+240	              ? (p.value["description.en"] = h)
+241	              : delete p.value["description.en"],
+242	            !p.value["description.ar"] && !p.value["description.en"]
+243	          );
+244	        },
+245	        W = () => {
+246	          ((o.value = {
+247	            id: null,
+248	            slug: "",
+249	            title_ar: "",
+250	            title_en: "",
+251	            label_ar: "",
+252	            label_en: "",
+253	            short_description_ar: "",
+254	            short_description_en: "",
+255	            description_ar: "",
+256	            description_en: "",
+257	            content_ar: "",
+258	            content_en: "",
+259	            is_active: 1,
+260	          }),
+261	            (f.value = null),
+262	            ($.value = ""),
+263	            (E.value = !1),
+264	            (p.value = {}),
+265	            T.value && (T.value.value = ""));
+266	        },
+267	        s = (h, c) => {
+268	          if (!h) return "";
+269	          let u = h;
+270	          if (typeof h == "string") {
+271	            const t = h.trim();
+272	            if (
+273	              (t.startsWith("{") && t.endsWith("}")) ||
+274	              (t.startsWith("[") && t.endsWith("]"))
+275	            )
+276	              try {
+277	                u = JSON.parse(t);
+278	              } catch {
+279	                return c === "ar" ? h : "";
+280	              }
+281	            else return c === "ar" ? h : "";
+282	          }
+283	          return u && typeof u == "object"
+284	            ? u[c] ||
+285	                (c === "ar" ? u.ar || Object.values(u)[0] || "" : u.en || "")
+286	            : c === "ar"
+287	              ? String(u || "")
+288	              : "";
+289	        },
+290	        r = (h) => {
+291	          const c = h.translation || {},
+292	            u = (t, v) => {
+293	              if (c[t] && typeof c[t] == "object" && c[t][v] != null)
+294	                return String(c[t][v]);
+295	              if (c[t] && typeof c[t] == "string") {
+296	                const i = s(c[t], v);
+297	                if (i) return i;
+298	              }
+299	              return h[t] != null ? s(h[t], v) : "";
+300	            };
+301	          ((o.value = {
+302	            id: h.id || null,
+303	            slug: h.slug || "",
+304	            title_ar: u("title", "ar") || u("label", "ar"),
+305	            title_en: u("title", "en") || u("label", "en"),
+306	            label_ar: u("label", "ar"),
+307	            label_en: u("label", "en"),
+308	            short_description_ar: u("short_description", "ar"),
+309	            short_description_en: u("short_description", "en"),
+310	            description_ar: u("description", "ar"),
+311	            description_en: u("description", "en"),
+312	            content_ar: u("content", "ar"),
+313	            content_en: u("content", "en"),
+314	            is_active: h.is_active != null ? Number(h.is_active) : 1,
+315	          }),
+316	            (f.value = null),
+317	            ($.value = h.device_image || h.image || ""),
+318	            (E.value = !1),
+319	            (p.value = {}));
+320	        };
+321	      fe(
+322	        () => m.isDialogVisible,
+323	        (h) => {
+324	          h && m.deviceData ? r(m.deviceData) : W();
+325	        },
+326	        { immediate: !0 },
+327	      );
+328	      const _ = () => {
+329	          x("update:isDialogVisible", !1);
+330	        },
+331	        C = () => {
+332	          var h;
+333	          (h = T.value) == null || h.click();
+334	        },
+335	        A = (h) => {
+336	          var t;
+337	          const u = (t = h.target.files) == null ? void 0 : t[0];
+338	          if (u) {
+339	            if (u.size > 5 * 1024 * 1024) {
+340	              Q(
+341	                l("image_allowed_size", "حجم الصورة لا يتجاوز 5 ميجابايت"),
+342	                "error",
+343	              );
+344	              return;
+345	            }
+346	            if (!u.type.startsWith("image/")) {
+347	              Q(
+348	                l("image_type_error", "يرجى اختيار صورة صحيحة PNG, JPG"),
+349	                "error",
+350	              );
+351	              return;
+352	            }
+353	            ((f.value = u),
+354	              ($.value = URL.createObjectURL(u)),
+355	              (E.value = !0),
+356	              delete p.value.image);
+357	          }
+358	        },
+359	        O = (h) => {
+360	          (h.stopPropagation(),
+361	            (f.value = null),
+362	            ($.value = ""),
+363	            (E.value = !0),
+364	            T.value && (T.value.value = ""));
+365	        },
+366	        ae = async () => {
+367	          var v, i, D, k, R, H, S, re, ce, ue;
+368	          const h = j(),
+369	            c = await ((v = F.value) == null ? void 0 : v.validate());
+370	          if (!(c != null && c.valid) || !h) return;
+371	          b.value = !0;
+372	          const u = new FormData();
+373	          (E.value && f.value && u.append("device_image", f.value),
+374	            u.append("is_active", String(o.value.is_active)),
+375	            u.append("title[ar]", o.value.title_ar.trim()),
+376	            u.append("title[en]", o.value.title_en.trim()),
+377	            u.append("label[ar]", (o.value.label_ar || "").trim()),
+378	            u.append("label[en]", (o.value.label_en || "").trim()),
+379	            u.append(
+380	              "short_description[ar]",
+381	              (o.value.short_description_ar || "").trim(),
+382	            ),
+383	            u.append(
+384	              "short_description[en]",
+385	              (o.value.short_description_en || "").trim(),
+386	            ),
+387	            u.append("description[ar]", (o.value.description_ar || "").trim()),
+388	            u.append("description[en]", (o.value.description_en || "").trim()),
+389	            u.append("content[ar]", (o.value.content_ar || "").trim()),
+390	            u.append("content[en]", (o.value.content_en || "").trim()));
+391	          const t =
+392	            o.value.slug || o.value.title_en.trim() || String(o.value.id || "");
+393	          u.append("slug", t);
+394	          try {
+395	            if (I.value && (i = m.deviceData) != null && i.id) {
+396	              const J = m.deviceData.slug || m.deviceData.id;
+397	              u.append("_method", "patch");
+398	              const q = await ve.post(`/devices/devices/${J}`, u);
+399	              Q(
+400	                ((D = q.data) == null ? void 0 : D.message) ||
+401	                  l("success", "تم الحفظ بنجاح"),
+402	                ((k = q.data) == null ? void 0 : k.status) || "success",
+403	              );
+404	            } else {
+405	              const J = await ve.post("/devices/devices", u);
+406	              Q(
+407	                ((R = J.data) == null ? void 0 : R.message) ||
+408	                  l("success", "تمت الإضافة بنجاح"),
+409	                ((H = J.data) == null ? void 0 : H.status) || "success",
+410	              );
+411	            }
+412	            (x("update:isDialogVisible", !1), x("success"));
+413	          } catch (J) {
+414	            const q =
+415	                ((re = (S = J.response) == null ? void 0 : S.data) == null
+416	                  ? void 0
+417	                  : re.body) || {},
+418	              be =
+419	                ((ue = (ce = J.response) == null ? void 0 : ce.data) == null
+420	                  ? void 0
+421	                  : ue.message) || l("something_went_wrong", "حدث خطأ ما");
+422	            (Q(be, "error"),
+423	              typeof q == "object" &&
+424	                Object.entries(q).forEach(([_e, X]) => {
+425	                  Array.isArray(X)
+426	                    ? (p.value[_e] = X[0])
+427	                    : typeof X == "string" && (p.value[_e] = X);
+428	                }));
+429	          } finally {
+430	            b.value = !1;
+431	          }
+432	        };
+433	      return (h, c) => {
+434	        const u = we("QuillEditor");
+435	        return (
+436	          g(),
+437	          te(
+438	            me,
+439	            {
+440	              "model-value": m.isDialogVisible,
+441	              width: "784",
+442	              persistent: "",
+443	              "scroll-strategy": "none",
+444	              "onUpdate:modelValue":
+445	                c[13] || (c[13] = (t) => x("update:isDialogVisible", t)),
+446	            },
+447	            {
+448	              default: N(() => [
+449	                e(
+450	                  "div",
+451	                  { class: "ds-dialog", dir: a(G) === "ar" ? "rtl" : "ltr" },
+452	                  [
+453	                    n(" Header (Node 1:32567 / 35:382: height 53.5px) "),
+454	                    e("div", Ae, [
+455	                      e(
+456	                        "h3",
+457	                        Ie,
+458	                        d(
+459	                          I.value
+460	                            ? a(l)("edit_device", "تعديل جهاز")
+461	                            : a(l)("add_device", "إضافة جهاز"),
+462	                        ),
+463	                        1,
+464	                      ),
+465	                      n(" Close X Button "),
+466	                      e(
+467	                        "button",
+468	                        {
+469	                          type: "button",
+470	                          class: "ds-dialog__close",
+471	                          "aria-label": a(l)("close"),
+472	                          onClick: _,
+473	                        },
+474	                        Fe,
+475	                        8,
+476	                        Le,
+477	                      ),
+478	                    ]),
+479	                    n(" Body (Node 1:32573 / 35:388) "),
+480	                    V(
+481	                      a(Te),
+482	                      {
+483	                        ref_key: "refForm",
+484	                        ref: F,
+485	                        class: "ds-dialog__form",
+486	                        onSubmit: ye(ae, ["prevent"]),
+487	                      },
+488	                      {
+489	                        default: N(() => [
+490	                          e("div", je, [
+491	                            n(" Field 1: ImageUploadField (صورة الجهاز) "),
+492	                            e("div", We, [
+493	                              e(
+494	                                "label",
+495	                                Oe,
+496	                                d(a(l)("device_image", "صورة الجهاز")),
+497	                                1,
+498	                              ),
+499	                              e(
+500	                                "div",
+501	                                {
+502	                                  class: ne([
+503	                                    "ds-upload device-modal__upload",
+504	                                    { "has-image": !!$.value },
+505	                                  ]),
+506	                                  onClick: C,
+507	                                },
+508	                                [
+509	                                  e(
+510	                                    "input",
+511	                                    {
+512	                                      ref_key: "fileInput",
+513	                                      ref: T,
+514	                                      type: "file",
+515	                                      accept:
+516	                                        "image/png, image/jpeg, image/jpg, image/webp",
+517	                                      class: "d-none",
+518	                                      onChange: A,
+519	                                    },
+520	                                    null,
+521	                                    544,
+522	                                  ),
+523	                                  $.value
+524	                                    ? (g(),
+525	                                      w("div", Re, [
+526	                                        e(
+527	                                          "img",
+528	                                          {
+529	                                            src: $.value,
+530	                                            alt: "preview",
+531	                                            class: "device-modal__upload-thumb",
+532	                                          },
+533	                                          null,
+534	                                          8,
+535	                                          He,
+536	                                        ),
+537	                                        e("div", ze, [
+538	                                          e(
+539	                                            "span",
+540	                                            Ge,
+541	                                            d(
+542	                                              a(l)(
+543	                                                "click_to_change_image",
+544	                                                "اضغط لتغيير الصورة",
+545	                                              ),
+546	                                            ),
+547	                                            1,
+548	                                          ),
+549	                                          Je,
+550	                                        ]),
+551	                                        e(
+552	                                          "button",
+553	                                          {
+554	                                            type: "button",
+555	                                            class:
+556	                                              "device-modal__upload-remove",
+557	                                            onClick: O,
+558	                                          },
+559	                                          Qe,
+560	                                        ),
+561	                                      ]))
+562	                                    : (g(),
+563	                                      w("div", Ke, [
+564	                                        Xe,
+565	                                        e(
+566	                                          "p",
+567	                                          Ye,
+568	                                          d(
+569	                                            a(l)(
+570	                                              "upload_device_image_hint",
+571	                                              "اضغط لرفع صورة — PNG, JPG حتى 2MB",
+572	                                            ),
+573	                                          ),
+574	                                          1,
+575	                                        ),
+576	                                      ])),
+577	                                ],
+578	                                2,
+579	                              ),
+580	                              p.value.image
+581	                                ? (g(), w("span", Ze, d(p.value.image), 1))
+582	                                : n("v-if", !0),
+583	                            ]),
+584	                            n(" Row 1: التسمية (عربي) + Naming (English) "),
+585	                            e("div", et, [
+586	                              e("div", tt, [
+587	                                e(
+588	                                  "label",
+589	                                  st,
+590	                                  d(a(l)("title_ar", "العنوان (عربي)")),
+591	                                  1,
+592	                                ),
+593	                                V(
+594	                                  Z,
+595	                                  {
+596	                                    modelValue: o.value.title_ar,
+597	                                    "onUpdate:modelValue":
+598	                                      c[0] ||
+599	                                      (c[0] = (t) => (o.value.title_ar = t)),
+600	                                    rules: [a(z)(o.value.title_ar, a(l))],
+601	                                    placeholder: a(l)(
+602	                                      "placeholder_desc",
+603	                                      "مثال: description",
+604	                                    ),
+605	                                    density: "compact",
+606	                                    variant: "outlined",
+607	                                    "hide-details": "auto",
+608	                                  },
+609	                                  null,
+610	                                  8,
+611	                                  ["modelValue", "rules", "placeholder"],
+612	                                ),
+613	                                p.value["title.ar"] || p.value.title_ar
+614	                                  ? (g(),
+615	                                    w(
+616	                                      "span",
+617	                                      at,
+618	                                      d(
+619	                                        p.value["title.ar"] || p.value.title_ar,
+620	                                      ),
+621	                                      1,
+622	                                    ))
+623	                                  : n("v-if", !0),
+624	                              ]),
+625	                              e("div", it, [
+626	                                e(
+627	                                  "label",
+628	                                  lt,
+629	                                  d(a(l)("title_en", "Title (English)")),
+630	                                  1,
+631	                                ),
+632	                                V(
+633	                                  Z,
+634	                                  {
+635	                                    modelValue: o.value.title_en,
+636	                                    "onUpdate:modelValue":
+637	                                      c[1] ||
+638	                                      (c[1] = (t) => (o.value.title_en = t)),
+639	                                    rules: [a(z)(o.value.title_en, a(l))],
+640	                                    placeholder: a(l)(
+641	                                      "placeholder_desc",
+642	                                      "مثال: description",
+643	                                    ),
+644	                                    density: "compact",
+645	                                    variant: "outlined",
+646	                                    "hide-details": "auto",
+647	                                    dir: "ltr",
+648	                                  },
+649	                                  null,
+650	                                  8,
+651	                                  ["modelValue", "rules", "placeholder"],
+652	                                ),
+653	                                p.value["title.en"] || p.value.title_en
+654	                                  ? (g(),
+655	                                    w(
+656	                                      "span",
+657	                                      ot,
+658	                                      d(
+659	                                        p.value["title.en"] || p.value.title_en,
+660	                                      ),
+661	                                      1,
+662	                                    ))
+663	                                  : n("v-if", !0),
+664	                              ]),
+665	                            ]),
+666	                            n(
+667	                              " Label ar/en (separate field, restored from master) ",
+668	                            ),
+669	                            e("div", nt, [
+670	                              e("div", dt, [
+671	                                e(
+672	                                  "label",
+673	                                  rt,
+674	                                  d(a(l)("label_ar", "العنوان الفرعي (عربي)")),
+675	                                  1,
+676	                                ),
+677	                                V(
+678	                                  Z,
+679	                                  {
+680	                                    modelValue: o.value.label_ar,
+681	                                    "onUpdate:modelValue":
+682	                                      c[2] ||
+683	                                      (c[2] = (t) => (o.value.label_ar = t)),
+684	                                    rules: [a(z)(o.value.label_ar, a(l))],
+685	                                    placeholder: a(l)(
+686	                                      "placeholder_desc",
+687	                                      "مثال: description",
+688	                                    ),
+689	                                    density: "compact",
+690	                                    variant: "outlined",
+691	                                    "hide-details": "auto",
+692	                                  },
+693	                                  null,
+694	                                  8,
+695	                                  ["modelValue", "rules", "placeholder"],
+696	                                ),
+697	                                p.value["label.ar"]
+698	                                  ? (g(),
+699	                                    w("span", ct, d(p.value["label.ar"]), 1))
+700	                                  : n("v-if", !0),
+701	                              ]),
+702	                              e("div", ut, [
+703	                                e(
+704	                                  "label",
+705	                                  _t,
+706	                                  d(a(l)("label_en", "Label (English)")),
+707	                                  1,
+708	                                ),
+709	                                V(
+710	                                  Z,
+711	                                  {
+712	                                    modelValue: o.value.label_en,
+713	                                    "onUpdate:modelValue":
+714	                                      c[3] ||
+715	                                      (c[3] = (t) => (o.value.label_en = t)),
+716	                                    rules: [a(z)(o.value.label_en, a(l))],
+717	                                    placeholder: a(l)(
+718	                                      "placeholder_desc",
+719	                                      "مثال: description",
+720	                                    ),
+721	                                    density: "compact",
+722	                                    variant: "outlined",
+723	                                    "hide-details": "auto",
+724	                                    dir: "ltr",
+725	                                  },
+726	                                  null,
+727	                                  8,
+728	                                  ["modelValue", "rules", "placeholder"],
+729	                                ),
+730	                                p.value["label.en"]
+731	                                  ? (g(),
+732	                                    w("span", vt, d(p.value["label.en"]), 1))
+733	                                  : n("v-if", !0),
+734	                              ]),
+735	                            ]),
+736	                            n(
+737	                              " Row 2: وصف مختصر (عربي) + Short description (English) ",
+738	                            ),
+739	                            e("div", pt, [
+740	                              e("div", ht, [
+741	                                e(
+742	                                  "label",
+743	                                  mt,
+744	                                  d(
+745	                                    a(l)(
+746	                                      "short_description_ar",
+747	                                      "وصف مختصر (عربي)",
+748	                                    ),
+749	                                  ),
+750	                                  1,
+751	                                ),
+752	                                V(
+753	                                  ee,
+754	                                  {
+755	                                    modelValue: o.value.short_description_ar,
+756	                                    "onUpdate:modelValue":
+757	                                      c[4] ||
+758	                                      (c[4] = (t) =>
+759	                                        (o.value.short_description_ar = t)),
+760	                                    rows: "2",
+761	                                    rules: [
+762	                                      a(z)(o.value.short_description_ar, a(l)),
+763	                                    ],
+764	                                    placeholder: a(l)(
+765	                                      "placeholder_desc",
+766	                                      "مثال: description",
+767	                                    ),
+768	                                    density: "compact",
+769	                                    variant: "outlined",
+770	                                    "hide-details": "auto",
+771	                                  },
+772	                                  null,
+773	                                  8,
+774	                                  ["modelValue", "rules", "placeholder"],
+775	                                ),
+776	                              ]),
+777	                              e("div", gt, [
+778	                                e(
+779	                                  "label",
+780	                                  bt,
+781	                                  d(
+782	                                    a(l)(
+783	                                      "short_description_en",
+784	                                      "Short description (English)",
+785	                                    ),
+786	                                  ),
+787	                                  1,
+788	                                ),
+789	                                V(
+790	                                  ee,
+791	                                  {
+792	                                    modelValue: o.value.short_description_en,
+793	                                    "onUpdate:modelValue":
+794	                                      c[5] ||
+795	                                      (c[5] = (t) =>
+796	                                        (o.value.short_description_en = t)),
+797	                                    rows: "2",
+798	                                    rules: [
+799	                                      a(z)(o.value.short_description_en, a(l)),
+800	                                    ],
+801	                                    placeholder: a(l)(
+802	                                      "placeholder_desc",
+803	                                      "مثال: description",
+804	                                    ),
+805	                                    density: "compact",
+806	                                    variant: "outlined",
+807	                                    "hide-details": "auto",
+808	                                    dir: "ltr",
+809	                                  },
+810	                                  null,
+811	                                  8,
+812	                                  ["modelValue", "rules", "placeholder"],
+813	                                ),
+814	                              ]),
+815	                            ]),
+816	                            n(
+817	                              " Row 3: الوصف (عربي) - Text Editor (QuillEditor) ",
+818	                            ),
+819	                            e("div", ft, [
+820	                              e(
+821	                                "label",
+822	                                wt,
+823	                                d(a(l)("description_ar", "الوصف (عربي)")),
+824	                                1,
+825	                              ),
+826	                              e("div", yt, [
+827	                                V(
+828	                                  u,
+829	                                  {
+830	                                    content: o.value.description_ar,
+831	                                    "onUpdate:content": [
+832	                                      c[6] ||
+833	                                        (c[6] = (t) =>
+834	                                          (o.value.description_ar = t)),
+835	                                      c[7] || (c[7] = (t) => B(t)),
+836	                                    ],
+837	                                    options: U.value,
+838	                                    toolbar: "full",
+839	                                    dir: "rtl",
+840	                                    "content-type": "html",
+841	                                  },
+842	                                  null,
+843	                                  8,
+844	                                  ["content", "options"],
+845	                                ),
+846	                              ]),
+847	                              p.value["description.ar"]
+848	                                ? (g(),
+849	                                  w(
+850	                                    "span",
+851	                                    Dt,
+852	                                    d(p.value["description.ar"]),
+853	                                    1,
+854	                                  ))
+855	                                : n("v-if", !0),
+856	                            ]),
+857	                            n(
+858	                              " Row 4: Description (English) - Text Editor (QuillEditor) ",
+859	                            ),
+860	                            e("div", kt, [
+861	                              e(
+862	                                "label",
+863	                                Vt,
+864	                                d(
+865	                                  a(l)(
+866	                                    "description_en",
+867	                                    "Description (English)",
+868	                                  ),
+869	                                ),
+870	                                1,
+871	                              ),
+872	                              e("div", $t, [
+873	                                V(
+874	                                  u,
+875	                                  {
+876	                                    content: o.value.description_en,
+877	                                    "onUpdate:content": [
+878	                                      c[8] ||
+879	                                        (c[8] = (t) =>
+880	                                          (o.value.description_en = t)),
+881	                                      c[9] || (c[9] = (t) => L(t)),
+882	                                    ],
+883	                                    options: U.value,
+884	                                    toolbar: "full",
+885	                                    dir: "ltr",
+886	                                    "content-type": "html",
+887	                                  },
+888	                                  null,
+889	                                  8,
+890	                                  ["content", "options"],
+891	                                ),
+892	                              ]),
+893	                              p.value["description.en"]
+894	                                ? (g(),
+895	                                  w(
+896	                                    "span",
+897	                                    Ct,
+898	                                    d(p.value["description.en"]),
+899	                                    1,
+900	                                  ))
+901	                                : n("v-if", !0),
+902	                            ]),
+903	                            n(" Row 5: المحتوى (عربي) + Content (English) "),
+904	                            e("div", xt, [
+905	                              e("div", St, [
+906	                                e(
+907	                                  "label",
+908	                                  Et,
+909	                                  d(a(l)("content_ar", "المحتوى (عربي)")),
+910	                                  1,
+911	                                ),
+912	                                V(
+913	                                  ee,
+914	                                  {
+915	                                    modelValue: o.value.content_ar,
+916	                                    "onUpdate:modelValue":
+917	                                      c[10] ||
+918	                                      (c[10] = (t) => (o.value.content_ar = t)),
+919	                                    rows: "3",
+920	                                    rules: [a(z)(o.value.content_ar, a(l))],
+921	                                    placeholder: a(l)(
+922	                                      "placeholder_desc",
+923	                                      "مثال: description",
+924	                                    ),
+925	                                    density: "compact",
+926	                                    variant: "outlined",
+927	                                    "hide-details": "auto",
+928	                                  },
+929	                                  null,
+930	                                  8,
+931	                                  ["modelValue", "rules", "placeholder"],
+932	                                ),
+933	                              ]),
+934	                              e("div", Pt, [
+935	                                e(
+936	                                  "label",
+937	                                  Tt,
+938	                                  d(a(l)("content_en", "Content (English)")),
+939	                                  1,
+940	                                ),
+941	                                V(
+942	                                  ee,
+943	                                  {
+944	                                    modelValue: o.value.content_en,
+945	                                    "onUpdate:modelValue":
+946	                                      c[11] ||
+947	                                      (c[11] = (t) => (o.value.content_en = t)),
+948	                                    rows: "3",
+949	                                    rules: [a(z)(o.value.content_en, a(l))],
+950	                                    placeholder: a(l)(
+951	                                      "placeholder_desc",
+952	                                      "مثال: description",
+953	                                    ),
+954	                                    density: "compact",
+955	                                    variant: "outlined",
+956	                                    "hide-details": "auto",
+957	                                    dir: "ltr",
+958	                                  },
+959	                                  null,
+960	                                  8,
+961	                                  ["modelValue", "rules", "placeholder"],
+962	                                ),
+963	                              ]),
+964	                            ]),
+965	                            n(" Row 6: Switch (عرض في الويب) (Node 1:32660) "),
+966	                            e("div", Mt, [
+967	                              e(
+968	                                "label",
+969	                                Ut,
+970	                                d(a(l)("show_in_website", "عرض في الويب")),
+971	                                1,
+972	                              ),
+973	                              e("label", Bt, [
+974	                                e(
+975	                                  "input",
+976	                                  {
+977	                                    id: "device-active-switch",
+978	                                    type: "checkbox",
+979	                                    checked: o.value.is_active === 1,
+980	                                    onChange:
+981	                                      c[12] ||
+982	                                      (c[12] = (t) =>
+983	                                        (o.value.is_active = t.target.checked
+984	                                          ? 1
+985	                                          : 0)),
+986	                                  },
+987	                                  null,
+988	                                  40,
+989	                                  At,
+990	                                ),
+991	                                It,
+992	                              ]),
+993	                            ]),
+994	                          ]),
+995	                          n(" Footer (Node 1:32664 / 35:464: height 60.5px) "),
+996	                          e("div", Lt, [
+997	                            e(
+998	                              "button",
+999	                              {
+1000	                                type: "button",
+1001	                                class: "ds-btn ds-btn--outline",
+1002	                                disabled: b.value,
+1003	                                onClick: _,
+1004	                              },
+1005	                              d(a(l)("cancel", "إلغاء")),
+1006	                              9,
+1007	                              Nt,
+1008	                            ),
+1009	                            e(
+1010	                              "button",
+1011	                              {
+1012	                                type: "submit",
+1013	                                class: "ds-btn ds-btn--primary",
+1014	                                disabled: b.value,
+1015	                              },
+1016	                              [
+1017	                                b.value
+1018	                                  ? (g(),
+1019	                                    te(De, {
+1020	                                      key: 0,
+1021	                                      indeterminate: "",
+1022	                                      size: "16",
+1023	                                      width: "2",
+1024	                                      class: "me-1",
+1025	                                    }))
+1026	                                  : n("v-if", !0),
+1027	                                e("span", null, d(a(l)("save", "حفظ")), 1),
+1028	                              ],
+1029	                              8,
+1030	                              Ft,
+1031	                            ),
+1032	                          ]),
+1033	                        ]),
+1034	                        _: 1,
+1035	                      },
+1036	                      8,
+1037	                      ["onSubmit"],
+1038	                    ),
+1039	                  ],
+1040	                  8,
+1041	                  Be,
+1042	                ),
+1043	              ]),
+1044	              _: 1,
+1045	            },
+1046	            8,
+1047	            ["model-value"],
+1048	          )
+1049	        );
+1050	      };
+1051	    },
+1052	  });
+1053	const Wt = de(jt, [
+1054	    ["__scopeId", "data-v-27214b75"],
+1055	    [
+1056	      "__file",
+1057	      "/home/runner/work/1/s/src/modules/websiteDevices/components/dialogs/DeviceAddEditDialog.vue",
+1058	    ],
+1059	  ]),
+1060	  se = (M) => (pe("data-v-4212d296"), (M = M()), he(), M),
+1061	  Ot = ["dir"],
+1062	  Rt = { class: "ds-dialog__header" },
+1063	  Ht = { class: "ds-dialog__title" },
+1064	  zt = ["aria-label"],
+1065	  Gt = se(() =>
+1066	    e(
+1067	      "svg",
+1068	      {
+1069	        width: "14",
+1070	        height: "14",
+1071	        viewBox: "0 0 14 14",
+1072	        fill: "none",
+1073	        xmlns: "http://www.w3.org/2000/svg",
+1074	      },
+1075	      [
+1076	        e("path", {
+1077	          d: "M10.5 3.5L3.5 10.5M3.5 3.5L10.5 10.5",
+1078	          stroke: "currentColor",
+1079	          "stroke-width": "1.4",
+1080	          "stroke-linecap": "round",
+1081	          "stroke-linejoin": "round",
+1082	        }),
+1083	      ],
+1084	      -1,
+1085	    ),
+1086	  ),
+1087	  Jt = [Gt],
+1088	  qt = { class: "ds-dialog__body" },
+1089	  Qt = { class: "device-view-modal__bio-row" },
+1090	  Kt = { class: "device-view-modal__bio-info" },
+1091	  Xt = ["src"],
+1092	  Yt = { class: "device-view-modal__bio-texts" },
+1093	  Zt = { class: "device-view-modal__bio-title" },
+1094	  es = { key: 0, class: "device-view-modal__bio-subtitle", dir: "ltr" },
+1095	  ts = se(() => e("span", { class: "ds-pill__dot" }, null, -1)),
+1096	  ss = { key: 0, class: "ds-info device-view-modal__card" },
+1097	  as = { class: "ds-info__label" },
+1098	  is = { class: "ds-info__value", dir: "ltr" },
+1099	  ls = { key: 1, class: "ds-info device-view-modal__card" },
+1100	  os = { class: "ds-info__label" },
+1101	  ns = { class: "ds-info__value", dir: "ltr" },
+1102	  ds = { key: 2, class: "ds-info device-view-modal__card" },
+1103	  rs = { class: "ds-info__label" },
+1104	  cs = { key: 0, class: "device-view-modal__bilingual-box" },
+1105	  us = { class: "device-view-modal__bilingual-item" },
+1106	  _s = { class: "device-view-modal__sub-label" },
+1107	  vs = { class: "ds-info__value" },
+1108	  ps = { class: "device-view-modal__bilingual-item", dir: "ltr" },
+1109	  hs = se(() =>
+1110	    e("span", { class: "device-view-modal__sub-label" }, "English", -1),
+1111	  ),
+1112	  ms = { class: "ds-info__value" },
+1113	  gs = { class: "ds-info__value" },
+1114	  bs = { key: 3, class: "ds-info device-view-modal__card" },
+1115	  fs = { class: "ds-info__label" },
+1116	  ws = ["innerHTML"],
+1117	  ys = { key: 4, class: "ds-info device-view-modal__card", dir: "ltr" },
+1118	  Ds = { class: "ds-info__label" },
+1119	  ks = ["innerHTML"],
+1120	  Vs = { key: 5, class: "ds-info device-view-modal__card" },
+1121	  $s = { class: "ds-info__label" },
+1122	  Cs = { key: 0, class: "device-view-modal__bilingual-box" },
+1123	  xs = { class: "device-view-modal__bilingual-item" },
+1124	  Ss = { class: "device-view-modal__sub-label" },
+1125	  Es = { class: "ds-info__value" },
+1126	  Ps = { class: "device-view-modal__bilingual-item", dir: "ltr" },
+1127	  Ts = se(() =>
+1128	    e("span", { class: "device-view-modal__sub-label" }, "English", -1),
+1129	  ),
+1130	  Ms = { class: "ds-info__value" },
+1131	  Us = { class: "ds-info__value" },
+1132	  Bs = { key: 6, class: "ds-info device-view-modal__card" },
+1133	  As = { class: "ds-info__label" },
+1134	  Is = { class: "ds-info__value", dir: "ltr" },
+1135	  Ls = le({
+1136	    __name: "DeviceViewDialog",
+1137	    props: {
+1138	      isDialogVisible: { type: Boolean, required: !0 },
+1139	      deviceData: { type: [Object, null], required: !1, default: null },
+1140	    },
+1141	    emits: ["update:isDialogVisible"],
+1142	    setup(M, { emit: x }) {
+1143	      const m = M,
+1144	        { t: l, locale: G } = oe(),
+1145	        I = () => {
+1146	          x("update:isDialogVisible", !1);
+1147	        },
+1148	        b = (s, r) => {
+1149	          if (!s) return "";
+1150	          let _ = s;
+1151	          if (typeof s == "string") {
+1152	            const C = s.trim();
+1153	            if (
+1154	              (C.startsWith("{") && C.endsWith("}")) ||
+1155	              (C.startsWith("[") && C.endsWith("]"))
+1156	            )
+1157	              try {
+1158	                _ = JSON.parse(C);
+1159	              } catch {
+1160	                return r === "ar" ? s : "";
+1161	              }
+1162	            else return r === "ar" ? s : "";
+1163	          }
+1164	          return _ && typeof _ == "object"
+1165	            ? r === "ar"
+1166	              ? _.ar || (r === "ar" ? Object.values(_)[0] : "") || ""
+1167	              : _.en || ""
+1168	            : r === "ar"
+1169	              ? String(_ || "")
+1170	              : "";
+1171	        },
+1172	        F = P(() => {
+1173	          var s, r;
+1174	          return (
+1175	            ((s = m.deviceData) == null ? void 0 : s.device_image) ||
+1176	            ((r = m.deviceData) == null ? void 0 : r.image) ||
+1177	            ge
+1178	          );
+1179	        }),
+1180	        T = P(() => {
+1181	          var _, C, A;
+1182	          const s = (_ = m.deviceData) == null ? void 0 : _.translation,
+1183	            r =
+1184	              ((C = m.deviceData) == null ? void 0 : C.title) ||
+1185	              ((A = m.deviceData) == null ? void 0 : A.label);
+1186	          return (
+1187	            b(s == null ? void 0 : s.title, "ar") ||
+1188	            b(s == null ? void 0 : s.label, "ar") ||
+1189	            b(r, "ar") ||
+1190	            "-"
+1191	          );
+1192	        }),
+1193	        o = P(() => {
+1194	          var C, A, O;
+1195	          const s = (C = m.deviceData) == null ? void 0 : C.translation,
+1196	            r =
+1197	              ((A = m.deviceData) == null ? void 0 : A.title) ||
+1198	              ((O = m.deviceData) == null ? void 0 : O.label);
+1199	          return (
+1200	            b(s == null ? void 0 : s.title, "en") ||
+1201	            b(s == null ? void 0 : s.label, "en") ||
+1202	            b(r, "en") ||
+1203	            ""
+1204	          );
+1205	        }),
+1206	        f = P(() => {
+1207	          var r;
+1208	          const s = (r = m.deviceData) == null ? void 0 : r.slug;
+1209	          return typeof s == "object" && s !== null
+1210	            ? s.label || s.value || ""
+1211	            : s
+1212	              ? String(s)
+1213	              : "";
+1214	        }),
+1215	        $ = P(() => {
+1216	          var r, _;
+1217	          const s = (r = m.deviceData) == null ? void 0 : r.translation;
+1218	          return (
+1219	            b(s == null ? void 0 : s.short_description, "ar") ||
+1220	            b((_ = m.deviceData) == null ? void 0 : _.short_description, "ar")
+1221	          );
+1222	        }),
+1223	        E = P(() => {
+1224	          var r, _;
+1225	          const s = (r = m.deviceData) == null ? void 0 : r.translation;
+1226	          return (
+1227	            b(s == null ? void 0 : s.short_description, "en") ||
+1228	            b((_ = m.deviceData) == null ? void 0 : _.short_description, "en")
+1229	          );
+1230	        }),
+1231	        p = P(() => {
+1232	          var r, _;
+1233	          const s = (r = m.deviceData) == null ? void 0 : r.translation;
+1234	          return (
+1235	            b(s == null ? void 0 : s.description, "ar") ||
+1236	            b((_ = m.deviceData) == null ? void 0 : _.description, "ar")
+1237	          );
+1238	        }),
+1239	        U = P(() => {
+1240	          var r, _;
+1241	          const s = (r = m.deviceData) == null ? void 0 : r.translation;
+1242	          return (
+1243	            b(s == null ? void 0 : s.description, "en") ||
+1244	            b((_ = m.deviceData) == null ? void 0 : _.description, "en")
+1245	          );
+1246	        }),
+1247	        B = P(() => {
+1248	          var r, _;
+1249	          const s = (r = m.deviceData) == null ? void 0 : r.translation;
+1250	          return (
+1251	            b(s == null ? void 0 : s.content, "ar") ||
+1252	            b((_ = m.deviceData) == null ? void 0 : _.content, "ar")
+1253	          );
+1254	        }),
+1255	        L = P(() => {
+1256	          var r, _;
+1257	          const s = (r = m.deviceData) == null ? void 0 : r.translation;
+1258	          return (
+1259	            b(s == null ? void 0 : s.content, "en") ||
+1260	            b((_ = m.deviceData) == null ? void 0 : _.content, "en")
+1261	          );
+1262	        }),
+1263	        j = P(() => {
+1264	          var s;
+1265	          return (
+1266	            Number((s = m.deviceData) == null ? void 0 : s.is_active) === 1
+1267	          );
+1268	        }),
+1269	        W = P(() => {
+1270	          var r;
+1271	          const s = (r = m.deviceData) == null ? void 0 : r.created_at;
+1272	          if (!s) return "";
+1273	          try {
+1274	            const _ = new Date(s);
+1275	            if (isNaN(_.getTime())) return s;
+1276	            const C = _.getFullYear(),
+1277	              A = String(_.getMonth() + 1).padStart(2, "0"),
+1278	              O = String(_.getDate()).padStart(2, "0");
+1279	            return `${C}-${A}-${O}`;
+1280	          } catch {
+1281	            return s;
+1282	          }
+1283	        });
+1284	      return (s, r) => (
+1285	        g(),
+1286	        te(
+1287	          me,
+1288	          {
+1289	            "model-value": m.isDialogVisible,
+1290	            "max-width": "480",
+1291	            width: "100%",
+1292	            "scroll-strategy": "none",
+1293	            "onUpdate:modelValue":
+1294	              r[0] || (r[0] = (_) => x("update:isDialogVisible", _)),
+1295	          },
+1296	          {
+1297	            default: N(() => [
+1298	              s.deviceData
+1299	                ? (g(),
+1300	                  w(
+1301	                    "div",
+1302	                    {
+1303	                      key: 0,
+1304	                      class: "ds-dialog",
+1305	                      dir: a(G) === "ar" ? "rtl" : "ltr",
+1306	                    },
+1307	                    [
+1308	                      n(" Header (Fixed at top) "),
+1309	                      e("div", Rt, [
+1310	                        e(
+1311	                          "h3",
+1312	                          Ht,
+1313	                          d(a(l)("device_details", "تفاصيل الجهاز")),
+1314	                          1,
+1315	                        ),
+1316	                        e(
+1317	                          "button",
+1318	                          {
+1319	                            type: "button",
+1320	                            class: "ds-dialog__close",
+1321	                            "aria-label": a(l)("close"),
+1322	                            onClick: I,
+1323	                          },
+1324	                          Jt,
+1325	                          8,
+1326	                          zt,
+1327	                        ),
+1328	                      ]),
+1329	                      n(" Scrollable Body (Guaranteed Smooth Scrolling) "),
+1330	                      e("div", qt, [
+1331	                        n(" Top Device Bio Row (Matching Applications) "),
+1332	                        e("div", Qt, [
+1333	                          e("div", Kt, [
+1334	                            e(
+1335	                              "img",
+1336	                              {
+1337	                                src: F.value,
+1338	                                alt: "device-img",
+1339	                                class: "device-view-modal__avatar",
+1340	                              },
+1341	                              null,
+1342	                              8,
+1343	                              Xt,
+1344	                            ),
+1345	                            e("div", Yt, [
+1346	                              e("span", Zt, d(T.value), 1),
+1347	                              o.value
+1348	                                ? (g(), w("span", es, d(o.value), 1))
+1349	                                : n("v-if", !0),
+1350	                            ]),
+1351	                          ]),
+1352	                          n(" Status Badge "),
+1353	                          e(
+1354	                            "div",
+1355	                            {
+1356	                              class: ne([
+1357	                                "ds-pill",
+1358	                                j.value
+1359	                                  ? "ds-pill--success"
+1360	                                  : "ds-pill--destructive",
+1361	                              ]),
+1362	                            },
+1363	                            [
+1364	                              ts,
+1365	                              e(
+1366	                                "span",
+1367	                                null,
+1368	                                d(
+1369	                                  j.value
+1370	                                    ? a(l)("active", "نشط")
+1371	                                    : a(l)("inactive", "غير نشط"),
+1372	                                ),
+1373	                                1,
+1374	                              ),
+1375	                            ],
+1376	                            2,
+1377	                          ),
+1378	                        ]),
+1379	                        n(" Detail Card: معرف الجهاز (Device ID) "),
+1380	                        s.deviceData.id
+1381	                          ? (g(),
+1382	                            w("div", ss, [
+1383	                              e(
+1384	                                "span",
+1385	                                as,
+1386	                                d(a(l)("identifier_code", "معرف الجهاز")),
+1387	                                1,
+1388	                              ),
+1389	                              e("span", is, " #" + d(s.deviceData.id), 1),
+1390	                            ]))
+1391	                          : n("v-if", !0),
+1392	                        n(" Detail Card: الرابط (Slug) "),
+1393	                        f.value
+1394	                          ? (g(),
+1395	                            w("div", ls, [
+1396	                              e("span", os, d(a(l)("link", "الرابط")), 1),
+1397	                              e(
+1398	                                "span",
+1399	                                ns,
+1400	                                d(
+1401	                                  f.value.startsWith("/")
+1402	                                    ? f.value
+1403	                                    : `/devices/${f.value}`,
+1404	                                ),
+1405	                                1,
+1406	                              ),
+1407	                            ]))
+1408	                          : n("v-if", !0),
+1409	                        n(
+1410	                          " Detail Card: الوصف المختصر (Short Description - Bilingual) ",
+1411	                        ),
+1412	                        $.value || E.value
+1413	                          ? (g(),
+1414	                            w("div", ds, [
+1415	                              e(
+1416	                                "span",
+1417	                                rs,
+1418	                                d(a(l)("short_description", "الوصف المختصر")),
+1419	                                1,
+1420	                              ),
+1421	                              n(" If both Arabic & English exist "),
+1422	                              $.value && E.value
+1423	                                ? (g(),
+1424	                                  w("div", cs, [
+1425	                                    e("div", us, [
+1426	                                      e(
+1427	                                        "span",
+1428	                                        _s,
+1429	                                        d(a(l)("arabic", "عربي")),
+1430	                                        1,
+1431	                                      ),
+1432	                                      e("span", vs, d($.value), 1),
+1433	                                    ]),
+1434	                                    e("div", ps, [
+1435	                                      hs,
+1436	                                      e("span", ms, d(E.value), 1),
+1437	                                    ]),
+1438	                                  ]))
+1439	                                : (g(),
+1440	                                  w(
+1441	                                    ie,
+1442	                                    { key: 1 },
+1443	                                    [
+1444	                                      n(" Single value fallback "),
+1445	                                      e("span", gs, d($.value || E.value), 1),
+1446	                                    ],
+1447	                                    2112,
+1448	                                  )),
+1449	                            ]))
+1450	                          : n("v-if", !0),
+1451	                        n(
+1452	                          " Detail Card: الوصف الكامل بالعربي (Description AR - HTML) ",
+1453	                        ),
+1454	                        p.value
+1455	                          ? (g(),
+1456	                            w("div", bs, [
+1457	                              e(
+1458	                                "span",
+1459	                                fs,
+1460	                                d(
+1461	                                  U.value
+1462	                                    ? a(l)("description_ar", "الوصف (عربي)")
+1463	                                    : a(l)("description", "الوصف"),
+1464	                                ),
+1465	                                1,
+1466	                              ),
+1467	                              e(
+1468	                                "div",
+1469	                                {
+1470	                                  class:
+1471	                                    "ds-info__value device-view-modal__html-content",
+1472	                                  innerHTML: p.value,
+1473	                                },
+1474	                                null,
+1475	                                8,
+1476	                                ws,
+1477	                              ),
+1478	                            ]))
+1479	                          : n("v-if", !0),
+1480	                        n(" Detail Card: Description (English - HTML) "),
+1481	                        U.value
+1482	                          ? (g(),
+1483	                            w("div", ys, [
+1484	                              e(
+1485	                                "span",
+1486	                                Ds,
+1487	                                d(a(l)("description_en", "الوصف (إنجليزي)")),
+1488	                                1,
+1489	                              ),
+1490	                              e(
+1491	                                "div",
+1492	                                {
+1493	                                  class:
+1494	                                    "ds-info__value device-view-modal__html-content",
+1495	                                  innerHTML: U.value,
+1496	                                },
+1497	                                null,
+1498	                                8,
+1499	                                ks,
+1500	                              ),
+1501	                            ]))
+1502	                          : n("v-if", !0),
+1503	                        n(" Detail Card: المحتوى (Content - Bilingual) "),
+1504	                        B.value || L.value
+1505	                          ? (g(),
+1506	                            w("div", Vs, [
+1507	                              e("span", $s, d(a(l)("content", "المحتوى")), 1),
+1508	                              n(" If both Arabic & English exist "),
+1509	                              B.value && L.value
+1510	                                ? (g(),
+1511	                                  w("div", Cs, [
+1512	                                    e("div", xs, [
+1513	                                      e(
+1514	                                        "span",
+1515	                                        Ss,
+1516	                                        d(a(l)("arabic", "عربي")),
+1517	                                        1,
+1518	                                      ),
+1519	                                      e("span", Es, d(B.value), 1),
+1520	                                    ]),
+1521	                                    e("div", Ps, [
+1522	                                      Ts,
+1523	                                      e("span", Ms, d(L.value), 1),
+1524	                                    ]),
+1525	                                  ]))
+1526	                                : (g(),
+1527	                                  w(
+1528	                                    ie,
+1529	                                    { key: 1 },
+1530	                                    [
+1531	                                      n(" Single value fallback "),
+1532	                                      e("span", Us, d(B.value || L.value), 1),
+1533	                                    ],
+1534	                                    2112,
+1535	                                  )),
+1536	                            ]))
+1537	                          : n("v-if", !0),
+1538	                        n(" Detail Card: تاريخ الإنشاء (Created At) "),
+1539	                        W.value
+1540	                          ? (g(),
+1541	                            w("div", Bs, [
+1542	                              e(
+1543	                                "span",
+1544	                                As,
+1545	                                d(a(l)("created_at", "تاريخ الإنشاء")),
+1546	                                1,
+1547	                              ),
+1548	                              e("span", Is, d(W.value), 1),
+1549	                            ]))
+1550	                          : n("v-if", !0),
+1551	                      ]),
+1552	                    ],
+1553	                    8,
+1554	                    Ot,
+1555	                  ))
+1556	                : n("v-if", !0),
+1557	            ]),
+1558	            _: 1,
+1559	          },
+1560	          8,
+1561	          ["model-value"],
+1562	        )
+1563	      );
+1564	    },
+1565	  });
+1566	const Ns = de(Ls, [
+1567	    ["__scopeId", "data-v-4212d296"],
+1568	    [
+1569	      "__file",
+1570	      "/home/runner/work/1/s/src/modules/websiteDevices/components/dialogs/DeviceViewDialog.vue",
+1571	    ],
+1572	  ]),
+1573	  Fs = { class: "devices-page" },
+1574	  js = { class: "devices-table-wrapper" },
+1575	  Ws = { class: "devices-table-card" },
+1576	  Os = { class: "ds-empty" },
+1577	  Rs = { class: "ds-empty__icon" },
+1578	  Hs = { class: "ds-empty__title" },
+1579	  zs = { class: "ds-empty__hint" },
+1580	  Gs = { class: "devices-table__image-box" },
+1581	  Js = ["src"],
+1582	  qs = { class: "devices-table__title-cell" },
+1583	  Qs = ["title"],
+1584	  Ks = ["title"],
+1585	  Xs = { class: "devices-table__status-text" },
+1586	  Ys = e("span", { class: "devices-table__status-dot" }, null, -1),
+1587	  Zs = le({
+1588	    __name: "index",
+1589	    setup(M) {
+1590	      const { t: x } = oe(),
+1591	        m = Me(),
+1592	        l = [{ title: "home" }, { title: "website" }, { title: "devices" }],
+1593	        G = y(""),
+1594	        I = y(0),
+1595	        b = y(1),
+1596	        F = y([]),
+1597	        T = y(!0),
+1598	        o = y(!1),
+1599	        f = y({
+1600	          page: 1,
+1601	          itemsPerPage: 10,
+1602	          sortBy: [],
+1603	          groupBy: [],
+1604	          search: void 0,
+1605	        }),
+1606	        $ = y(!1),
+1607	        E = y(!1),
+1608	        p = y(null),
+1609	        U = y(!1),
+1610	        B = y(null),
+1611	        L = y(""),
+1612	        j = y(!1),
+1613	        W = P(() => [
+1614	          {
+1615	            title: x("image", "الصورة"),
+1616	            key: "device_image",
+1617	            sortable: !1,
+1618	            width: "20%",
+1619	          },
+1620	          {
+1621	            title: x("title", "العنوان"),
+1622	            key: "title",
+1623	            sortable: !1,
+1624	            width: "40%",
+1625	          },
+1626	          {
+1627	            title: x("status", "الحالة"),
+1628	            key: "is_active",
+1629	            sortable: !1,
+1630	            width: "25%",
+1631	          },
+1632	          {
+1633	            title: x("actions", "الإجراءات"),
+1634	            key: "actions",
+1635	            sortable: !1,
+1636	            width: "15%",
+1637	            align: "center",
+1638	          },
+1639	        ]),
+1640	        s = (t, v) => {
+1641	          if (!t) return "";
+1642	          let i = t;
+1643	          if (typeof t == "string") {
+1644	            const D = t.trim();
+1645	            if (
+1646	              (D.startsWith("{") && D.endsWith("}")) ||
+1647	              (D.startsWith("[") && D.endsWith("]"))
+1648	            )
+1649	              try {
+1650	                i = JSON.parse(D);
+1651	              } catch {
+1652	                return v === "ar" ? t : "";
+1653	              }
+1654	            else return v === "ar" ? t : "";
+1655	          }
+1656	          return i && typeof i == "object"
+1657	            ? i[v] ||
+1658	                (v === "ar" ? i.ar || Object.values(i)[0] || "" : i.en || "")
+1659	            : v === "ar"
+1660	              ? String(i || "")
+1661	              : "";
+1662	        },
+1663	        r = (t, v) => {
+1664	          var k, R, H;
+1665	          if (!t) return "";
+1666	          const i = t.translation || {},
+1667	            D =
+1668	              ((k = i.title) == null ? void 0 : k[v]) ||
+1669	              ((R = i.label) == null ? void 0 : R[v]) ||
+1670	              ((H = i.name) == null ? void 0 : H[v]) ||
+1671	              t.title ||
+1672	              t.label ||
+1673	              t.name;
+1674	          return s(D, v);
+1675	        },
+1676	        _ = async () => {
+1677	          var t, v, i, D, k, R;
+1678	          ((T.value = !0), (o.value = !0));
+1679	          try {
+1680	            const S =
+1681	              (i =
+1682	                (v = (
+1683	                  await m.fetchDevices({
+1684	                    search:
+1685	                      ((t = G.value) == null ? void 0 : t.trim()) || void 0,
+1686	                    page: f.value.page,
+1687	                    per_page: f.value.itemsPerPage,
+1688	                  })
+1689	                ).data) == null
+1690	                  ? void 0
+1691	                  : v.body) == null
+1692	                ? void 0
+1693	                : i.devices;
+1694	            ((F.value = (S == null ? void 0 : S.data) || []),
+1695	              (I.value =
+1696	                ((D = S == null ? void 0 : S.paginate) == null
+1697	                  ? void 0
+1698	                  : D.total) || 0),
+1699	              (b.value =
+1700	                ((k = S == null ? void 0 : S.paginate) == null
+1701	                  ? void 0
+1702	                  : k.last_page) || 1),
+1703	              (f.value.page =
+1704	                ((R = S == null ? void 0 : S.paginate) == null
+1705	                  ? void 0
+1706	                  : R.current_page) || 1));
+1707	          } catch (H) {
+1708	            (console.error("Fetch devices error", H),
+1709	              (F.value = []),
+1710	              (I.value = 0),
+1711	              (b.value = 1));
+1712	          } finally {
+1713	            ((T.value = !1), (o.value = !1));
+1714	          }
+1715	        },
+1716	        C = () => {
+1717	          ((f.value.page = 1), _());
+1718	        },
+1719	        A = (t) => {
+1720	          T.value || ((f.value.page = t), _());
+1721	        },
+1722	        O = () => {
+1723	          ((p.value = null), ($.value = !0));
+1724	        },
+1725	        ae = async (t) => {
+1726	          var i, D;
+1727	          ((p.value = t), ($.value = !0));
+1728	          const v = t.slug || t.id;
+1729	          if (v)
+1730	            try {
+1731	              const k = await m.fetchDevice(v);
+1732	              (D =
+1733	                (i = k == null ? void 0 : k.data) == null ? void 0 : i.body) !=
+1734	                null &&
+1735	                D.devices &&
+1736	                (p.value = k.data.body.devices);
+1737	            } catch (k) {
+1738	              console.warn("Could not fetch full device details", k);
+1739	            }
+1740	        },
+1741	        h = async (t) => {
+1742	          var i, D;
+1743	          ((p.value = t), (E.value = !0));
+1744	          const v = t.slug || t.id;
+1745	          if (v)
+1746	            try {
+1747	              const k = await m.fetchDevice(v);
+1748	              (D =
+1749	                (i = k == null ? void 0 : k.data) == null ? void 0 : i.body) !=
+1750	                null &&
+1751	                D.devices &&
+1752	                (p.value = k.data.body.devices);
+1753	            } catch (k) {
+1754	              console.warn("Could not fetch full device details", k);
+1755	            }
+1756	        },
+1757	        c = (t) => {
+1758	          ((B.value = t.slug || t.id),
+1759	            (L.value = r(t, "ar") || String(t.id)),
+1760	            (U.value = !0));
+1761	        },
+1762	        u = async () => {
+1763	          if (B.value) {
+1764	            j.value = !0;
+1765	            try {
+1766	              (await m.deleteDevice(B.value),
+1767	                (U.value = !1),
+1768	                (B.value = null),
+1769	                (L.value = ""),
+1770	                await _());
+1771	            } catch (t) {
+1772	              console.error("Delete device error", t);
+1773	            } finally {
+1774	              j.value = !1;
+1775	            }
+1776	          }
+1777	        };
+1778	      return (
+1779	        ke(() => {
+1780	          _();
+1781	        }),
+1782	        (t, v) => (
+1783	          g(),
+1784	          w("section", Fs, [
+1785	            n(" Breadcrumb & Header matching Managers Page structure "),
+1786	            V(Ve, {
+1787	              title: "devices",
+1788	              "breadcrumb-parent": "home",
+1789	              "breadcrumb-current": "devices",
+1790	              breadcrumbs: l,
+1791	              "btn-label": "add_device",
+1792	              onBtnClick: O,
+1793	            }),
+1794	            n(" Main Table Wrapper matching Managers (Admin) structure "),
+1795	            e("div", js, [
+1796	              e("div", Ws, [
+1797	                n(" Toolbar: count + search "),
+1798	                V(
+1799	                  $e,
+1800	                  {
+1801	                    modelValue: G.value,
+1802	                    "onUpdate:modelValue":
+1803	                      v[0] || (v[0] = (i) => (G.value = i)),
+1804	                    "search-placeholder": "search_device",
+1805	                    "total-count": I.value,
+1806	                    "count-label": "devices",
+1807	                    onSearch: C,
+1808	                  },
+1809	                  null,
+1810	                  8,
+1811	                  ["modelValue", "total-count"],
+1812	                ),
+1813	                n(" Loading Skeleton "),
+1814	                T.value
+1815	                  ? (g(),
+1816	                    te(
+1817	                      Ce,
+1818	                      { key: 0, headers: W.value, "row-count": 7 },
+1819	                      null,
+1820	                      8,
+1821	                      ["headers"],
+1822	                    ))
+1823	                  : (g(),
+1824	                    w(
+1825	                      ie,
+1826	                      { key: 1 },
+1827	                      [
+1828	                        n(" Data Table Server "),
+1829	                        V(
+1830	                          a(Ue),
+1831	                          {
+1832	                            "items-per-page": f.value.itemsPerPage,
+1833	                            "onUpdate:itemsPerPage":
+1834	                              v[2] ||
+1835	                              (v[2] = (i) => (f.value.itemsPerPage = i)),
+1836	                            page: f.value.page,
+1837	                            "onUpdate:page":
+1838	                              v[3] || (v[3] = (i) => (f.value.page = i)),
+1839	                            hover: "",
+1840	                            items: F.value,
+1841	                            "items-length": I.value,
+1842	                            headers: W.value,
+1843	                            class: "devices-data-table text-no-wrap rounded-0",
+1844	                            "onUpdate:options":
+1845	                              v[4] || (v[4] = (i) => (f.value = i)),
+1846	                          },
+1847	                          {
+1848	                            "no-data": N(() => [
+1849	                              e("div", Os, [
+1850	                                e("span", Rs, [
+1851	                                  V(xe, { icon: "mdi-devices", size: "24" }),
+1852	                                ]),
+1853	                                e(
+1854	                                  "p",
+1855	                                  Hs,
+1856	                                  d(
+1857	                                    a(x)("no_data_available", "لا يوجد بيانات"),
+1858	                                  ),
+1859	                                  1,
+1860	                                ),
+1861	                                e(
+1862	                                  "p",
+1863	                                  zs,
+1864	                                  d(
+1865	                                    a(x)(
+1866	                                      "table_empty_hint",
+1867	                                      "جرّب تعديل البحث أو أضف عنصرًا جديدًا",
+1868	                                    ),
+1869	                                  ),
+1870	                                  1,
+1871	                                ),
+1872	                              ]),
+1873	                            ]),
+1874	                            "item.device_image": N(({ item: i }) => [
+1875	                              e("div", Gs, [
+1876	                                e(
+1877	                                  "img",
+1878	                                  {
+1879	                                    src:
+1880	                                      i.raw.device_image ||
+1881	                                      i.raw.image ||
+1882	                                      a(ge),
+1883	                                    alt: "device-image",
+1884	                                    class: "devices-table__thumb",
+1885	                                  },
+1886	                                  null,
+1887	                                  8,
+1888	                                  Js,
+1889	                                ),
+1890	                              ]),
+1891	                            ]),
+1892	                            "item.title": N(({ item: i }) => [
+1893	                              e("div", qs, [
+1894	                                e(
+1895	                                  "span",
+1896	                                  {
+1897	                                    class: "devices-table__title-ar",
+1898	                                    title: r(i.raw, "ar"),
+1899	                                  },
+1900	                                  d(r(i.raw, "ar") || "-"),
+1901	                                  9,
+1902	                                  Qs,
+1903	                                ),
+1904	                                r(i.raw, "en") &&
+1905	                                r(i.raw, "en") !== r(i.raw, "ar")
+1906	                                  ? (g(),
+1907	                                    w(
+1908	                                      "span",
+1909	                                      {
+1910	                                        key: 0,
+1911	                                        class: "devices-table__title-en",
+1912	                                        dir: "ltr",
+1913	                                        title: r(i.raw, "en"),
+1914	                                      },
+1915	                                      d(r(i.raw, "en")),
+1916	                                      9,
+1917	                                      Ks,
+1918	                                    ))
+1919	                                  : n("v-if", !0),
+1920	                              ]),
+1921	                            ]),
+1922	                            "item.is_active": N(({ item: i }) => [
+1923	                              e(
+1924	                                "div",
+1925	                                {
+1926	                                  class: ne([
+1927	                                    "devices-table__status-badge",
+1928	                                    Number(i.raw.is_active) === 1
+1929	                                      ? "devices-table__status-badge--active"
+1930	                                      : "devices-table__status-badge--inactive",
+1931	                                  ]),
+1932	                                },
+1933	                                [
+1934	                                  e(
+1935	                                    "span",
+1936	                                    Xs,
+1937	                                    d(
+1938	                                      Number(i.raw.is_active) === 1
+1939	                                        ? a(x)("active", "نشط")
+1940	                                        : a(x)("inactive", "غير نشط"),
+1941	                                    ),
+1942	                                    1,
+1943	                                  ),
+1944	                                  Ys,
+1945	                                ],
+1946	                                2,
+1947	                              ),
+1948	                            ]),
+1949	                            "item.actions": N(({ item: i }) => [
+1950	                              V(
+1951	                                Se,
+1952	                                {
+1953	                                  "show-view": "",
+1954	                                  "show-edit": "",
+1955	                                  "show-delete": "",
+1956	                                  "onClick:view": (D) => h(i.raw),
+1957	                                  "onClick:edit": (D) => ae(i.raw),
+1958	                                  "onClick:delete": (D) => c(i.raw),
+1959	                                },
+1960	                                null,
+1961	                                8,
+1962	                                [
+1963	                                  "onClick:view",
+1964	                                  "onClick:edit",
+1965	                                  "onClick:delete",
+1966	                                ],
+1967	                              ),
+1968	                            ]),
+1969	                            bottom: N(() => [
+1970	                              V(
+1971	                                Ee,
+1972	                                {
+1973	                                  page: f.value.page,
+1974	                                  "onUpdate:page":
+1975	                                    v[1] || (v[1] = (i) => (f.value.page = i)),
+1976	                                  "items-per-page": f.value.itemsPerPage,
+1977	                                  "total-items": I.value,
+1978	                                  "total-pages": b.value,
+1979	                                  loading: o.value,
+1980	                                  onChange: A,
+1981	                                },
+1982	                                null,
+1983	                                8,
+1984	                                [
+1985	                                  "page",
+1986	                                  "items-per-page",
+1987	                                  "total-items",
+1988	                                  "total-pages",
+1989	                                  "loading",
+1990	                                ],
+1991	                              ),
+1992	                            ]),
+1993	                            _: 1,
+1994	                          },
+1995	                          8,
+1996	                          [
+1997	                            "items-per-page",
+1998	                            "page",
+1999	                            "items",
+2000	                            "items-length",
+2001	                            "headers",
+2002	                          ],
+2003	                        ),
+2004	                      ],
+2005	                      2112,
+2006	                    )),
+2007	              ]),
+2008	            ]),
+2009	            V(
+2010	              Wt,
+2011	              {
+2012	                "is-dialog-visible": $.value,
+2013	                "onUpdate:isDialogVisible":
+2014	                  v[5] || (v[5] = (i) => ($.value = i)),
+2015	                "device-data": p.value,
+2016	                onSuccess: _,
+2017	              },
+2018	              null,
+2019	              8,
+2020	              ["is-dialog-visible", "device-data"],
+2021	            ),
+2022	            n(" Show / View Dialog (Matching Applications) "),
+2023	            V(
+2024	              Ns,
+2025	              {
+2026	                "is-dialog-visible": E.value,
+2027	                "onUpdate:isDialogVisible":
+2028	                  v[6] || (v[6] = (i) => (E.value = i)),
+2029	                "device-data": p.value,
+2030	              },
+2031	              null,
+2032	              8,
+2033	              ["is-dialog-visible", "device-data"],
+2034	            ),
+2035	            n(" Delete Confirmation Dialog "),
+2036	            V(
+2037	              Pe,
+2038	              {
+2039	                "is-dialog-visible": U.value,
+2040	                "onUpdate:isDialogVisible":
+2041	                  v[7] || (v[7] = (i) => (U.value = i)),
+2042	                "manager-name": L.value,
+2043	                "is-loading": j.value,
+2044	                onConfirm: u,
+2045	              },
+2046	              null,
+2047	              8,
+2048	              ["is-dialog-visible", "manager-name", "is-loading"],
+2049	            ),
+2050	          ])
+2051	        )
+2052	      );
+2053	    },
+2054	  });
+2055	const Da = de(Zs, [
+2056	  [
+2057	    "__file",
+2058	    "/home/runner/work/1/s/src/modules/websiteDevices/pages/list/index.vue",
+2059	  ],
+2060	]);
+2061	export { Da as default };
+2062	

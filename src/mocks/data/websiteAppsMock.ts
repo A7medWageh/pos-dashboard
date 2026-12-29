@@ -1,0 +1,158 @@
+export interface MockWebsiteApp {
+  id: string;
+  image?: string;
+  link: string;
+  plan: string;
+  titleAr: string;
+  titleEn: string;
+  shortDescAr: string;
+  shortDescEn: string;
+  descriptionAr: string;
+  descriptionEn: string;
+  contentAr: string;
+  contentEn: string;
+  featureTitleAr: string;
+  featureDescAr: string;
+  showOnWebsite: boolean;
+  status: 'نشط' | 'غير نشط';
+}
+
+export const initialWebsiteApps: MockWebsiteApp[] = [
+  {
+    id: '1',
+    link: '/apps/pos',
+    plan: 'مميزة',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'نظام نقطة بيع متكامل',
+    shortDescEn: 'Integrated POS system',
+    descriptionAr: 'نظام نقاط بيع سحابي متقدم لإدارة المبيعات والفواتير',
+    descriptionEn: 'Advanced cloud POS system for sales and invoicing',
+    contentAr: 'محتوى نقطة البيع الشامل',
+    contentEn: 'Comprehensive POS content',
+    featureTitleAr: 'سريع وموثوق',
+    featureDescAr: 'أداء عالي وسرعة فائقة في إصدار الفواتير',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '2',
+    link: '/apps/restaurant',
+    plan: 'أساسية',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'حلول متكاملة للمطاعم والكافيهات',
+    shortDescEn: 'Integrated solutions for restaurants',
+    descriptionAr: 'إدارة الطاولات، الطلبات، والمطبخ مع شاشات المطبخ الذكية',
+    descriptionEn: 'Manage tables, orders, and kitchen display systems',
+    contentAr: 'محتوى إدارة المطاعم',
+    contentEn: 'Restaurant management content',
+    featureTitleAr: 'إدارة طاولات ذكية',
+    featureDescAr: 'ربط مباشر بين صالة المطعم والمطبخ',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '3',
+    link: '/apps/pos',
+    plan: 'مميزة',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'نظام نقطة بيع متكامل',
+    shortDescEn: 'Integrated POS system',
+    descriptionAr: 'نظام نقاط بيع سحابي متقدم',
+    descriptionEn: 'Advanced cloud POS system',
+    contentAr: 'محتوى شامل',
+    contentEn: 'Comprehensive content',
+    featureTitleAr: 'سريع وموثوق',
+    featureDescAr: 'أداء فائق',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '4',
+    link: '/apps/restaurant',
+    plan: 'أساسية',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'حلول متكاملة للمطاعم',
+    shortDescEn: 'Integrated solutions',
+    descriptionAr: 'إدارة الطاولات والمطبخ',
+    descriptionEn: 'Manage tables and kitchen',
+    contentAr: 'محتوى مطاعم',
+    contentEn: 'Restaurant content',
+    featureTitleAr: 'إدارة طاولات',
+    featureDescAr: 'ربط مباشر',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '5',
+    link: '/apps/pos',
+    plan: 'مميزة',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'نظام نقطة بيع متكامل',
+    shortDescEn: 'Integrated POS system',
+    descriptionAr: 'نظام نقاط بيع سحابي متقدم',
+    descriptionEn: 'Advanced cloud POS system',
+    contentAr: 'محتوى شامل',
+    contentEn: 'Comprehensive content',
+    featureTitleAr: 'سريع وموثوق',
+    featureDescAr: 'أداء فائق',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '6',
+    link: '/apps/restaurant',
+    plan: 'أساسية',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'حلول متكاملة للمطاعم',
+    shortDescEn: 'Integrated solutions',
+    descriptionAr: 'إدارة الطاولات والمطبخ',
+    descriptionEn: 'Manage tables and kitchen',
+    contentAr: 'محتوى مطاعم',
+    contentEn: 'Restaurant content',
+    featureTitleAr: 'إدارة طاولات',
+    featureDescAr: 'ربط مباشر',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '7',
+    link: '/apps/pos',
+    plan: 'مميزة',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'نظام نقطة بيع متكامل',
+    shortDescEn: 'Integrated POS system',
+    descriptionAr: 'نظام نقاط بيع سحابي متقدم',
+    descriptionEn: 'Advanced cloud POS system',
+    contentAr: 'محتوى شامل',
+    contentEn: 'Comprehensive content',
+    featureTitleAr: 'سريع وموثوق',
+    featureDescAr: 'أداء فائق',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '8',
+    link: '/apps/restaurant',
+    plan: 'أساسية',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'حلول متكاملة للمطاعم',
+    shortDescEn: 'Integrated solutions',
+    descriptionAr: 'إدارة الطاولات والمطبخ',
+    descriptionEn: 'Manage tables and kitchen',
+    contentAr: 'محتوى مطاعم',
+    contentEn: 'Restaurant content',
+    featureTitleAr: 'إدارة طاولات',
+    featureDescAr: 'ربط مباشر',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+];
+

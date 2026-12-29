@@ -1,0 +1,1 @@
+"import{aj as t,af as r}from\"./index-87b322fb.js\";const n=t(\"newsletterStore\",{actions:{fetchSubscribers(e){return r.get(\"/newsletter/newsletter-subscribers\",{params:e})},fetchSubscriber(e){if(!e)throw new Error(\"ID is required to fetch a newsletter subscriber\");return r.get(`/newsletter/newsletter-subscribers/${e}`)}}});export{n};\n"

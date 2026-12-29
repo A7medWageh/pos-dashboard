@@ -1,0 +1,86 @@
+/* Privacy / Terms — live card and dialog geometry. */
+
+.privacy-settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.privacy-settings-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 700px) {
+  .privacy-settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.privacy-settings-card {
+  border: 1px solid var(--ds-border);
+  border-radius: var(--ds-radius-card);
+  background: var(--ds-card);
+  box-shadow: var(--ds-shadow-xs);
+  min-block-size: 72px;
+  overflow: hidden;
+}
+
+.privacy-settings-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-block-size: 72px;
+  padding-block: 16px;
+  padding-inline: 20px;
+}
+
+.privacy-settings-card__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--ds-fg);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.privacy-settings-card__edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--ds-radius-sm);
+  background: transparent;
+  color: var(--ds-primary);
+  cursor: pointer;
+  block-size: 32px;
+  inline-size: 32px;
+}
+
+.privacy-settings-card__edit:hover {
+  background: var(--ds-primary-soft);
+}
+
+.privacy-dialog__header-info,
+.terms-dialog__header-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-inline-size: 0;
+}
+
+.privacy-dialog__header-icon,
+.terms-dialog__header-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  inline-size: 32px;
+  block-size: 32px;
+  border-radius: var(--ds-radius-sm);
+  background-color: var(--ds-primary-soft);
+  color: var(--ds-primary-text);
+}

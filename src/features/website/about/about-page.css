@@ -1,0 +1,237 @@
+/* Minimal Vuetify field scaffolding the live bundle relies on (about.css only
+   overrides visuals). Scoped to the about page to avoid touching other views. */
+.about-edit-page .v-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-inline-size: 0;
+  inline-size: 100%;
+}
+
+.about-edit-page .v-input__control {
+  display: flex;
+  flex-direction: column;
+  inline-size: 100%;
+}
+
+.about-edit-page .v-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-block-size: 42px;
+}
+
+.about-edit-page .v-field__field {
+  display: flex;
+  flex: 1 1 auto;
+  min-inline-size: 0;
+}
+
+.about-edit-page .v-field__input {
+  inline-size: 100%;
+  min-block-size: 40px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 21px;
+  padding-block: 7px;
+  padding-inline: 16px;
+}
+
+.about-edit-page textarea.v-field__input {
+  min-block-size: 77px;
+  resize: vertical;
+}
+
+.about-edit-page .v-field__input::placeholder {
+  color: var(--ds-muted-fg);
+  opacity: 1;
+}
+
+.about-edit-page .about-loading-spinner {
+  display: block;
+  inline-size: 48px;
+  block-size: 48px;
+  border: 3px solid var(--ds-primary-soft);
+  border-block-start-color: var(--ds-primary);
+  border-radius: 50%;
+  animation: about-spin 0.8s linear infinite;
+}
+
+@keyframes about-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.about-edit-page .table-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.about-edit-page .table-actions__btn {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--ds-control-h-sm);
+  block-size: var(--ds-control-h-sm);
+  padding: 0;
+  border: none;
+  border-radius: var(--ds-radius-sm);
+  background: transparent;
+  color: var(--ds-muted-fg);
+  cursor: pointer;
+  transition: background-color 0.15s var(--ds-ease-enter), color 0.15s var(--ds-ease-enter);
+}
+
+.about-edit-page .table-actions__btn:hover {
+  background-color: var(--ds-accent);
+  color: var(--ds-fg);
+}
+
+.about-edit-page .table-actions__btn--delete {
+  color: var(--ds-destructive);
+}
+
+.about-edit-page .table-actions__btn--delete:hover {
+  background-color: var(--ds-destructive-soft);
+  color: var(--ds-destructive);
+}
+
+.about-edit-page .table-actions__btn svg {
+  display: block;
+  inline-size: 16px;
+  block-size: 16px;
+}
+
+.about-edit-page .d-flex {
+  display: flex;
+}
+
+.about-edit-page .justify-space-between {
+  justify-content: space-between;
+}
+
+.about-edit-page .align-center {
+  align-items: center;
+}
+
+.about-edit-page .mb-2 {
+  margin-block-end: 8px;
+}
+
+.about-edit-page .text-caption {
+  color: var(--ds-muted-fg);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.about-edit-page .font-weight-bold {
+  font-weight: 700;
+}
+
+/* Shared dialog primitives used by the About dialogs (live global sheet). */
+.ds-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-block-size: var(--ds-control-h);
+  padding-block: 8px;
+  padding-inline: 12px;
+  border: 1px solid var(--ds-border);
+  border-radius: var(--ds-radius);
+  color: var(--ds-fg);
+  font-size: 14px;
+}
+
+.ds-confirm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.ds-confirm__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 48px;
+  block-size: 48px;
+  border-radius: 50%;
+  background: var(--ds-destructive-soft);
+  color: var(--ds-destructive);
+  margin-block-end: 4px;
+}
+
+.ds-confirm__title {
+  margin: 0;
+  color: var(--ds-fg);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ds-confirm__text {
+  margin: 0;
+  color: var(--ds-muted-fg);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.ds-control--area {
+  block-size: auto;
+  min-block-size: 96px;
+  padding-block: 8px;
+  resize: vertical;
+}
+
+/* Vuetify compact textareas inside the live About dialogs (rows define height). */
+/* Live textareas have no own border (the field wrapper draws it): rows * 21 + 14.
+   The clone border sits on the textarea itself, so trim 0.8px per side to keep 56/77. */
+.ds-dialog textarea.ds-control {
+  min-block-size: 0;
+  padding-block: 6.2px;
+  line-height: 21px;
+}
+
+/* Vuetify layout utilities used inside the live About dialogs. */
+.ds-dialog .justify-center {
+  justify-content: center;
+}
+
+.ds-dialog .w-100 {
+  inline-size: 100%;
+}
+
+.ds-dialog .me-1 {
+  margin-inline-end: 4px;
+}
+
+/* Vuetify utilities used by the live About tables (th alignment, empty rows). */
+.about-standard-table thead th.text-center {
+  text-align: center;
+}
+
+.about-standard-table tbody td.py-4 {
+  padding-block: 16px;
+}
+
+.about-standard-table tbody td.text-medium-emphasis {
+  color: var(--ds-muted-fg);
+}
+
+/* Live add buttons render the mdi-plus icon with an extra me-1 (4px) margin. */
+.about-action-pill-btn > svg:first-child,
+.about-banner-add-btn > svg:first-child {
+  margin-inline-end: 4px;
+}

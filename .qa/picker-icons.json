@@ -1,0 +1,639 @@
+[
+ {
+  "name": "mdi:rocket-launch",
+  "titleAr": "انطلاق وسرعة",
+  "titleEn": "Rocket Launch",
+  "category": "features",
+  "keywords": "rocket launch fast speed صاروخ انطلاق سرعة أداء سريع"
+ },
+ {
+  "name": "mdi:star",
+  "titleAr": "نجمة مميزة",
+  "titleEn": "Star",
+  "category": "features",
+  "keywords": "star favorite rating نجمة مفضل تقييم مميز"
+ },
+ {
+  "name": "mdi:star-outline",
+  "titleAr": "نجمة مفرغة",
+  "titleEn": "Star Outline",
+  "category": "features",
+  "keywords": "star outline نجمة تقييم"
+ },
+ {
+  "name": "mdi:shield-check",
+  "titleAr": "حماية موثوقة",
+  "titleEn": "Shield Check",
+  "category": "features",
+  "keywords": "shield check secure trust درع حماية أمان موثوق"
+ },
+ {
+  "name": "mdi:lightning-bolt",
+  "titleAr": "سرعة فائقة",
+  "titleEn": "Lightning Bolt",
+  "category": "features",
+  "keywords": "lightning bolt speed fast برق سرعة كفاءة طاقة"
+ },
+ {
+  "name": "mdi:fire",
+  "titleAr": "الأكثر طلباً",
+  "titleEn": "Trending / Fire",
+  "category": "features",
+  "keywords": "fire hot trending رائج حار إقبال نار"
+ },
+ {
+  "name": "mdi:trophy",
+  "titleAr": "كأس الجودة",
+  "titleEn": "Trophy",
+  "category": "features",
+  "keywords": "trophy award cup win كأس بطولة جائزة إنجاز"
+ },
+ {
+  "name": "mdi:crown",
+  "titleAr": "باقة مميزة",
+  "titleEn": "Crown",
+  "category": "features",
+  "keywords": "crown vip king premium تاج مميز ملكي فخم"
+ },
+ {
+  "name": "mdi:medal",
+  "titleAr": "وسام التميز",
+  "titleEn": "Medal",
+  "category": "features",
+  "keywords": "medal award badge وسام ميدالية تكريم"
+ },
+ {
+  "name": "mdi:check-decagram",
+  "titleAr": "اعتماد رسمي",
+  "titleEn": "Verified",
+  "category": "features",
+  "keywords": "verified badge check موثق رسمي اعتماد صحيح"
+ },
+ {
+  "name": "mdi:diamond-stone",
+  "titleAr": "قيمة مضافة",
+  "titleEn": "Diamond",
+  "category": "features",
+  "keywords": "diamond precious value الماس جوهرة قيمة"
+ },
+ {
+  "name": "mdi:sparkles",
+  "titleAr": "حلول ذكية",
+  "titleEn": "Sparkles",
+  "category": "features",
+  "keywords": "sparkles ai magic smart ذكاء بريق تميز ابتكار"
+ },
+ {
+  "name": "mdi:heart",
+  "titleAr": "تجربة محبوبة",
+  "titleEn": "Heart",
+  "category": "features",
+  "keywords": "heart love care قلب محبة رضا عملاء"
+ },
+ {
+  "name": "mdi:thumb-up",
+  "titleAr": "جودة معتمدة",
+  "titleEn": "Thumbs Up",
+  "category": "features",
+  "keywords": "thumb up like approve إعجاب موافقة جودة ممتاز"
+ },
+ {
+  "name": "mdi:bell-ring",
+  "titleAr": "إشعارات لحظية",
+  "titleEn": "Bell Notifications",
+  "category": "features",
+  "keywords": "bell ring alert notification جرس تنبيه إشعار لحظي"
+ },
+ {
+  "name": "mdi:bullhorn",
+  "titleAr": "تسويق وإعلانات",
+  "titleEn": "Bullhorn",
+  "category": "features",
+  "keywords": "bullhorn announce marketing تسويق إعلان مكبر صوت"
+ },
+ {
+  "name": "mdi:gift",
+  "titleAr": "عروض وهدايا",
+  "titleEn": "Gift",
+  "category": "features",
+  "keywords": "gift bonus reward هدية مكافأة بونص خصم"
+ },
+ {
+  "name": "mdi:compass",
+  "titleAr": "توجيه واستكشاف",
+  "titleEn": "Compass",
+  "category": "features",
+  "keywords": "compass guide direction بوصلة توجيه استكشاف مسار"
+ },
+ {
+  "name": "mdi:cash-register",
+  "titleAr": "نقاط البيع والكاشير",
+  "titleEn": "Cash Register",
+  "category": "pos",
+  "keywords": "pos cash register cashier كاشير نقاط بيع جهاز محاسبة"
+ },
+ {
+  "name": "mdi:store",
+  "titleAr": "إدارة المتاجر",
+  "titleEn": "Store",
+  "category": "pos",
+  "keywords": "store shop market محل متجر دكان متجر إلكتروني"
+ },
+ {
+  "name": "mdi:storefront",
+  "titleAr": "واجهة المحل",
+  "titleEn": "Storefront",
+  "category": "pos",
+  "keywords": "storefront shop facade فرع واجهة متجر معرض"
+ },
+ {
+  "name": "mdi:cart",
+  "titleAr": "سلة المشتريات",
+  "titleEn": "Shopping Cart",
+  "category": "pos",
+  "keywords": "cart shopping basket عربة سلة مشتريات تسوق طلبات"
+ },
+ {
+  "name": "mdi:cart-check",
+  "titleAr": "إتمام الطلب",
+  "titleEn": "Cart Check",
+  "category": "pos",
+  "keywords": "cart check done order سلة مكتملة إتمام بيع شراء"
+ },
+ {
+  "name": "mdi:barcode-scan",
+  "titleAr": "قارئ الباركود",
+  "titleEn": "Barcode Scanner",
+  "category": "pos",
+  "keywords": "barcode scan reader باركود مسح قراءة باركود منتجات"
+ },
+ {
+  "name": "mdi:qrcode-scan",
+  "titleAr": "مسح رمز QR",
+  "titleEn": "QR Code Scan",
+  "category": "pos",
+  "keywords": "qrcode scan qr كود كيو ار فاتورة إلكترونية مسح"
+ },
+ {
+  "name": "mdi:receipt",
+  "titleAr": "الفواتير والإيصالات",
+  "titleEn": "Receipt",
+  "category": "pos",
+  "keywords": "receipt invoice bill فاتورة إيصال سند قبض طباعة"
+ },
+ {
+  "name": "mdi:tag",
+  "titleAr": "التسعير والباركود",
+  "titleEn": "Price Tag",
+  "category": "pos",
+  "keywords": "tag price label سعر تسعير بطاقة صنف ملصق"
+ },
+ {
+  "name": "mdi:sale",
+  "titleAr": "العروض والخصومات",
+  "titleEn": "Discount & Sale",
+  "category": "pos",
+  "keywords": "sale discount offer تخفيض خصم عرض تنزيلات بروموكود"
+ },
+ {
+  "name": "mdi:currency-usd",
+  "titleAr": "عملات ومدفوعات",
+  "titleEn": "Currency",
+  "category": "pos",
+  "keywords": "currency usd money dollar عملة دولار فلوس مدفوعات"
+ },
+ {
+  "name": "mdi:cash",
+  "titleAr": "الدفع النقدي",
+  "titleEn": "Cash",
+  "category": "pos",
+  "keywords": "cash money paper نقد كاش سيولة دراهم أموال"
+ },
+ {
+  "name": "mdi:cash-multiple",
+  "titleAr": "إدارة النقدية",
+  "titleEn": "Cash Multiple",
+  "category": "pos",
+  "keywords": "cash multiple صندوق خزينة يومية نقدية ميزانية"
+ },
+ {
+  "name": "mdi:credit-card",
+  "titleAr": "مدفوعات إلكترونية",
+  "titleEn": "Credit Card",
+  "category": "pos",
+  "keywords": "credit card payment مدى فيزا بطاقة بنكية دفع شبكة"
+ },
+ {
+  "name": "mdi:wallet",
+  "titleAr": "المحفظة الإلكترونية",
+  "titleEn": "Digital Wallet",
+  "category": "pos",
+  "keywords": "wallet balance credit محفظة رصيد حساب إيداع"
+ },
+ {
+  "name": "mdi:bank",
+  "titleAr": "الحسابات البنكية",
+  "titleEn": "Bank",
+  "category": "pos",
+  "keywords": "bank account transfer بنك مصرف تحويل بنكي حساب"
+ },
+ {
+  "name": "mdi:scale",
+  "titleAr": "الميزان الإلكتروني",
+  "titleEn": "Digital Scale",
+  "category": "pos",
+  "keywords": "scale weight gram ميزان وزن جرام كيلو لحوم خضار"
+ },
+ {
+  "name": "mdi:truck-delivery",
+  "titleAr": "الشحن والتوصيل",
+  "titleEn": "Delivery Truck",
+  "category": "pos",
+  "keywords": "delivery truck shipping شحن توصيل ديليفري مندوب نقل"
+ },
+ {
+  "name": "mdi:package-variant-closed",
+  "titleAr": "إدارة المخزون",
+  "titleEn": "Inventory Package",
+  "category": "pos",
+  "keywords": "package box inventory warehouse مخزون مستودع طرد بضائع"
+ },
+ {
+  "name": "mdi:monitor",
+  "titleAr": "شاشة وحاسوب",
+  "titleEn": "Monitor",
+  "category": "tech",
+  "keywords": "monitor screen desktop pc شاشة حاسوب كمبيوتر مكتبي عرض"
+ },
+ {
+  "name": "mdi:laptop",
+  "titleAr": "حاسوب محمول",
+  "titleEn": "Laptop",
+  "category": "tech",
+  "keywords": "laptop portable notebook لابتوب جهاز متنقل محمول"
+ },
+ {
+  "name": "mdi:tablet",
+  "titleAr": "أجهزة لوحية (تابلت)",
+  "titleEn": "Tablet",
+  "category": "tech",
+  "keywords": "tablet ipad touch تابلت ايباد لوحي لمس"
+ },
+ {
+  "name": "mdi:cellphone",
+  "titleAr": "تطبيقات الجوال",
+  "titleEn": "Mobile App",
+  "category": "tech",
+  "keywords": "cellphone mobile phone smartphone جوال هاتف موبايل ذكي"
+ },
+ {
+  "name": "mdi:printer",
+  "titleAr": "طابعات وتقارير",
+  "titleEn": "Printer",
+  "category": "tech",
+  "keywords": "printer print paper طابعة تقارير ورق طباعة ليزر"
+ },
+ {
+  "name": "mdi:printer-pos",
+  "titleAr": "طابعة الفواتير الحرارية",
+  "titleEn": "POS Receipt Printer",
+  "category": "tech",
+  "keywords": "printer pos thermal receipt طابعة فواتير حرارية كاشير إيصالات"
+ },
+ {
+  "name": "mdi:database",
+  "titleAr": "قواعد البيانات",
+  "titleEn": "Database",
+  "category": "tech",
+  "keywords": "database data storage sql قاعدة بيانات حفظ بيانات أرشفة"
+ },
+ {
+  "name": "mdi:server",
+  "titleAr": "خوادم مستقرة",
+  "titleEn": "Server",
+  "category": "tech",
+  "keywords": "server hosting network خادم سيرفر استضافة استقرار شبكة"
+ },
+ {
+  "name": "mdi:cloud",
+  "titleAr": "حلول سحابية",
+  "titleEn": "Cloud System",
+  "category": "tech",
+  "keywords": "cloud saas online سحابة نظام سحابي أونلاين كلاود"
+ },
+ {
+  "name": "mdi:cloud-sync",
+  "titleAr": "مزامنة فورية",
+  "titleEn": "Cloud Sync",
+  "category": "tech",
+  "keywords": "cloud sync real-time مزامنة فورية تحديث سحابي ربط لحظي"
+ },
+ {
+  "name": "mdi:cloud-upload",
+  "titleAr": "نسخ احتياطي آمن",
+  "titleEn": "Cloud Backup",
+  "category": "tech",
+  "keywords": "cloud upload backup نسخ احتياطي حفظ أمان رفع"
+ },
+ {
+  "name": "mdi:wifi",
+  "titleAr": "اتصال شبكي فائق",
+  "titleEn": "WiFi",
+  "category": "tech",
+  "keywords": "wifi wireless internet network واي فاي شبكة إنترنت اتصال"
+ },
+ {
+  "name": "mdi:bluetooth",
+  "titleAr": "اتصال بلوتوث",
+  "titleEn": "Bluetooth",
+  "category": "tech",
+  "keywords": "bluetooth connect wireless بلوتوث اتصال لاسلكي أجهزة"
+ },
+ {
+  "name": "mdi:cpu-64-bit",
+  "titleAr": "معالجة عالية السرعة",
+  "titleEn": "Fast CPU",
+  "category": "tech",
+  "keywords": "cpu processor chip معالج سرعة معالجة بيانات تقنية حديثة"
+ },
+ {
+  "name": "mdi:harddisk",
+  "titleAr": "سعة تخزينية غير محدودة",
+  "titleEn": "Storage Hard Disk",
+  "category": "tech",
+  "keywords": "harddisk storage capacity قرص صلب مساحة تخزين هارد"
+ },
+ {
+  "name": "mdi:power-plug",
+  "titleAr": "ربط وتكامل API",
+  "titleEn": "Plugin & API",
+  "category": "tech",
+  "keywords": "power plug integration api ربط تكامل برامج قابس ملحق"
+ },
+ {
+  "name": "mdi:chart-bar",
+  "titleAr": "تقارير بيانية",
+  "titleEn": "Bar Chart",
+  "category": "analytics",
+  "keywords": "chart bar statistics reports رسم بياني أعمدة تقارير إحصاء"
+ },
+ {
+  "name": "mdi:chart-line",
+  "titleAr": "مؤشرات الأداء",
+  "titleEn": "Line Chart",
+  "category": "analytics",
+  "keywords": "chart line analytics kpi مؤشر أداء نمو بياني خطي"
+ },
+ {
+  "name": "mdi:chart-pie",
+  "titleAr": "توزيع المبيعات",
+  "titleEn": "Pie Chart",
+  "category": "analytics",
+  "keywords": "chart pie distribution نسبة توزيع قطاعات مبيعات رسم دائري"
+ },
+ {
+  "name": "mdi:chart-timeline-variant",
+  "titleAr": "تقارير تفصيلية",
+  "titleEn": "Timeline Analytics",
+  "category": "analytics",
+  "keywords": "timeline stats analytics تقرير زمني فترات أرباح تفصيلي"
+ },
+ {
+  "name": "mdi:trending-up",
+  "titleAr": "نمو مستمر للأرباح",
+  "titleEn": "Trending Up",
+  "category": "analytics",
+  "keywords": "trending up growth profit نمو أرباح تصاعد تطور زيادة مبيعات"
+ },
+ {
+  "name": "mdi:finance",
+  "titleAr": "إدارة مالية متكاملة",
+  "titleEn": "Finance & Accounting",
+  "category": "analytics",
+  "keywords": "finance money accounting مالية محاسبة قيود أرباح خسائر"
+ },
+ {
+  "name": "mdi:calculator",
+  "titleAr": "حسابات دقيقة",
+  "titleEn": "Calculator",
+  "category": "analytics",
+  "keywords": "calculator math calculate آلة حاسبة حساب دقيق ضرائب ضريبة"
+ },
+ {
+  "name": "mdi:file-document",
+  "titleAr": "فواتير ومستندات",
+  "titleEn": "Documents",
+  "category": "analytics",
+  "keywords": "file document pdf report مستند وثيقة ملف أوراق عقود"
+ },
+ {
+  "name": "mdi:clipboard-text",
+  "titleAr": "جرد وقوائم أعمال",
+  "titleEn": "Audit & Checklist",
+  "category": "analytics",
+  "keywords": "clipboard checklist audit جرد تقرير متابعة قائمة مهام"
+ },
+ {
+  "name": "mdi:briefcase",
+  "titleAr": "إدارة الأعمال",
+  "titleEn": "Business Suitcase",
+  "category": "analytics",
+  "keywords": "briefcase business work حقيبة أعمال شركات مؤسسات إدارة"
+ },
+ {
+  "name": "mdi:poll",
+  "titleAr": "استطلاعات وإحصائيات",
+  "titleEn": "Poll & Stats",
+  "category": "analytics",
+  "keywords": "poll vote survey stats إحصاء استبيان بيانات أرقام"
+ },
+ {
+  "name": "mdi:table",
+  "titleAr": "جداول تفصيلية",
+  "titleEn": "Data Tables",
+  "category": "analytics",
+  "keywords": "table spreadsheet excel جداول بيانات إكسل تصدير قيود"
+ },
+ {
+  "name": "mdi:account",
+  "titleAr": "حسابات المستخدمين",
+  "titleEn": "User Account",
+  "category": "users",
+  "keywords": "user account profile شخص مستخدم حساب عميل فرد"
+ },
+ {
+  "name": "mdi:account-group",
+  "titleAr": "إدارة فريق العمل",
+  "titleEn": "Staff & Team",
+  "category": "users",
+  "keywords": "team staff group users موظفين كادر فريق عمل مستخدمين متعددين"
+ },
+ {
+  "name": "mdi:account-tie",
+  "titleAr": "صلاحيات المدراء",
+  "titleEn": "Managers & Roles",
+  "category": "users",
+  "keywords": "manager boss admin tie مدير مسؤول صلاحيات إشراف أدمن"
+ },
+ {
+  "name": "mdi:account-multiple-check",
+  "titleAr": "إدارة العملاء والموردين",
+  "titleEn": "Clients & Vendors",
+  "category": "users",
+  "keywords": "clients customers vendors عملاء موردين قاعدة زبائن ولاء"
+ },
+ {
+  "name": "mdi:face-agent",
+  "titleAr": "خدمة عملاء ممتازة",
+  "titleEn": "Customer Support",
+  "category": "users",
+  "keywords": "agent customer service support خدمة عملاء ممثل دعم استفسارات"
+ },
+ {
+  "name": "mdi:headset",
+  "titleAr": "دعم فني متواصل 24/7",
+  "titleEn": "Technical Support",
+  "category": "users",
+  "keywords": "headset support call center سماعة مركز اتصال مساعدة فنية"
+ },
+ {
+  "name": "mdi:phone",
+  "titleAr": "اتصال هاتفي مباشر",
+  "titleEn": "Phone Call",
+  "category": "users",
+  "keywords": "phone call hotline هاتف اتصال رقم موحد مكالمة مباشر"
+ },
+ {
+  "name": "mdi:email",
+  "titleAr": "مراسلات بريدية",
+  "titleEn": "Email Messaging",
+  "category": "users",
+  "keywords": "email mail envelope بريد إلكتروني رسائل إيميل إشعارات"
+ },
+ {
+  "name": "mdi:message-text",
+  "titleAr": "رسائل نصية SMS",
+  "titleEn": "SMS Messages",
+  "category": "users",
+  "keywords": "sms message text chat رسالة نصية قصيرة تنبيهات عملاء"
+ },
+ {
+  "name": "mdi:chat",
+  "titleAr": "محادثة فورية",
+  "titleEn": "Live Chat",
+  "category": "users",
+  "keywords": "chat live talk شات دردشة حوار محادثة فورية"
+ },
+ {
+  "name": "mdi:handshake",
+  "titleAr": "شراكات واتفاقيات",
+  "titleEn": "Partnership",
+  "category": "users",
+  "keywords": "handshake partner deal شراكة اتفاقية تعاون مصافحة نجاح"
+ },
+ {
+  "name": "mdi:help-circle",
+  "titleAr": "مركز المساعدة والأسئلة",
+  "titleEn": "Help & FAQ",
+  "category": "users",
+  "keywords": "help faq questions مساعدة أسئلة شائعة استفسار دليل استخدام"
+ },
+ {
+  "name": "mdi:cog",
+  "titleAr": "إعدادات وتخصيص",
+  "titleEn": "Settings & Config",
+  "category": "security",
+  "keywords": "cog gear settings config تروس إعدادات ضبط خيارات تخصيص"
+ },
+ {
+  "name": "mdi:tune",
+  "titleAr": "تخصيص متقدم",
+  "titleEn": "Customization Tune",
+  "category": "security",
+  "keywords": "tune slider filter تخصيص دقيق تحكم معايير فلاتر"
+ },
+ {
+  "name": "mdi:tools",
+  "titleAr": "صيانة وأدوات",
+  "titleEn": "Tools & Maintenance",
+  "category": "security",
+  "keywords": "tools repair maintenance أدوات عدة تصليح صيانة تحديث"
+ },
+ {
+  "name": "mdi:shield",
+  "titleAr": "حماية وتشفير البيانات",
+  "titleEn": "Security Shield",
+  "category": "security",
+  "keywords": "shield security safe protect حماية تشفير أمان درع وقاية"
+ },
+ {
+  "name": "mdi:lock",
+  "titleAr": "أمان وسرية تامة",
+  "titleEn": "Lock & Privacy",
+  "category": "security",
+  "keywords": "lock secure password قفل سرية كلمة مرور خصوصية"
+ },
+ {
+  "name": "mdi:key",
+  "titleAr": "مفاتيح وصلاحيات الدخول",
+  "titleEn": "Access Keys",
+  "category": "security",
+  "keywords": "key access authentication مفتاح صلاحية دخول تفويض"
+ },
+ {
+  "name": "mdi:security",
+  "titleAr": "نظام حماية متكامل",
+  "titleEn": "Full Security",
+  "category": "security",
+  "keywords": "security badge safe نظام أمني حماية متقدمة استقرار"
+ },
+ {
+  "name": "mdi:eye",
+  "titleAr": "مراقبة وشفافية",
+  "titleEn": "Monitoring & Logs",
+  "category": "security",
+  "keywords": "eye view watch surveillance عين مراقبة سجل عمليات شفافية"
+ },
+ {
+  "name": "mdi:refresh",
+  "titleAr": "تحديثات دورية مجانية",
+  "titleEn": "Auto Updates",
+  "category": "security",
+  "keywords": "refresh reload update sync تحديث دوري تجديد تلقائي مستمر"
+ },
+ {
+  "name": "mdi:download",
+  "titleAr": "تصدير وتنزيل البيانات",
+  "titleEn": "Download & Export",
+  "category": "security",
+  "keywords": "download export save تحميل تنزيل تصدير ملفات استخراج"
+ },
+ {
+  "name": "mdi:upload",
+  "titleAr": "استيراد سهل للمنتجات",
+  "titleEn": "Upload & Import",
+  "category": "security",
+  "keywords": "upload import file رفع استيراد ملفات إضافة سريعة"
+ },
+ {
+  "name": "mdi:clock-outline",
+  "titleAr": "توفير الوقت والجهد",
+  "titleEn": "Time Saving",
+  "category": "security",
+  "keywords": "clock time fast 24/7 وقت ساعة سرعة توفير زمن إنجاز"
+ },
+ {
+  "name": "mdi:calendar",
+  "titleAr": "جدولة ومواعيد دقيقة",
+  "titleEn": "Calendar & Scheduling",
+  "category": "security",
+  "keywords": "calendar schedule date تقويم مواعيد جدول تواريخ حجوزات"
+ },
+ {
+  "name": "mdi:speedometer",
+  "titleAr": "أداء عالي السرعة",
+  "titleEn": "High Performance",
+  "category": "security",
+  "keywords": "speedometer speed performance عداد سرعة كفاءة خفة أداء"
+ }
+]

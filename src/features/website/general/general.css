@@ -1,0 +1,220 @@
+/* General Settings — live card geometry and interactions. */
+
+.general-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.general-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .general-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.general-card {
+  border: 1px solid var(--ds-border);
+  border-radius: var(--ds-radius-card);
+  background: var(--ds-card);
+  box-shadow: var(--ds-shadow-xs);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  block-size: 100%;
+  inline-size: 100%;
+  min-block-size: 162px;
+}
+
+.general-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-end: 8px;
+  min-block-size: 32px;
+}
+
+.general-card__title {
+  margin: 0;
+  color: var(--ds-fg);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.general-card__edit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--ds-radius-sm);
+  background: transparent;
+  block-size: 32px;
+  color: var(--ds-muted-fg);
+  cursor: pointer;
+  inline-size: 32px;
+  transition: background-color .15s var(--ds-ease-enter), color .15s var(--ds-ease-enter);
+}
+
+.general-card__edit-btn:hover {
+  background: var(--ds-accent);
+  color: var(--ds-fg);
+}
+
+.general-card__edit-btn--active {
+  background: var(--ds-primary-soft);
+  color: var(--ds-primary);
+}
+
+.general-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.general-card__info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-block-end: 1px solid var(--ds-border);
+  gap: 16px;
+  padding-block: 10px;
+}
+
+.general-card__info-row--last {
+  border-block-end: none;
+  padding-block-end: 4px;
+}
+
+.general-card__label {
+  color: var(--ds-muted-fg);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.general-card__value {
+  overflow: hidden;
+  color: var(--ds-fg);
+  font-size: 14px;
+  font-weight: 500;
+  max-inline-size: 60%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.general-card__input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.general-card__field-label {
+  color: var(--ds-fg);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: start;
+}
+
+.general-card__text-input {
+  border: 1px solid var(--ds-input);
+  border-radius: var(--ds-radius);
+  background: var(--ds-card);
+  block-size: var(--ds-control-h);
+  color: var(--ds-fg);
+  font-size: 14px;
+  inline-size: 100%;
+  outline: none !important;
+  padding-inline: 12px;
+  transition: border-color .15s var(--ds-ease-enter), box-shadow .15s var(--ds-ease-enter);
+}
+
+.general-card__text-input::placeholder {
+  color: var(--ds-muted-fg);
+  font-size: 13px;
+  opacity: .8;
+}
+
+.general-card__text-input:focus {
+  border-color: var(--ds-primary);
+  box-shadow: 0 0 0 3px var(--ds-primary-soft);
+}
+
+.general-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-block-start: 12px;
+}
+
+.general-card__status {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--ds-radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  gap: 6px;
+  line-height: 20px;
+  padding-block: 2px;
+  padding-inline: 10px;
+  white-space: nowrap;
+}
+
+.general-card__status.is-on {
+  background: var(--ds-success-soft);
+  color: var(--ds-success);
+}
+
+.general-card__status.is-off {
+  background: var(--ds-muted);
+  color: var(--ds-muted-fg);
+}
+
+.general-card__switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-block-end: 1px solid var(--ds-border);
+  gap: 12px;
+  padding-block: 8px;
+}
+
+.general-card__switch-row:last-child {
+  border-block-end: none;
+}
+
+.general-card__save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: var(--ds-radius);
+  background: var(--ds-primary);
+  block-size: var(--ds-control-h);
+  color: var(--ds-primary-fg);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  gap: 6px;
+  padding-inline: 14px;
+  transition: filter .15s var(--ds-ease-enter);
+  white-space: nowrap;
+  min-inline-size: 80px;
+}
+
+.general-card__save-btn:hover {
+  filter: brightness(.92);
+}
+
+.general-card__save-btn:disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}

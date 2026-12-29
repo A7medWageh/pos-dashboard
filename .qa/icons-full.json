@@ -1,0 +1,730 @@
+[
+ {
+  "name": "mdi:rocket-launch",
+  "titleAr": "انطلاق وسرعة",
+  "titleEn": "Rocket Launch",
+  "category": "features",
+  "keywords": "rocket launch fast speed صاروخ انطلاق سرعة أداء سريع",
+  "body": "<path fill=\"currentColor\" d=\"m13.13 22.19l-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27l-2.77 6.1M5.64 12.5l-3.83-1.63l6.1-2.77C7 9.46 6.22 10.93 5.64 12.5M21.61 2.39S16.66.269 11 5.93c-2.19 2.19-3.5 4.6-4.35 6.71c-.28.75-.09 1.57.46 2.13l2.13 2.12c.55.56 1.37.74 2.12.46A19.1 19.1 0 0 0 18.07 13c5.66-5.66 3.54-10.61 3.54-10.61m-7.07 7.07c-.78-.78-.78-2.05 0-2.83s2.05-.78 2.83 0c.77.78.78 2.05 0 2.83c-.78.78-2.05.78-2.83 0m-5.66 7.07l-1.41-1.41l1.41 1.41M6.24 22l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83 22h1.41M2 22h1.41l4.77-4.76l-1.42-1.41L2 20.59V22m0-2.83l4.09-4.08c-.21-.3-.36-.62-.45-.97L2 17.76v1.41Z\"/>"
+ },
+ {
+  "name": "mdi:star",
+  "titleAr": "نجمة مميزة",
+  "titleEn": "Star",
+  "category": "features",
+  "keywords": "star favorite rating نجمة مفضل تقييم مميز",
+  "body": "<path fill=\"currentColor\" d=\"M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.62L12 2L9.19 8.62L2 9.24l5.45 4.73L5.82 21L12 17.27Z\"/>"
+ },
+ {
+  "name": "mdi:star-outline",
+  "titleAr": "نجمة مفرغة",
+  "titleEn": "Star Outline",
+  "category": "features",
+  "keywords": "star outline نجمة تقييم",
+  "body": "<path fill=\"currentColor\" d=\"m12 15.39l-3.76 2.27l.99-4.28l-3.32-2.88l4.38-.37L12 6.09l1.71 4.04l4.38.37l-3.32 2.88l.99 4.28M22 9.24l-7.19-.61L12 2L9.19 8.63L2 9.24l5.45 4.73L5.82 21L12 17.27L18.18 21l-1.64-7.03L22 9.24Z\"/>"
+ },
+ {
+  "name": "mdi:shield-check",
+  "titleAr": "حماية موثوقة",
+  "titleEn": "Shield Check",
+  "category": "features",
+  "keywords": "shield check secure trust درع حماية أمان موثوق",
+  "body": "<path fill=\"currentColor\" d=\"m10 17l-4-4l1.41-1.41L10 14.17l6.59-6.59L18 9m-6-8L3 5v6c0 5.55 3.84 10.74 9 12c5.16-1.26 9-6.45 9-12V5l-9-4Z\"/>"
+ },
+ {
+  "name": "mdi:lightning-bolt",
+  "titleAr": "سرعة فائقة",
+  "titleEn": "Lightning Bolt",
+  "category": "features",
+  "keywords": "lightning bolt speed fast برق سرعة كفاءة طاقة",
+  "body": "<path fill=\"currentColor\" d=\"M11 15H6l7-14v8h5l-7 14v-8Z\"/>"
+ },
+ {
+  "name": "mdi:fire",
+  "titleAr": "الأكثر طلباً",
+  "titleEn": "Trending / Fire",
+  "category": "features",
+  "keywords": "fire hot trending رائج حار إقبال نار",
+  "body": "<path fill=\"currentColor\" d=\"m15.9 18.5l6 1.6l-.4 1.9l-9.4-2.5L2.7 22l-.5-1.9l6-1.6l-6.1-1.6l.5-1.9l9.4 2.5l9.4-2.5l.5 1.9l-6 1.6m.17-10.58c-.16-.22-.36-.42-.57-.59c-.45-.43-1-.74-1.44-1.2C13 5.08 12.79 3.34 13.44 2c-.65.17-1.26.54-1.77.95C9.84 4.46 9.11 7.1 10 9.38c0 .07.04.15.04.24c0 .16-.11.3-.25.38a.512.512 0 0 1-.57-.23c-.8-1.03-.93-2.51-.38-3.7c-1.19.99-1.84 2.65-1.73 4.22c.02.36.07.71.19 1.07c.11.44.29.87.52 1.25c.75 1.25 2.08 2.15 3.5 2.33c1.52.2 3.14-.09 4.31-1.15c1.3-1.2 1.77-3.12 1.08-4.79l-.1-.17c-.14-.33-.33-.63-.57-.9l.03-.01m-2.24 4.55c-.2.18-.52.36-.78.44c-.79.28-1.59-.12-2.05-.6c.84-.2 1.34-.84 1.5-1.48c.11-.58-.11-1.05-.21-1.61c-.08-.53-.07-.99.13-1.49c.13.27.27.55.44.77c.55.72 1.41 1.04 1.59 2c.02.13.05.22.05.33c0 .6-.24 1.24-.68 1.64\"/>"
+ },
+ {
+  "name": "mdi:trophy",
+  "titleAr": "كأس الجودة",
+  "titleEn": "Trophy",
+  "category": "features",
+  "keywords": "trophy award cup win كأس بطولة جائزة إنجاز",
+  "body": "<path fill=\"currentColor\" d=\"M18 2c-.9 0-2 1-2 2H8c0-1-1.1-2-2-2H2v9c0 1 1 2 2 2h2.2c.4 2 1.7 3.7 4.8 4v2.08C8 19.54 8 22 8 22h8s0-2.46-3-2.92V17c3.1-.3 4.4-2 4.8-4H20c1 0 2-1 2-2V2h-4M6 11H4V4h2v7m14 0h-2V4h2v7Z\"/>"
+ },
+ {
+  "name": "mdi:crown",
+  "titleAr": "باقة مميزة",
+  "titleEn": "Crown",
+  "category": "features",
+  "keywords": "crown vip king premium تاج مميز ملكي فخم",
+  "body": "<path fill=\"currentColor\" d=\"M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5m14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1Z\"/>"
+ },
+ {
+  "name": "mdi:medal",
+  "titleAr": "وسام التميز",
+  "titleEn": "Medal",
+  "category": "features",
+  "keywords": "medal award badge وسام ميدالية تكريم",
+  "body": "<path fill=\"currentColor\" d=\"M20 2H4v2l5.81 4.36a7.004 7.004 0 0 0-4.46 8.84a6.996 6.996 0 0 0 8.84 4.46a7 7 0 0 0 0-13.3L20 4V2m-5.06 17.5L12 17.78L9.06 19.5l.78-3.33l-2.59-2.24l3.41-.29L12 10.5l1.34 3.14l3.41.29l-2.59 2.24l.78 3.33Z\"/>"
+ },
+ {
+  "name": "mdi:check-decagram",
+  "titleAr": "اعتماد رسمي",
+  "titleEn": "Verified",
+  "category": "features",
+  "keywords": "verified badge check موثق رسمي اعتماد صحيح",
+  "body": "<path fill=\"currentColor\" d=\"m23 12l-2.44-2.78l.34-3.68l-3.61-.82l-1.89-3.18L12 3L8.6 1.54L6.71 4.72l-3.61.81l.34 3.68L1 12l2.44 2.78l-.34 3.69l3.61.82l1.89 3.18L12 21l3.4 1.46l1.89-3.18l3.61-.82l-.34-3.68L23 12m-13 5l-4-4l1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8Z\"/>"
+ },
+ {
+  "name": "mdi:diamond-stone",
+  "titleAr": "قيمة مضافة",
+  "titleEn": "Diamond",
+  "category": "features",
+  "keywords": "diamond precious value الماس جوهرة قيمة",
+  "body": "<path fill=\"currentColor\" d=\"M16 9h3l-5 7m-4-7h4l-2 8M5 9h3l2 7m5-12h2l2 3h-3m-5-3h2l1 3h-4M7 4h2L8 7H5m1-5L2 8l10 14L22 8l-4-6H6Z\"/>"
+ },
+ {
+  "name": "mdi:sparkles",
+  "titleAr": "حلول ذكية",
+  "titleEn": "Sparkles",
+  "category": "features",
+  "keywords": "sparkles ai magic smart ذكاء بريق تميز ابتكار",
+  "body": ""
+ },
+ {
+  "name": "mdi:heart",
+  "titleAr": "تجربة محبوبة",
+  "titleEn": "Heart",
+  "category": "features",
+  "keywords": "heart love care قلب محبة رضا عملاء",
+  "body": "<path fill=\"currentColor\" d=\"m12 21.35l-1.45-1.32C5.4 15.36 2 12.27 2 8.5C2 5.41 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.08C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.41 22 8.5c0 3.77-3.4 6.86-8.55 11.53L12 21.35Z\"/>"
+ },
+ {
+  "name": "mdi:thumb-up",
+  "titleAr": "جودة معتمدة",
+  "titleEn": "Thumbs Up",
+  "category": "features",
+  "keywords": "thumb up like approve إعجاب موافقة جودة ممتاز",
+  "body": "<path fill=\"currentColor\" d=\"M23 10a2 2 0 0 0-2-2h-6.32l.96-4.57c.02-.1.03-.21.03-.32c0-.41-.17-.79-.44-1.06L14.17 1L7.59 7.58C7.22 7.95 7 8.45 7 9v10a2 2 0 0 0 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2M1 21h4V9H1v12Z\"/>"
+ },
+ {
+  "name": "mdi:bell-ring",
+  "titleAr": "إشعارات لحظية",
+  "titleEn": "Bell Notifications",
+  "category": "features",
+  "keywords": "bell ring alert notification جرس تنبيه إشعار لحظي",
+  "body": "<path fill=\"currentColor\" d=\"M21 19v1H3v-1l2-2v-6c0-3.1 2.03-5.83 5-6.71V4a2 2 0 0 1 2-2a2 2 0 0 1 2 2v.29c2.97.88 5 3.61 5 6.71v6l2 2m-7 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2m9.75-17.81l-1.42 1.42A8.982 8.982 0 0 1 21 11h2c0-2.93-1.16-5.75-3.25-7.81M1 11h2c0-2.4.96-4.7 2.67-6.39L4.25 3.19A10.96 10.96 0 0 0 1 11Z\"/>"
+ },
+ {
+  "name": "mdi:bullhorn",
+  "titleAr": "تسويق وإعلانات",
+  "titleEn": "Bullhorn",
+  "category": "features",
+  "keywords": "bullhorn announce marketing تسويق إعلان مكبر صوت",
+  "body": "<path fill=\"currentColor\" d=\"M12 8H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h1v4a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-4h3l5 4V4l-5 4m9.5 4c0 1.71-.96 3.26-2.5 4V8c1.53.75 2.5 2.3 2.5 4Z\"/>"
+ },
+ {
+  "name": "mdi:gift",
+  "titleAr": "عروض وهدايا",
+  "titleEn": "Gift",
+  "category": "features",
+  "keywords": "gift bonus reward هدية مكافأة بونص خصم",
+  "body": "<path fill=\"currentColor\" d=\"M9.06 1.93C7.17 1.92 5.33 3.74 6.17 6H3a2 2 0 0 0-2 2v2a1 1 0 0 0 1 1h9V8h2v3h9a1 1 0 0 0 1-1V8a2 2 0 0 0-2-2h-3.17C19 2.73 14.6.42 12.57 3.24L12 4l-.57-.78c-.63-.89-1.5-1.28-2.37-1.29M9 4c.89 0 1.34 1.08.71 1.71C9.08 6.34 8 5.89 8 5a1 1 0 0 1 1-1m6 0c.89 0 1.34 1.08.71 1.71c-.63.63-1.71.18-1.71-.71a1 1 0 0 1 1-1M2 12v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-8h-9v8h-2v-8H2Z\"/>"
+ },
+ {
+  "name": "mdi:compass",
+  "titleAr": "توجيه واستكشاف",
+  "titleEn": "Compass",
+  "category": "features",
+  "keywords": "compass guide direction بوصلة توجيه استكشاف مسار",
+  "body": "<path fill=\"currentColor\" d=\"M14.19 14.19L6 18l3.81-8.19L18 6m-6-4A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 8.9a1.1 1.1 0 0 0-1.1 1.1a1.1 1.1 0 0 0 1.1 1.1a1.1 1.1 0 0 0 1.1-1.1a1.1 1.1 0 0 0-1.1-1.1Z\"/>"
+ },
+ {
+  "name": "mdi:cash-register",
+  "titleAr": "نقاط البيع والكاشير",
+  "titleEn": "Cash Register",
+  "category": "pos",
+  "keywords": "pos cash register cashier كاشير نقاط بيع جهاز محاسبة",
+  "body": "<path fill=\"currentColor\" d=\"M2 17h20v4H2v-4M6.25 7H9V6H6V3h8v3h-3v1h6.8c1 0 2 1 2.2 2l.5 7h-17l.55-7c0-1 1-2 2.2-2M13 9v2h5V9h-5M6 9v1h2V9H6m3 0v1h2V9H9m-3 2v1h2v-1H6m3 0v1h2v-1H9m-3 2v1h2v-1H6m3 0v1h2v-1H9M7 4v1h6V4H7Z\"/>"
+ },
+ {
+  "name": "mdi:store",
+  "titleAr": "إدارة المتاجر",
+  "titleEn": "Store",
+  "category": "pos",
+  "keywords": "store shop market محل متجر دكان متجر إلكتروني",
+  "body": "<path fill=\"currentColor\" d=\"M13 3a9 9 0 0 0-9 9H1l3.89 3.89l.07.14L9 12H6a7 7 0 0 1 7-7a7 7 0 0 1 7 7a7 7 0 0 1-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.896 8.896 0 0 0 13 21a9 9 0 0 0 9-9a9 9 0 0 0-9-9Z\"/>"
+ },
+ {
+  "name": "mdi:storefront",
+  "titleAr": "واجهة المحل",
+  "titleEn": "Storefront",
+  "category": "pos",
+  "keywords": "storefront shop facade فرع واجهة متجر معرض",
+  "body": "<path fill=\"currentColor\" d=\"M5.06 3c-.43 0-.84.14-1.22.42c-.38.28-.6.64-.7 1.08L2.11 8.91c-.25 1.09-.05 2.01.58 2.82c.12.12.24.24.35.34c.59.57 1.24.93 2.18.93c.94 0 1.69-.41 2.25-.95c.63.62 1.39.95 2.33.95c.84 0 1.64-.37 2.2-.93c.68.63 1.45.93 2.3.93c.87 0 1.61-.33 2.24-.95c.57.57 1.32.95 2.27.95s1.62-.35 2.19-.94c.09-.09.18-.19.28-.29c.66-.82.86-1.77.61-2.86L20.86 4.5c-.13-.44-.36-.8-.73-1.08A1.88 1.88 0 0 0 18.94 3m-.05 1.97l1.08 4.41c.09.43 0 .82-.28 1.17c-.25.31-.56.45-.94.45c-.31 0-.58-.1-.8-.34c-.22-.23-.34-.5-.37-.82L16.97 5M5.06 5h1.97l-.61 4.84C6.3 10.63 5.91 11 5.25 11c-.41 0-.72-.14-.94-.45c-.28-.35-.37-.74-.28-1.17M9.05 5H11v4.7c0 .35-.11.65-.36.92c-.25.26-.56.38-.94.38c-.34 0-.63-.12-.86-.41c-.23-.29-.34-.59-.34-.93V9.5M13 5h1.95l.55 4.5c.08.42 0 .77-.29 1.07c-.26.3-.6.43-1.01.43c-.31 0-.59-.12-.84-.38A1.29 1.29 0 0 1 13 9.7M3 14.03V19c0 1.11.89 2 2 2h14a2 2 0 0 0 2-2v-4.95c-.55.58-1.25.91-2 .95c-1 .03-1.75-.26-2.46-.95c-.6.6-1.4.95-2.24.95c-.9 0-1.7-.36-2.3-.93c-.57.57-1.35.93-2.22.93c-.91 0-1.71-.35-2.31-.95c-.58.59-1.37.95-2.24.95c-.9 0-1.57-.35-2.23-.97Z\"/>"
+ },
+ {
+  "name": "mdi:cart",
+  "titleAr": "سلة المشتريات",
+  "titleEn": "Shopping Cart",
+  "category": "pos",
+  "keywords": "cart shopping basket عربة سلة مشتريات تسوق طلبات",
+  "body": "<path fill=\"currentColor\" d=\"M17 18c-1.11 0-2 .89-2 2a2 2 0 0 0 2 2a2 2 0 0 0 2-2a2 2 0 0 0-2-2M1 2v2h2l3.6 7.59l-1.36 2.45c-.15.28-.24.61-.24.96a2 2 0 0 0 2 2h12v-2H7.42a.25.25 0 0 1-.25-.25c0-.05.01-.09.03-.12L8.1 13h7.45c.75 0 1.41-.42 1.75-1.03l3.58-6.47c.07-.16.12-.33.12-.5a1 1 0 0 0-1-1H5.21l-.94-2M7 18c-1.11 0-2 .89-2 2a2 2 0 0 0 2 2a2 2 0 0 0 2-2a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:cart-check",
+  "titleAr": "إتمام الطلب",
+  "titleEn": "Cart Check",
+  "category": "pos",
+  "keywords": "cart check done order سلة مكتملة إتمام بيع شراء",
+  "body": "<path fill=\"currentColor\" d=\"M9 20c0 1.1-.9 2-2 2s-2-.9-2-2s.9-2 2-2s2 .9 2 2m8-2c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m-9.8-3.2v-.1l.9-1.7h7.4c.7 0 1.4-.4 1.7-1l3.9-7l-1.7-1l-3.9 7h-7L4.3 2H1v2h2l3.6 7.6L5.2 14c-.1.3-.2.6-.2 1c0 1.1.9 2 2 2h12v-2H7.4c-.1 0-.2-.1-.2-.2M18 2.8l-1.4-1.4l-4.8 4.8l-2.6-2.6L7.8 5l4 4L18 2.8Z\"/>"
+ },
+ {
+  "name": "mdi:barcode-scan",
+  "titleAr": "قارئ الباركود",
+  "titleEn": "Barcode Scanner",
+  "category": "pos",
+  "keywords": "barcode scan reader باركود مسح قراءة باركود منتجات",
+  "body": "<path fill=\"currentColor\" d=\"M4 6h2v12H4V6m3 0h1v12H7V6m2 0h3v12H9V6m4 0h1v12h-1V6m3 0h2v12h-2V6m3 0h1v12h-1V6M2 4v4H0V4a2 2 0 0 1 2-2h4v2H2m20-2a2 2 0 0 1 2 2v4h-2V4h-4V2h4M2 16v4h4v2H2a2 2 0 0 1-2-2v-4h2m20 4v-4h2v4a2 2 0 0 1-2 2h-4v-2h4Z\"/>"
+ },
+ {
+  "name": "mdi:qrcode-scan",
+  "titleAr": "مسح رمز QR",
+  "titleEn": "QR Code Scan",
+  "category": "pos",
+  "keywords": "qrcode scan qr كود كيو ار فاتورة إلكترونية مسح",
+  "body": "<path fill=\"currentColor\" d=\"M4 4h6v6H4V4m16 0v6h-6V4h6m-6 11h2v-2h-2v-2h2v2h2v-2h2v2h-2v2h2v3h-2v2h-2v-2h-3v2h-2v-4h3v-1m2 0v3h2v-3h-2M4 20v-6h6v6H4M6 6v2h2V6H6m10 0v2h2V6h-2M6 16v2h2v-2H6m-2-5h2v2H4v-2m5 0h4v4h-2v-2H9v-2m2-5h2v4h-2V6M2 2v4H0V2a2 2 0 0 1 2-2h4v2H2m20-2a2 2 0 0 1 2 2v4h-2V2h-4V0h4M2 18v4h4v2H2a2 2 0 0 1-2-2v-4h2m20 4v-4h2v4a2 2 0 0 1-2 2h-4v-2h4Z\"/>"
+ },
+ {
+  "name": "mdi:receipt",
+  "titleAr": "الفواتير والإيصالات",
+  "titleEn": "Receipt",
+  "category": "pos",
+  "keywords": "receipt invoice bill فاتورة إيصال سند قبض طباعة",
+  "body": "<path fill=\"currentColor\" d=\"m3 22l1.5-1.5L6 22l1.5-1.5L9 22l1.5-1.5L12 22l1.5-1.5L15 22l1.5-1.5L18 22l1.5-1.5L21 22V2l-1.5 1.5L18 2l-1.5 1.5L15 2l-1.5 1.5L12 2l-1.5 1.5L9 2L7.5 3.5L6 2L4.5 3.5L3 2\"/>"
+ },
+ {
+  "name": "mdi:tag",
+  "titleAr": "التسعير والباركود",
+  "titleEn": "Price Tag",
+  "category": "pos",
+  "keywords": "tag price label سعر تسعير بطاقة صنف ملصق",
+  "body": "<path fill=\"currentColor\" d=\"M5.5 7A1.5 1.5 0 0 1 4 5.5A1.5 1.5 0 0 1 5.5 4A1.5 1.5 0 0 1 7 5.5A1.5 1.5 0 0 1 5.5 7m15.91 4.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.11 0-2 .89-2 2v7c0 .55.22 1.05.59 1.41l8.99 9c.37.36.87.59 1.42.59c.55 0 1.05-.23 1.41-.59l7-7c.37-.36.59-.86.59-1.41c0-.56-.23-1.06-.59-1.42Z\"/>"
+ },
+ {
+  "name": "mdi:sale",
+  "titleAr": "العروض والخصومات",
+  "titleEn": "Discount & Sale",
+  "category": "pos",
+  "keywords": "sale discount offer تخفيض خصم عرض تنزيلات بروموكود",
+  "body": "<path fill=\"currentColor\" d=\"m18.65 2.85l.61 3.86l3.51 1.79L21 12l1.78 3.5l-3.54 1.79l-.61 3.86l-3.89-.61l-2.77 2.76l-2.78-2.8l-3.86.64l-.62-3.89l-3.49-1.78L3 11.97L1.23 8.5l3.51-1.81l.61-3.83l3.87.64L12 .69l2.77 2.77l3.88-.61M9.5 7A1.5 1.5 0 0 0 8 8.5A1.5 1.5 0 0 0 9.5 10A1.5 1.5 0 0 0 11 8.5A1.5 1.5 0 0 0 9.5 7m5 7a1.5 1.5 0 0 0-1.5 1.5a1.5 1.5 0 0 0 1.5 1.5a1.5 1.5 0 0 0 1.5-1.5a1.5 1.5 0 0 0-1.5-1.5m-6.09 3L17 8.41L15.59 7L7 15.59L8.41 17Z\"/>"
+ },
+ {
+  "name": "mdi:currency-usd",
+  "titleAr": "عملات ومدفوعات",
+  "titleEn": "Currency",
+  "category": "pos",
+  "keywords": "currency usd money dollar عملة دولار فلوس مدفوعات",
+  "body": "<path fill=\"currentColor\" d=\"M7 15h2c0 1.08 1.37 2 3 2s3-.92 3-2c0-1.1-1.04-1.5-3.24-2.03C9.64 12.44 7 11.78 7 9c0-1.79 1.47-3.31 3.5-3.82V3h3v2.18C15.53 5.69 17 7.21 17 9h-2c0-1.08-1.37-2-3-2s-3 .92-3 2c0 1.1 1.04 1.5 3.24 2.03C14.36 11.56 17 12.22 17 15c0 1.79-1.47 3.31-3.5 3.82V21h-3v-2.18C8.47 18.31 7 16.79 7 15Z\"/>"
+ },
+ {
+  "name": "mdi:cash",
+  "titleAr": "الدفع النقدي",
+  "titleEn": "Cash",
+  "category": "pos",
+  "keywords": "cash money paper نقد كاش سيولة دراهم أموال",
+  "body": "<path fill=\"currentColor\" d=\"M3 6h18v12H3V6m9 3a3 3 0 0 1 3 3a3 3 0 0 1-3 3a3 3 0 0 1-3-3a3 3 0 0 1 3-3M7 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2H7Z\"/>"
+ },
+ {
+  "name": "mdi:cash-multiple",
+  "titleAr": "إدارة النقدية",
+  "titleEn": "Cash Multiple",
+  "category": "pos",
+  "keywords": "cash multiple صندوق خزينة يومية نقدية ميزانية",
+  "body": "<path fill=\"currentColor\" d=\"M5 6h18v12H5V6m9 3a3 3 0 0 1 3 3a3 3 0 0 1-3 3a3 3 0 0 1-3-3a3 3 0 0 1 3-3M9 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2H9m-8 2h2v10h16v2H1V10Z\"/>"
+ },
+ {
+  "name": "mdi:credit-card",
+  "titleAr": "مدفوعات إلكترونية",
+  "titleEn": "Credit Card",
+  "category": "pos",
+  "keywords": "credit card payment مدى فيزا بطاقة بنكية دفع شبكة",
+  "body": "<path fill=\"currentColor\" d=\"M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 7H4V8h16Z\"/>"
+ },
+ {
+  "name": "mdi:wallet",
+  "titleAr": "المحفظة الإلكترونية",
+  "titleEn": "Digital Wallet",
+  "category": "pos",
+  "keywords": "wallet balance credit محفظة رصيد حساب إيداع",
+  "body": "<path fill=\"currentColor\" d=\"M21 18v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1h-9a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2m0-2h10V8H12m4 5.5a1.5 1.5 0 0 1-1.5-1.5a1.5 1.5 0 0 1 1.5-1.5a1.5 1.5 0 0 1 1.5 1.5a1.5 1.5 0 0 1-1.5 1.5Z\"/>"
+ },
+ {
+  "name": "mdi:bank",
+  "titleAr": "الحسابات البنكية",
+  "titleEn": "Bank",
+  "category": "pos",
+  "keywords": "bank account transfer بنك مصرف تحويل بنكي حساب",
+  "body": "<path fill=\"currentColor\" d=\"M11.5 1L2 6v2h19V6m-5 4v7h3v-7M2 22h19v-3H2m8-9v7h3v-7m-9 0v7h3v-7H4Z\"/>"
+ },
+ {
+  "name": "mdi:scale",
+  "titleAr": "الميزان الإلكتروني",
+  "titleEn": "Digital Scale",
+  "category": "pos",
+  "keywords": "scale weight gram ميزان وزن جرام كيلو لحوم خضار",
+  "body": "<path fill=\"currentColor\" d=\"m8.46 15.06l-1.41 1.41l-1.37-1.37A7.941 7.941 0 0 0 4.06 19H6v2H2v-1c0-4.84 3.44-8.87 8-9.8v-2L2 5V3h20v2l-8 3.2v2c4.56.93 8 4.96 8 9.8v1h-4v-2h1.94a7.941 7.941 0 0 0-1.62-3.9l-1.37 1.37l-1.41-1.41l1.37-1.38A7.976 7.976 0 0 0 13 12.06V14h-2v-1.94c-1.46.18-2.8.76-3.91 1.62l1.37 1.38M12 18a2 2 0 0 1 2 2a2 2 0 0 1-2 2c-.32 0-.62-.07-.88-.21L7.27 20l3.85-1.79c.26-.14.56-.21.88-.21Z\"/>"
+ },
+ {
+  "name": "mdi:truck-delivery",
+  "titleAr": "الشحن والتوصيل",
+  "titleEn": "Delivery Truck",
+  "category": "pos",
+  "keywords": "delivery truck shipping شحن توصيل ديليفري مندوب نقل",
+  "body": "<path fill=\"currentColor\" d=\"M3 4a2 2 0 0 0-2 2v11h2a3 3 0 0 0 3 3a3 3 0 0 0 3-3h6a3 3 0 0 0 3 3a3 3 0 0 0 3-3h2v-5l-3-4h-3V4m-7 2l4 4l-4 4v-3H4V9h6m7 .5h2.5l1.97 2.5H17M6 15.5A1.5 1.5 0 0 1 7.5 17A1.5 1.5 0 0 1 6 18.5A1.5 1.5 0 0 1 4.5 17A1.5 1.5 0 0 1 6 15.5m12 0a1.5 1.5 0 0 1 1.5 1.5a1.5 1.5 0 0 1-1.5 1.5a1.5 1.5 0 0 1-1.5-1.5a1.5 1.5 0 0 1 1.5-1.5Z\"/>"
+ },
+ {
+  "name": "mdi:package-variant-closed",
+  "titleAr": "إدارة المخزون",
+  "titleEn": "Inventory Package",
+  "category": "pos",
+  "keywords": "package box inventory warehouse مخزون مستودع طرد بضائع",
+  "body": "<path fill=\"currentColor\" d=\"M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18c-.21 0-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18c.21 0 .41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9M12 4.15l-1.89 1.07L16 8.61l1.96-1.11L12 4.15M6.04 7.5L12 10.85l1.96-1.1l-5.88-3.4L6.04 7.5M5 15.91l6 3.38v-6.71L5 9.21v6.7m14 0v-6.7l-6 3.37v6.71l6-3.38Z\"/>"
+ },
+ {
+  "name": "mdi:monitor",
+  "titleAr": "شاشة وحاسوب",
+  "titleEn": "Monitor",
+  "category": "tech",
+  "keywords": "monitor screen desktop pc شاشة حاسوب كمبيوتر مكتبي عرض",
+  "body": "<path fill=\"currentColor\" d=\"M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:laptop",
+  "titleAr": "حاسوب محمول",
+  "titleEn": "Laptop",
+  "category": "tech",
+  "keywords": "laptop portable notebook لابتوب جهاز متنقل محمول",
+  "body": "<path fill=\"currentColor\" d=\"M4 6h16v10H4m16 2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2H0v2h24v-2h-4Z\"/>"
+ },
+ {
+  "name": "mdi:tablet",
+  "titleAr": "أجهزة لوحية (تابلت)",
+  "titleEn": "Tablet",
+  "category": "tech",
+  "keywords": "tablet ipad touch تابلت ايباد لوحي لمس",
+  "body": "<path fill=\"currentColor\" d=\"M19 18H5V6h14m2-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:cellphone",
+  "titleAr": "تطبيقات الجوال",
+  "titleEn": "Mobile App",
+  "category": "tech",
+  "keywords": "cellphone mobile phone smartphone جوال هاتف موبايل ذكي",
+  "body": "<path fill=\"currentColor\" d=\"M17 19H7V5h10m0-4H7c-1.11 0-2 .89-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:printer",
+  "titleAr": "طابعات وتقارير",
+  "titleEn": "Printer",
+  "category": "tech",
+  "keywords": "printer print paper طابعة تقارير ورق طباعة ليزر",
+  "body": "<path fill=\"currentColor\" d=\"M18 3H6v4h12m1 5a1 1 0 0 1-1-1a1 1 0 0 1 1-1a1 1 0 0 1 1 1a1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3Z\"/>"
+ },
+ {
+  "name": "mdi:printer-pos",
+  "titleAr": "طابعة الفواتير الحرارية",
+  "titleEn": "POS Receipt Printer",
+  "category": "tech",
+  "keywords": "printer pos thermal receipt طابعة فواتير حرارية كاشير إيصالات",
+  "body": "<path fill=\"currentColor\" d=\"M18 10H6a2 2 0 0 0-2 2v7h16v-7a2 2 0 0 0-2-2m0 4h-4v-2h4m-1-3H7V4h10Z\"/>"
+ },
+ {
+  "name": "mdi:database",
+  "titleAr": "قواعد البيانات",
+  "titleEn": "Database",
+  "category": "tech",
+  "keywords": "database data storage sql قاعدة بيانات حفظ بيانات أرشفة",
+  "body": "<path fill=\"currentColor\" d=\"M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4s8-1.79 8-4s-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4Z\"/>"
+ },
+ {
+  "name": "mdi:server",
+  "titleAr": "خوادم مستقرة",
+  "titleEn": "Server",
+  "category": "tech",
+  "keywords": "server hosting network خادم سيرفر استضافة استقرار شبكة",
+  "body": "<path fill=\"currentColor\" d=\"M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9v2m0 8h1v-2H9v2m0 8h1v-2H9v2M5 3v2h2V3H5m0 8v2h2v-2H5m0 8v2h2v-2H5Z\"/>"
+ },
+ {
+  "name": "mdi:cloud",
+  "titleAr": "حلول سحابية",
+  "titleEn": "Cloud System",
+  "category": "tech",
+  "keywords": "cloud saas online سحابة نظام سحابي أونلاين كلاود",
+  "body": "<path fill=\"currentColor\" d=\"M6.5 20q-2.28 0-3.89-1.57Q1 16.85 1 14.58q0-1.95 1.17-3.48q1.18-1.53 3.08-1.95q.63-2.3 2.5-3.72Q9.63 4 12 4q2.93 0 4.96 2.04Q19 8.07 19 11q1.73.2 2.86 1.5q1.14 1.28 1.14 3q0 1.88-1.31 3.19T18.5 20Z\"/>"
+ },
+ {
+  "name": "mdi:cloud-sync",
+  "titleAr": "مزامنة فورية",
+  "titleEn": "Cloud Sync",
+  "category": "tech",
+  "keywords": "cloud sync real-time مزامنة فورية تحديث سحابي ربط لحظي",
+  "body": "<path fill=\"currentColor\" d=\"M13 17.5c0 .89.18 1.73.5 2.5h-7c-1.5 0-2.81-.5-3.89-1.57C1.54 17.38 1 16.09 1 14.58c0-1.3.39-2.46 1.17-3.48S4 9.43 5.25 9.15c.42-1.53 1.25-2.77 2.5-3.72S10.42 4 12 4c1.95 0 3.6.68 4.96 2.04C18.32 7.4 19 9.05 19 11h.1c-3.4.23-6.1 3.05-6.1 6.5m6-4V12l-2.25 2.25L19 16.5V15a2.5 2.5 0 0 1 2.5 2.5c0 .4-.09.78-.26 1.12l1.09 1.09c.42-.63.67-1.39.67-2.21c0-2.21-1.79-4-4-4m0 6.5a2.5 2.5 0 0 1-2.5-2.5c0-.4.09-.78.26-1.12l-1.09-1.09c-.42.63-.67 1.39-.67 2.21c0 2.21 1.79 4 4 4V23l2.25-2.25L19 18.5V20Z\"/>"
+ },
+ {
+  "name": "mdi:cloud-upload",
+  "titleAr": "نسخ احتياطي آمن",
+  "titleEn": "Cloud Backup",
+  "category": "tech",
+  "keywords": "cloud upload backup نسخ احتياطي حفظ أمان رفع",
+  "body": "<path fill=\"currentColor\" d=\"M11 20H6.5q-2.28 0-3.89-1.57Q1 16.85 1 14.58q0-1.95 1.17-3.48q1.18-1.53 3.08-1.95q.63-2.3 2.5-3.72Q9.63 4 12 4q2.93 0 4.96 2.04Q19 8.07 19 11q1.73.2 2.86 1.5q1.14 1.28 1.14 3q0 1.88-1.31 3.19T18.5 20H13v-7.15l1.6 1.55L16 13l-4-4l-4 4l1.4 1.4l1.6-1.55Z\"/>"
+ },
+ {
+  "name": "mdi:wifi",
+  "titleAr": "اتصال شبكي فائق",
+  "titleEn": "WiFi",
+  "category": "tech",
+  "keywords": "wifi wireless internet network واي فاي شبكة إنترنت اتصال",
+  "body": "<path fill=\"currentColor\" d=\"m12 21l3.6-4.8c-1-.75-2.25-1.2-3.6-1.2s-2.6.45-3.6 1.2L12 21m0-18C7.95 3 4.21 4.34 1.2 6.6L3 9c2.5-1.88 5.62-3 9-3s6.5 1.12 9 3l1.8-2.4C19.79 4.34 16.05 3 12 3m0 6c-2.7 0-5.19.89-7.2 2.4l1.8 2.4C8.1 12.67 9.97 12 12 12c2.03 0 3.9.67 5.4 1.8l1.8-2.4C17.19 9.89 14.7 9 12 9Z\"/>"
+ },
+ {
+  "name": "mdi:bluetooth",
+  "titleAr": "اتصال بلوتوث",
+  "titleEn": "Bluetooth",
+  "category": "tech",
+  "keywords": "bluetooth connect wireless بلوتوث اتصال لاسلكي أجهزة",
+  "body": "<path fill=\"currentColor\" d=\"M14.88 16.29L13 18.17v-3.76m0-8.58l1.88 1.88L13 9.58m4.71-1.87L12 2h-1v7.58L6.41 5L5 6.41L10.59 12L5 17.58L6.41 19L11 14.41V22h1l5.71-5.71l-4.3-4.29l4.3-4.29Z\"/>"
+ },
+ {
+  "name": "mdi:cpu-64-bit",
+  "titleAr": "معالجة عالية السرعة",
+  "titleEn": "Fast CPU",
+  "category": "tech",
+  "keywords": "cpu processor chip معالج سرعة معالجة بيانات تقنية حديثة",
+  "body": "<path fill=\"currentColor\" d=\"M9 3v2H7a2 2 0 0 0-2 2v2H3v2h2v2H3v2h2v2a2 2 0 0 0 2 2h2v2h2v-2h2v2h2v-2h2a2 2 0 0 0 2-2v-2h2v-2h-2v-2h2V9h-2V7a2 2 0 0 0-2-2h-2V3h-2v2h-2V3M8 9h3.5v1.5h-3v.75h2a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m4.5 0H14v2h1.5V9H17v6h-1.5v-2.5h-3m-4 .25v.75H10v-.75\"/>"
+ },
+ {
+  "name": "mdi:harddisk",
+  "titleAr": "سعة تخزينية غير محدودة",
+  "titleEn": "Storage Hard Disk",
+  "category": "tech",
+  "keywords": "harddisk storage capacity قرص صلب مساحة تخزين هارد",
+  "body": "<path fill=\"currentColor\" d=\"M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m6 2a6 6 0 0 0-6 6c0 3.31 2.69 6 6.1 6l-.88-2.23a1.01 1.01 0 0 1 .37-1.37l.86-.5a1.01 1.01 0 0 1 1.37.37l1.92 2.42A5.977 5.977 0 0 0 18 10a6 6 0 0 0-6-6m0 5a1 1 0 0 1 1 1a1 1 0 0 1-1 1a1 1 0 0 1-1-1a1 1 0 0 1 1-1m-5 9a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1m5.09-4.73l2.49 6.31l2.59-1.5l-4.22-5.31l-.86.5Z\"/>"
+ },
+ {
+  "name": "mdi:power-plug",
+  "titleAr": "ربط وتكامل API",
+  "titleEn": "Plugin & API",
+  "category": "tech",
+  "keywords": "power plug integration api ربط تكامل برامج قابس ملحق",
+  "body": "<path fill=\"currentColor\" d=\"M16 7V3h-2v4h-4V3H8v4C7 7 6 8 6 9v5.5L9.5 18v3h5v-3l3.5-3.5V9c0-1-1-2-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:chart-bar",
+  "titleAr": "تقارير بيانية",
+  "titleEn": "Bar Chart",
+  "category": "analytics",
+  "keywords": "chart bar statistics reports رسم بياني أعمدة تقارير إحصاء",
+  "body": "<path fill=\"currentColor\" d=\"M22 21H2V3h2v16h2v-9h4v9h2V6h4v13h2v-5h4v7Z\"/>"
+ },
+ {
+  "name": "mdi:chart-line",
+  "titleAr": "مؤشرات الأداء",
+  "titleEn": "Line Chart",
+  "category": "analytics",
+  "keywords": "chart line analytics kpi مؤشر أداء نمو بياني خطي",
+  "body": "<path fill=\"currentColor\" d=\"m16 11.78l4.24-7.33l1.73 1l-5.23 9.05l-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8l6.5 3.78Z\"/>"
+ },
+ {
+  "name": "mdi:chart-pie",
+  "titleAr": "توزيع المبيعات",
+  "titleEn": "Pie Chart",
+  "category": "analytics",
+  "keywords": "chart pie distribution نسبة توزيع قطاعات مبيعات رسم دائري",
+  "body": "<path fill=\"currentColor\" d=\"M11 2v20c-5.1-.5-9-4.8-9-10s3.9-9.5 9-10m2 0v9h9c-.5-4.8-4.2-8.5-9-9m0 11v9c4.7-.5 8.5-4.2 9-9h-9Z\"/>"
+ },
+ {
+  "name": "mdi:chart-timeline-variant",
+  "titleAr": "تقارير تفصيلية",
+  "titleEn": "Timeline Analytics",
+  "category": "analytics",
+  "keywords": "timeline stats analytics تقرير زمني فترات أرباح تفصيلي",
+  "body": "<path fill=\"currentColor\" d=\"m3 14l.5.07L8.07 9.5a1.95 1.95 0 0 1 .52-1.91c.78-.79 2.04-.79 2.82 0c.53.52.7 1.26.52 1.91l2.57 2.57l.5-.07c.18 0 .35 0 .5.07l3.57-3.57C19 8.35 19 8.18 19 8a2 2 0 0 1 2-2a2 2 0 0 1 2 2a2 2 0 0 1-2 2c-.18 0-.35 0-.5-.07l-3.57 3.57c.07.15.07.32.07.5a2 2 0 0 1-2 2a2 2 0 0 1-2-2l.07-.5l-2.57-2.57c-.32.07-.68.07-1 0L4.93 15.5L5 16a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2Z\"/>"
+ },
+ {
+  "name": "mdi:trending-up",
+  "titleAr": "نمو مستمر للأرباح",
+  "titleEn": "Trending Up",
+  "category": "analytics",
+  "keywords": "trending up growth profit نمو أرباح تصاعد تطور زيادة مبيعات",
+  "body": "<path fill=\"currentColor\" d=\"m16 6l2.29 2.29l-4.88 4.88l-4-4L2 16.59L3.41 18l6-6l4 4l6.3-6.29L22 12V6h-6Z\"/>"
+ },
+ {
+  "name": "mdi:finance",
+  "titleAr": "إدارة مالية متكاملة",
+  "titleEn": "Finance & Accounting",
+  "category": "analytics",
+  "keywords": "finance money accounting مالية محاسبة قيود أرباح خسائر",
+  "body": "<path fill=\"currentColor\" d=\"m6 16.5l-3 2.94V11h3m5 3.66l-1.57-1.34L8 14.64V7h3m5 6l-3 3V3h3m2.81 9.81L17 11h5v5l-1.79-1.79L13 21.36l-3.47-3.02L5.75 22H3l6.47-6.34L13 18.64\"/>"
+ },
+ {
+  "name": "mdi:calculator",
+  "titleAr": "حسابات دقيقة",
+  "titleEn": "Calculator",
+  "category": "analytics",
+  "keywords": "calculator math calculate آلة حاسبة حساب دقيق ضرائب ضريبة",
+  "body": "<path fill=\"currentColor\" d=\"M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m0 2v4h10V4H7m0 6v2h2v-2H7m4 0v2h2v-2h-2m4 0v2h2v-2h-2m-8 4v2h2v-2H7m4 0v2h2v-2h-2m4 0v2h2v-2h-2m-8 4v2h2v-2H7m4 0v2h2v-2h-2m4 0v2h2v-2h-2Z\"/>"
+ },
+ {
+  "name": "mdi:file-document",
+  "titleAr": "فواتير ومستندات",
+  "titleEn": "Documents",
+  "category": "analytics",
+  "keywords": "file document pdf report مستند وثيقة ملف أوراق عقود",
+  "body": "<path fill=\"currentColor\" d=\"M13 9h5.5L13 3.5V9M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.11.89-2 2-2m9 16v-2H6v2h9m3-4v-2H6v2h12Z\"/>"
+ },
+ {
+  "name": "mdi:clipboard-text",
+  "titleAr": "جرد وقوائم أعمال",
+  "titleEn": "Audit & Checklist",
+  "category": "analytics",
+  "keywords": "clipboard checklist audit جرد تقرير متابعة قائمة مهام",
+  "body": "<path fill=\"currentColor\" d=\"M17 9H7V7h10m0 6H7v-2h10m-3 6H7v-2h7M12 3a1 1 0 0 1 1 1a1 1 0 0 1-1 1a1 1 0 0 1-1-1a1 1 0 0 1 1-1m7 0h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:briefcase",
+  "titleAr": "إدارة الأعمال",
+  "titleEn": "Business Suitcase",
+  "category": "analytics",
+  "keywords": "briefcase business work حقيبة أعمال شركات مؤسسات إدارة",
+  "body": "<path fill=\"currentColor\" d=\"M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8c0-1.11.89-2 2-2h4V4c0-1.11.89-2 2-2m4 4V4h-4v2h4Z\"/>"
+ },
+ {
+  "name": "mdi:poll",
+  "titleAr": "استطلاعات وإحصائيات",
+  "titleEn": "Poll & Stats",
+  "category": "analytics",
+  "keywords": "poll vote survey stats إحصاء استبيان بيانات أرقام",
+  "body": "<path fill=\"currentColor\" d=\"M3 22V8h4v14H3m7 0V2h4v20h-4m7 0v-8h4v8h-4Z\"/>"
+ },
+ {
+  "name": "mdi:table",
+  "titleAr": "جداول تفصيلية",
+  "titleEn": "Data Tables",
+  "category": "analytics",
+  "keywords": "table spreadsheet excel جداول بيانات إكسل تصدير قيود",
+  "body": "<path fill=\"currentColor\" d=\"M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2m0 4v4h6V8H5m8 0v4h6V8h-6m-8 6v4h6v-4H5m8 0v4h6v-4h-6Z\"/>"
+ },
+ {
+  "name": "mdi:account",
+  "titleAr": "حسابات المستخدمين",
+  "titleEn": "User Account",
+  "category": "users",
+  "keywords": "user account profile شخص مستخدم حساب عميل فرد",
+  "body": "<path fill=\"currentColor\" d=\"M12 4a4 4 0 0 1 4 4a4 4 0 0 1-4 4a4 4 0 0 1-4-4a4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4Z\"/>"
+ },
+ {
+  "name": "mdi:account-group",
+  "titleAr": "إدارة فريق العمل",
+  "titleEn": "Staff & Team",
+  "category": "users",
+  "keywords": "team staff group users موظفين كادر فريق عمل مستخدمين متعددين",
+  "body": "<path fill=\"currentColor\" d=\"M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9A3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42c-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3a3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3a3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.536 5.536 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13v-1.75M0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9c-.59.68-.95 1.62-.95 2.65V20H0m24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65c2.56.34 4.45 1.51 4.45 2.9V20Z\"/>"
+ },
+ {
+  "name": "mdi:account-tie",
+  "titleAr": "صلاحيات المدراء",
+  "titleEn": "Managers & Roles",
+  "category": "users",
+  "keywords": "manager boss admin tie مدير مسؤول صلاحيات إشراف أدمن",
+  "body": "<path fill=\"currentColor\" d=\"M12 3c2.21 0 4 1.79 4 4s-1.79 4-4 4s-4-1.79-4-4s1.79-4 4-4m4 10.54c0 1.06-.28 3.53-2.19 6.29L13 15l.94-1.88c-.62-.07-1.27-.12-1.94-.12s-1.32.05-1.94.12L11 15l-.81 4.83C8.28 17.07 8 14.6 8 13.54c-2.39.7-4 1.96-4 3.46v4h16v-4c0-1.5-1.6-2.76-4-3.46Z\"/>"
+ },
+ {
+  "name": "mdi:account-multiple-check",
+  "titleAr": "إدارة العملاء والموردين",
+  "titleEn": "Clients & Vendors",
+  "category": "users",
+  "keywords": "clients customers vendors عملاء موردين قاعدة زبائن ولاء",
+  "body": "<path fill=\"currentColor\" d=\"M19 17v2H7v-2s0-4 6-4s6 4 6 4m-3-9a3 3 0 1 0-3 3a3 3 0 0 0 3-3m3.2 5.06A5.6 5.6 0 0 1 21 17v2h3v-2s0-3.45-4.8-3.94M18 5a2.91 2.91 0 0 0-.89.14a5 5 0 0 1 0 5.72A2.91 2.91 0 0 0 18 11a3 3 0 0 0 0-6M7.34 8.92l1.16 1.41l-4.75 4.75l-2.75-3l1.16-1.16l1.59 1.58l3.59-3.58\"/>"
+ },
+ {
+  "name": "mdi:face-agent",
+  "titleAr": "خدمة عملاء ممتازة",
+  "titleEn": "Customer Support",
+  "category": "users",
+  "keywords": "agent customer service support خدمة عملاء ممثل دعم استفسارات",
+  "body": "<path fill=\"currentColor\" d=\"M18.72 14.76c.35-.85.54-1.76.54-2.76c0-.72-.11-1.41-.3-2.05c-.65.15-1.33.23-2.04.23A9.07 9.07 0 0 1 9.5 6.34a9.21 9.21 0 0 1-4.73 4.88c-.04.25-.04.52-.04.78A7.27 7.27 0 0 0 12 19.27c1.05 0 2.06-.23 2.97-.64c.57 1.09.83 1.63.81 1.63c-1.64.55-2.91.82-3.78.82c-2.42 0-4.73-.95-6.43-2.66a9.03 9.03 0 0 1-2.24-3.69H2v-4.55h1.09a9.09 9.09 0 0 1 15.33-4.6a8.991 8.991 0 0 1 2.47 4.6H22v4.55h-.06L18.38 18l-5.3-.6v-1.67h4.83l.81-.97m-9.45-2.99c.3 0 .59.12.8.34a1.136 1.136 0 0 1 0 1.6c-.21.21-.5.33-.8.33c-.63 0-1.14-.5-1.14-1.13c0-.63.51-1.14 1.14-1.14m5.45 0c.63 0 1.13.51 1.13 1.14c0 .63-.5 1.13-1.13 1.13c-.63 0-1.14-.5-1.14-1.13a1.14 1.14 0 0 1 1.14-1.14Z\"/>"
+ },
+ {
+  "name": "mdi:headset",
+  "titleAr": "دعم فني متواصل 24/7",
+  "titleEn": "Technical Support",
+  "category": "users",
+  "keywords": "headset support call center سماعة مركز اتصال مساعدة فنية",
+  "body": "<path fill=\"currentColor\" d=\"M12 1c-5 0-9 4-9 9v7a3 3 0 0 0 3 3h3v-8H5v-2a7 7 0 0 1 7-7a7 7 0 0 1 7 7v2h-4v8h4v1h-7v2h6a3 3 0 0 0 3-3V10c0-5-4.03-9-9-9Z\"/>"
+ },
+ {
+  "name": "mdi:phone",
+  "titleAr": "اتصال هاتفي مباشر",
+  "titleEn": "Phone Call",
+  "category": "users",
+  "keywords": "phone call hotline هاتف اتصال رقم موحد مكالمة مباشر",
+  "body": "<path fill=\"currentColor\" d=\"M17 19H7V5h10m0-4H7c-1.11 0-2 .89-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:email",
+  "titleAr": "مراسلات بريدية",
+  "titleEn": "Email Messaging",
+  "category": "users",
+  "keywords": "email mail envelope بريد إلكتروني رسائل إيميل إشعارات",
+  "body": "<path fill=\"currentColor\" d=\"m20 8l-8 5l-8-5V6l8 5l8-5m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:message-text",
+  "titleAr": "رسائل نصية SMS",
+  "titleEn": "SMS Messages",
+  "category": "users",
+  "keywords": "sms message text chat رسالة نصية قصيرة تنبيهات عملاء",
+  "body": "<path fill=\"currentColor\" d=\"M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2M6 9h12v2H6m8 3H6v-2h8m4-4H6V6h12\"/>"
+ },
+ {
+  "name": "mdi:chat",
+  "titleAr": "محادثة فورية",
+  "titleEn": "Live Chat",
+  "category": "users",
+  "keywords": "chat live talk شات دردشة حوار محادثة فورية",
+  "body": "<path fill=\"currentColor\" d=\"M12 3c5.5 0 10 3.58 10 8s-4.5 8-10 8c-1.24 0-2.43-.18-3.53-.5C5.55 21 2 21 2 21c2.33-2.33 2.7-3.9 2.75-4.5C3.05 15.07 2 13.13 2 11c0-4.42 4.5-8 10-8Z\"/>"
+ },
+ {
+  "name": "mdi:handshake",
+  "titleAr": "شراكات واتفاقيات",
+  "titleEn": "Partnership",
+  "category": "users",
+  "keywords": "handshake partner deal شراكة اتفاقية تعاون مصافحة نجاح",
+  "body": "<path fill=\"currentColor\" d=\"M11 6h3l3.29-3.3a1 1 0 0 1 1.42 0l2.58 2.59a1 1 0 0 1 0 1.41L19 9h-8v2a1 1 0 0 1-1 1a1 1 0 0 1-1-1V8a2 2 0 0 1 2-2m-6 5v4l-2.29 2.29a1 1 0 0 0 0 1.41l2.58 2.59a1 1 0 0 0 1.42 0L11 17h4a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h-7v1a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9Z\"/>"
+ },
+ {
+  "name": "mdi:help-circle",
+  "titleAr": "مركز المساعدة والأسئلة",
+  "titleEn": "Help & FAQ",
+  "category": "users",
+  "keywords": "help faq questions مساعدة أسئلة شائعة استفسار دليل استخدام",
+  "body": "<path fill=\"currentColor\" d=\"m15.07 11.25l-.9.92C13.45 12.89 13 13.5 13 15h-2v-.5c0-1.11.45-2.11 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41a2 2 0 0 0-2-2a2 2 0 0 0-2 2H8a4 4 0 0 1 4-4a4 4 0 0 1 4 4a3.2 3.2 0 0 1-.93 2.25M13 19h-2v-2h2M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10c0-5.53-4.5-10-10-10Z\"/>"
+ },
+ {
+  "name": "mdi:cog",
+  "titleAr": "إعدادات وتخصيص",
+  "titleEn": "Settings & Config",
+  "category": "security",
+  "keywords": "cog gear settings config تروس إعدادات ضبط خيارات تخصيص",
+  "body": "<path fill=\"currentColor\" d=\"M12 15.5A3.5 3.5 0 0 1 8.5 12A3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5a3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97c0-.33-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1c0 .33.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.66Z\"/>"
+ },
+ {
+  "name": "mdi:tune",
+  "titleAr": "تخصيص متقدم",
+  "titleEn": "Customization Tune",
+  "category": "security",
+  "keywords": "tune slider filter تخصيص دقيق تحكم معايير فلاتر",
+  "body": "<path fill=\"currentColor\" d=\"M3 17v2h6v-2H3M3 5v2h10V5H3m10 16v-2h8v-2h-8v-2h-2v6h2M7 9v2H3v2h4v2h2V9H7m14 4v-2H11v2h10m-6-4h2V7h4V5h-4V3h-2v6Z\"/>"
+ },
+ {
+  "name": "mdi:tools",
+  "titleAr": "صيانة وأدوات",
+  "titleEn": "Tools & Maintenance",
+  "category": "security",
+  "keywords": "tools repair maintenance أدوات عدة تصليح صيانة تحديث",
+  "body": "<path fill=\"currentColor\" d=\"m21.71 20.29l-1.42 1.42a1 1 0 0 1-1.41 0L7 9.85A3.81 3.81 0 0 1 6 10a4 4 0 0 1-3.78-5.3l2.54 2.54l.53-.53l1.42-1.42l.53-.53L4.7 2.22A4 4 0 0 1 10 6a3.81 3.81 0 0 1-.15 1l11.86 11.88a1 1 0 0 1 0 1.41M2.29 18.88a1 1 0 0 0 0 1.41l1.42 1.42a1 1 0 0 0 1.41 0l5.47-5.46l-2.83-2.83M20 2l-4 2v2l-2.17 2.17l2 2L18 8h2l2-4Z\"/>"
+ },
+ {
+  "name": "mdi:shield",
+  "titleAr": "حماية وتشفير البيانات",
+  "titleEn": "Security Shield",
+  "category": "security",
+  "keywords": "shield security safe protect حماية تشفير أمان درع وقاية",
+  "body": "<path fill=\"currentColor\" d=\"M12 1L3 5v6c0 5.55 3.84 10.74 9 12c5.16-1.26 9-6.45 9-12V5l-9-4Z\"/>"
+ },
+ {
+  "name": "mdi:lock",
+  "titleAr": "أمان وسرية تامة",
+  "titleEn": "Lock & Privacy",
+  "category": "security",
+  "keywords": "lock secure password قفل سرية كلمة مرور خصوصية",
+  "body": "<path fill=\"currentColor\" d=\"M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10A10 10 0 0 0 12 2m4.2 14.2L11 13V7h1.5v5.2l4.5 2.7l-.8 1.3Z\"/>"
+ },
+ {
+  "name": "mdi:key",
+  "titleAr": "مفاتيح وصلاحيات الدخول",
+  "titleEn": "Access Keys",
+  "category": "security",
+  "keywords": "key access authentication مفتاح صلاحية دخول تفويض",
+  "body": "<path fill=\"currentColor\" d=\"m21.34 10.35l-.07-.07l-.09-.09L18 7V6a.5.5 0 0 0-.5-.5c-.14 0-.28.06-.37.16L13.46 9H7c-.68 0-1.31.35-1.68.92l-2.7 2.67c-.33.45-.23 1.07.22 1.41c.34.24.81.25 1.16 0l1-.93V19h3v-4h5v4h3v-5.17c0-.53.21-1.04.59-1.41L18 11l2 1c.15.08.32.13.5.13c.6-.02 1.09-.52 1.08-1.13c-.01-.24-.08-.47-.24-.65Z\"/>"
+ },
+ {
+  "name": "mdi:security",
+  "titleAr": "نظام حماية متكامل",
+  "titleEn": "Full Security",
+  "category": "security",
+  "keywords": "security badge safe نظام أمني حماية متقدمة استقرار",
+  "body": "<path fill=\"currentColor\" d=\"M12 12h7c-.53 4.11-3.28 7.78-7 8.92V12H5V6.3l7-3.11M12 1L3 5v6c0 5.55 3.84 10.73 9 12c5.16-1.27 9-6.45 9-12V5l-9-4Z\"/>"
+ },
+ {
+  "name": "mdi:eye",
+  "titleAr": "مراقبة وشفافية",
+  "titleEn": "Monitoring & Logs",
+  "category": "security",
+  "keywords": "eye view watch surveillance عين مراقبة سجل عمليات شفافية",
+  "body": "<path fill=\"currentColor\" d=\"M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10a10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8a8 8 0 0 1-8 8a8 8 0 0 1-8-8a8 8 0 0 1 8-8m0 2a6 6 0 0 0-6 6a6 6 0 0 0 6 6a6 6 0 0 0 6-6a6 6 0 0 0-6-6m0 2a4 4 0 0 1 4 4a4 4 0 0 1-4 4a4 4 0 0 1-4-4a4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2a2 2 0 0 0 2 2a2 2 0 0 0 2-2a2 2 0 0 0-2-2Z\"/>"
+ },
+ {
+  "name": "mdi:refresh",
+  "titleAr": "تحديثات دورية مجانية",
+  "titleEn": "Auto Updates",
+  "category": "security",
+  "keywords": "refresh reload update sync تحديث دوري تجديد تلقائي مستمر",
+  "body": "<path fill=\"currentColor\" d=\"M17.65 6.35A7.958 7.958 0 0 0 12 4a8 8 0 0 0-8 8a8 8 0 0 0 8 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 12 18a6 6 0 0 1-6-6a6 6 0 0 1 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35Z\"/>"
+ },
+ {
+  "name": "mdi:download",
+  "titleAr": "تصدير وتنزيل البيانات",
+  "titleEn": "Download & Export",
+  "category": "security",
+  "keywords": "download export save تحميل تنزيل تصدير ملفات استخراج",
+  "body": "<path fill=\"currentColor\" d=\"M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7l7-7Z\"/>"
+ },
+ {
+  "name": "mdi:upload",
+  "titleAr": "استيراد سهل للمنتجات",
+  "titleEn": "Upload & Import",
+  "category": "security",
+  "keywords": "upload import file رفع استيراد ملفات إضافة سريعة",
+  "body": "<path fill=\"currentColor\" d=\"M9 16v-6H5l7-7l7 7h-4v6H9m-4 4v-2h14v2H5Z\"/>"
+ },
+ {
+  "name": "mdi:clock-outline",
+  "titleAr": "توفير الوقت والجهد",
+  "titleEn": "Time Saving",
+  "category": "security",
+  "keywords": "clock time fast 24/7 وقت ساعة سرعة توفير زمن إنجاز",
+  "body": "<path fill=\"currentColor\" d=\"M12 20a8 8 0 0 0 8-8a8 8 0 0 0-8-8a8 8 0 0 0-8 8a8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10a10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67l-.75 1.23L11 13V7h1.5Z\"/>"
+ },
+ {
+  "name": "mdi:calendar",
+  "titleAr": "جدولة ومواعيد دقيقة",
+  "titleEn": "Calendar & Scheduling",
+  "category": "security",
+  "keywords": "calendar schedule date تقويم مواعيد جدول تواريخ حجوزات",
+  "body": "<path fill=\"currentColor\" d=\"M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1m-1 11h-5v5h5v-5Z\"/>"
+ },
+ {
+  "name": "mdi:speedometer",
+  "titleAr": "أداء عالي السرعة",
+  "titleEn": "High Performance",
+  "category": "security",
+  "keywords": "speedometer speed performance عداد سرعة كفاءة خفة أداء",
+  "body": "<path fill=\"currentColor\" d=\"M12 16a3 3 0 0 1-3-3c0-1.12.61-2.1 1.5-2.61l9.71-5.62l-5.53 9.58c-.5.98-1.51 1.65-2.68 1.65m0-13c1.81 0 3.5.5 4.97 1.32l-2.1 1.21C14 5.19 13 5 12 5a8 8 0 0 0-8 8c0 2.21.89 4.21 2.34 5.65h.01c.39.39.39 1.02 0 1.41c-.39.39-1.03.39-1.42.01A9.969 9.969 0 0 1 2 13A10 10 0 0 1 12 3m10 10c0 2.76-1.12 5.26-2.93 7.07c-.39.38-1.02.38-1.41-.01a.996.996 0 0 1 0-1.41A7.95 7.95 0 0 0 20 13c0-1-.19-2-.54-2.9L20.67 8C21.5 9.5 22 11.18 22 13Z\"/>"
+ }
+]

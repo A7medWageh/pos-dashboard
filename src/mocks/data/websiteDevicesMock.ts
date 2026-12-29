@@ -1,0 +1,148 @@
+export interface MockWebsiteDevice {
+  id: string;
+  image?: string;
+  titleAr: string;
+  titleEn: string;
+  shortDescAr: string;
+  shortDescEn: string;
+  descriptionAr: string;
+  descriptionEn: string;
+  contentAr: string;
+  contentEn: string;
+  showOnWebsite: boolean;
+  status: 'نشط' | 'غير نشط';
+}
+
+export const initialWebsiteDevices: MockWebsiteDevice[] = [
+  {
+    id: '1',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'شاشة كاشير لمس متطورة ومقاومة للسوائل',
+    shortDescEn: 'Advanced touchscreen POS hardware',
+    descriptionAr: 'جهاز نقطة بيع متكامل مصمم للبيئات التجارية الكثيفة',
+    descriptionEn: 'Integrated POS hardware designed for retail',
+    contentAr: 'المواصفات التقنية الكاملة',
+    contentEn: 'Full technical specifications',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '2',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'شاشات مطبخ وأجهزة استقبال الطلبات',
+    shortDescEn: 'Kitchen display systems and tablets',
+    descriptionAr: 'أجهزة مخصصة لسرعة نقل الطلبات بين النادل والمطبخ',
+    descriptionEn: 'Dedicated devices for seamless order flow',
+    contentAr: 'محتوى الأجهزة',
+    contentEn: 'Hardware content',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '3',
+    titleAr: 'طابعة إيصالات',
+    titleEn: 'Receipt Printer',
+    shortDescAr: 'طباعة سريعة وموثوقة',
+    shortDescEn: 'Fast and reliable printing',
+    descriptionAr: 'طابعة حرارية سريعة تدعم التوصيل عبر الشبكة والبلوتوث',
+    descriptionEn: 'Fast thermal receipt printer with LAN and Bluetooth',
+    contentAr: 'مواصفات الطابعة الحرارية',
+    contentEn: 'Thermal printer specifications',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '4',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'شاشة كاشير متطورة',
+    shortDescEn: 'Advanced POS screen',
+    descriptionAr: 'جهاز نقطة بيع متكامل',
+    descriptionEn: 'Integrated POS hardware',
+    contentAr: 'المواصفات التقنية',
+    contentEn: 'Full specs',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '5',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'شاشات مطبخ ذكية',
+    shortDescEn: 'Kitchen display systems',
+    descriptionAr: 'أجهزة مخصصة لسرعة نقل الطلبات',
+    descriptionEn: 'Dedicated devices',
+    contentAr: 'محتوى الأجهزة',
+    contentEn: 'Hardware content',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '6',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'شاشة كاشير متطورة',
+    shortDescEn: 'Advanced POS screen',
+    descriptionAr: 'جهاز نقطة بيع متكامل',
+    descriptionEn: 'Integrated POS hardware',
+    contentAr: 'المواصفات التقنية',
+    contentEn: 'Full specs',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '7',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'شاشات مطبخ ذكية',
+    shortDescEn: 'Kitchen display systems',
+    descriptionAr: 'أجهزة مخصصة لسرعة نقل الطلبات',
+    descriptionEn: 'Dedicated devices',
+    contentAr: 'محتوى الأجهزة',
+    contentEn: 'Hardware content',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '8',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'شاشة كاشير متطورة',
+    shortDescEn: 'Advanced POS screen',
+    descriptionAr: 'جهاز نقطة بيع متكامل',
+    descriptionEn: 'Integrated POS hardware',
+    contentAr: 'المواصفات التقنية',
+    contentEn: 'Full specs',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '9',
+    titleAr: 'إدارة المطاعم',
+    titleEn: 'Restaurant Management',
+    shortDescAr: 'شاشات مطبخ ذكية',
+    shortDescEn: 'Kitchen display systems',
+    descriptionAr: 'أجهزة مخصصة لسرعة نقل الطلبات',
+    descriptionEn: 'Dedicated devices',
+    contentAr: 'محتوى الأجهزة',
+    contentEn: 'Hardware content',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+  {
+    id: '10',
+    titleAr: 'نقطة البيع',
+    titleEn: 'Point of Sale',
+    shortDescAr: 'شاشة كاشير متطورة',
+    shortDescEn: 'Advanced POS screen',
+    descriptionAr: 'جهاز نقطة بيع متكامل',
+    descriptionEn: 'Integrated POS hardware',
+    contentAr: 'المواصفات التقنية',
+    contentEn: 'Full specs',
+    showOnWebsite: true,
+    status: 'نشط',
+  },
+];
+

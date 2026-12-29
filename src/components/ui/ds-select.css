@@ -1,0 +1,105 @@
+/* Controlled select dropdown mirroring Vuetify's outlined compact select. */
+.ds-select {
+  position: relative;
+  inline-size: 100%;
+}
+
+.ds-select__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  inline-size: 100%;
+  block-size: var(--ds-control-h);
+  padding-block: 0;
+  padding-inline: 12px 10px;
+  border: 1px solid var(--ds-input);
+  border-radius: var(--ds-radius);
+  background: transparent;
+  color: var(--ds-fg);
+  font-family: inherit;
+  font-size: 14px;
+  text-align: start;
+  cursor: pointer;
+  transition: border-color 0.15s var(--ds-ease-enter), box-shadow 0.15s var(--ds-ease-enter);
+}
+
+.ds-select__trigger:hover {
+  border-color: var(--ds-muted-fg);
+}
+
+.ds-select__trigger--active,
+.ds-select__trigger:focus-visible {
+  border-color: var(--ds-primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ds-primary) 18%, transparent);
+  outline: none;
+}
+
+.ds-select__trigger--error {
+  border-color: var(--ds-destructive) !important;
+}
+
+.ds-select__trigger:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ds-select__value,
+.ds-select__placeholder {
+  overflow: hidden;
+  min-inline-size: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ds-select__placeholder {
+  color: var(--ds-muted-fg);
+}
+
+.ds-select__chevron {
+  flex-shrink: 0;
+  color: var(--ds-muted-fg);
+  transition: transform 0.2s ease;
+}
+
+.ds-select__chevron--open {
+  transform: rotate(180deg);
+}
+
+.ds-select__menu {
+  z-index: 10050;
+  overflow-y: auto;
+  padding-block: 4px;
+  border: 1px solid var(--ds-border);
+  border-radius: var(--ds-radius);
+  background: var(--ds-popover);
+  box-shadow: var(--ds-shadow-md);
+}
+
+.ds-select__option {
+  display: flex;
+  align-items: center;
+  inline-size: 100%;
+  min-block-size: 36px;
+  padding-block: 6px;
+  padding-inline: 12px;
+  border: none;
+  background: transparent;
+  color: var(--ds-fg);
+  font-family: inherit;
+  font-size: 14px;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ds-select__option:hover,
+.ds-select__option:focus-visible {
+  background: var(--ds-accent);
+  outline: none;
+}
+
+.ds-select__option--selected {
+  background: var(--ds-primary-soft);
+  color: var(--ds-primary);
+  font-weight: 600;
+}

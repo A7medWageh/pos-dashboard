@@ -1,0 +1,161 @@
+{
+  "data": [
+    {
+      "slug": "apps",
+      "title": "العنوان",
+      "description": "<h2>ربط زبير معا برنامج <span style=\"color: rgb(0, 102, 204);\">حل المحاسبي ربط</span> زبير معا برنامج حل <span style=\"color: rgb(153, 51, 255);\">المحاسبي</span></h2><p><br></p>",
+      "short_description": "العنوان العنوان",
+      "content": "ربط زبير معا برنامج حل المحاسبي",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": [
+        "https://pos-media-dev.s3.eu-central-1.amazonaws.com/media/205/project-residential-threshold-2.jpg",
+        "https://pos-media-dev.s3.eu-central-1.amazonaws.com/media/206/project-residential-threshold-2.jpg"
+      ],
+      "translation": {
+        "title": { "ar": "العنوان الحالي", "en": "العنوان" },
+        "description": {
+          "ar": "<h2>ربط زبير معا برنامج <span style=\"color: rgb(0, 102, 204);\">حل المحاسبي ربط</span> زبير معا برنامج حل <span style=\"color: rgb(153, 51, 255);\">المحاسبي</span></h2><p><br></p>",
+          "en": "<h2>ربط زبير معا برنامج <span style=\"color: rgb(0, 102, 204);\">حل المحاسبي ربط</span> زبير معا برنامج حل <span style=\"color: rgb(153, 51, 255);\">المحاسبي</span></h2><p><br></p>"
+        },
+        "content": { "ar": "ربط زبير معا برنامج حل المحاسبي", "en": "ربط زبير معا برنامج حل المحاسبي" },
+        "short_description": { "ar": "العنوان العنوان", "en": "العنوان العنوان" }
+      },
+      "created_at": "2026-10-11T22:20:22.000000Z"
+    },
+    {
+      "slug": "emad",
+      "title": "emad",
+      "description": "<p>emad</p>",
+      "short_description": "emad",
+      "content": "emad",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": ["https://pos-media-dev.s3.eu-central-1.amazonaws.com/media/202/pexels-kienvirak-36928647.jpg"],
+      "translation": {
+        "title": { "ar": "العماد", "en": "emad" },
+        "description": { "ar": "<p>العماد</p>", "en": "<p>emad</p>" },
+        "content": { "ar": "العماد", "en": "emad" },
+        "short_description": { "ar": "العماد", "en": "emad" }
+      },
+      "created_at": "2026-07-20T15:27:14.000000Z"
+    },
+    {
+      "slug": "ssssd",
+      "title": "test",
+      "description": "<p>test</p>",
+      "short_description": "test",
+      "content": "test",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": ["https://pos-media-dev.s3.eu-central-1.amazonaws.com/media/193/about-ceo.png"],
+      "translation": {
+        "title": { "ar": "test", "en": "test" },
+        "description": { "ar": "<p>test</p>", "en": "<p>test</p>" },
+        "content": { "ar": "test", "en": "test" },
+        "short_description": { "ar": "test", "en": "test" }
+      },
+      "created_at": "2026-06-23T00:50:13.000000Z"
+    },
+    {
+      "slug": "sadasdas",
+      "title": "asdasd",
+      "description": "<p>asdasd</p>",
+      "short_description": "aasdasd",
+      "content": "dasdasdasd",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": [],
+      "translation": {
+        "title": { "ar": "asdasd", "en": "asdasd" },
+        "description": { "ar": "<p>asdas</p>", "en": "<p>asdasd</p>" },
+        "content": { "ar": "asdasdas", "en": "dasdasdasd" },
+        "short_description": { "ar": "dasdasd", "en": "aasdasd" }
+      },
+      "created_at": "2026-06-17T14:57:44.000000Z"
+    },
+    {
+      "slug": "gfhftgh",
+      "title": "fghfh",
+      "description": "<p>hggfhf</p>",
+      "short_description": "fghgfh",
+      "content": "ghfhg",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": [],
+      "translation": {
+        "title": { "ar": "ghfh", "en": "fghfh" },
+        "description": { "ar": "<p>hgfghf</p>", "en": "<p>hggfhf</p>" },
+        "content": { "ar": "hfghf", "en": "ghfhg" },
+        "short_description": { "ar": "fhghfh", "en": "fghgfh" }
+      },
+      "created_at": "2026-06-17T09:10:11.000000Z"
+    },
+    {
+      "slug": "hfgfgh",
+      "title": "ghgf",
+      "description": "<p>fghfh اتانت</p>",
+      "short_description": "fghfghf",
+      "content": "fghfg",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": [],
+      "translation": {
+        "title": { "ar": "fghfgh", "en": "ghgf" },
+        "description": { "ar": "<p>بلاباب</p>", "en": "<p>fghfh اتانت</p>" },
+        "content": { "ar": "fghfg", "en": "fghfg" },
+        "short_description": { "ar": "fghfg", "en": "fghfghf" }
+      },
+      "created_at": "2026-06-17T09:09:41.000000Z"
+    },
+    {
+      "slug": "hgffgh",
+      "title": "fghfghf",
+      "description": "<p>fghfhf</p>",
+      "short_description": "fhfh",
+      "content": "fhghfhf",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": [],
+      "translation": {
+        "title": { "ar": "fghfh", "en": "fghfghf" },
+        "description": { "ar": "<p>fhfhfgh</p>", "en": "<p>fghfhf</p>" },
+        "content": { "ar": "fhghfh", "en": "fhghfhf" },
+        "short_description": { "ar": "fhgfghf", "en": "fhfh" }
+      },
+      "created_at": "2026-06-17T09:08:55.000000Z"
+    },
+    {
+      "slug": "rabeq",
+      "title": "anwnwn",
+      "description": "<p>anwnwn</p>",
+      "short_description": "anwnwn",
+      "content": "anwnwn",
+      "order": 1,
+      "is_active": true,
+      "image": "",
+      "images": ["https://pos-media-dev.s3.eu-central-1.amazonaws.com/media/147/31530356_bird_2.jpg"],
+      "translation": {
+        "title": { "ar": "anwnwn", "en": "anwnwn" },
+        "description": { "ar": "<p>anwnwn</p>", "en": "<p>anwnwn</p>" },
+        "content": { "ar": "anwnwn", "en": "anwnwn" },
+        "short_description": { "ar": "anwnwn", "en": "anwnwn" }
+      },
+      "created_at": "2026-06-15T07:47:29.000000Z"
+    }
+  ],
+  "paginate": {
+    "count": 8,
+    "total": 8,
+    "per_page": 9,
+    "current_page": 1,
+    "last_page": 1
+  }
+}

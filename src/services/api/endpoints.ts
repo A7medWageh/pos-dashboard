@@ -1,0 +1,148 @@
+export const API_ENDPOINTS = {
+  AUTH: {
+    LOGIN: '/auth/login',
+    LOGOUT: '/auth/logout',
+    USER: '/auth/user',
+  },
+  USERS: {
+    LIST: '/user/users',
+    DETAIL: (id: string | number) => `/user/users/${id}`,
+  },
+  DASHBOARD: {
+    CARDS: '/statistic/dashboard/cards',
+    SALES_TRENDS: '/statistic/dashboard/sales-trends',
+    SUBSCRIPTIONS_BREAKDOWN: '/statistic/dashboard/subscriptions-breakdown',
+    LATEST_SUBSCRIPTIONS: '/statistic/dashboard/latest-subscriptions',
+    INACTIVE_USERS: '/statistic/dashboard/inactive-users',
+    LATEST_SUPPORT_TICKETS: '/statistic/dashboard/latest-support-tickets',
+  },
+  TENANTS: {
+    LIST: '/tenancy/tenants',
+    DETAIL: (id: string | number) => `/tenancy/tenants/${id}`,
+    STATUS: '/tenancy/tenants-status',
+    ASSIGN_FEATURES: (id: string | number) => `/tenancy/tenant/${id}/assign-features`,
+    SETTINGS: (id: string | number) => `/tenancy-setting/${id}/settings`,
+    ADMIN_PASSWORD_RESETS: (id: string | number) => `/tenancy/tenants/${id}/admin-password-resets`,
+    FACTORY_RESETS: (id: string | number) => `/tenancy/tenants/${id}/factory-resets`,
+  },
+  SUBSCRIPTIONS: {
+    DETAIL: (id: string | number) => `/subscription/${id}/subscription`,
+    HISTORY: (id: string | number) => `/subscription/${id}/subscription_history`,
+  },
+  FEATURES: {
+    LIST: '/feature-toggle/features',
+    DETAIL: (id: string | number) => `/feature-toggle/features/${id}`,
+  },
+  COUPONS: {
+    LIST: '/coupon/coupon',
+    DETAIL: (id: string | number) => `/coupon/coupon/${id}`,
+    USAGES: (id: string | number) => `/coupon/coupon/${id}/usages`,
+    BENEFICIARIES: '/coupon/coupon-beneficiaries',
+    APPLICABLE_MODELS: '/coupon/applicable-models',
+  },
+  INVOICE_TEMPLATES: {
+    LIST: '/sale/sales-invoice-templates',
+    ACTIVE: '/sale/sales-invoice-template',
+    PREVIEWS: '/sale/sales-invoice-template-previews',
+    PREVIEW: (id: string | number) => `/sale/sales-invoice-template-previews/${id}`,
+  },
+  WHATSAPP: {
+    STATUS: '/whats-app/account/status',
+    QR_CODE: '/whats-app/account/qr-code',
+    LOGOUT: '/whats-app/account/logout',
+  },
+  NOTIFICATIONS: {
+    LIST: '/notification',
+    UNREAD_COUNT: '/notification/unread-count',
+    READ: (id: string | number) => `/notification/${id}/read`,
+    READ_ALL: '/notification/read-all',
+  },
+  SUPPORT_TICKETS: {
+    LIST: '/support-ticket/support-tickets',
+    DETAIL: (id: string | number) => `/support-ticket/support-tickets/${id}`,
+  },
+  WEB_SETTINGS: {
+    LIST: '/web-setting/webSettings',
+    PACKAGES_PLANS: '/web-setting/packages-plans',
+    GOOGLE_TAG: '/web-setting/google-tag',
+    SNAP_PIXEL: '/web-setting/snap-pixel',
+    HEADER: '/web-setting/header',
+    ABOUT_US: '/web-setting/about-us',
+  },
+  SECTIONS: {
+    LIST: '/website-section/website_sections',
+    DETAIL: (id: string | number) => `/website-section/website_sections/${id}`,
+  },
+  MILESTONES: {
+    LIST: '/company-milestone/company-milestones',
+    DETAIL: (id: string | number) => `/company-milestone/company-milestones/${id}`,
+  },
+  TEAM_MEMBERS: {
+    LIST: '/team-member/team-members',
+    DETAIL: (id: string | number) => `/team-member/team-members/${id}`,
+  },
+  ADVANTAGES: {
+    LIST: '/advantage/advantages',
+    DETAIL: (id: string | number) => `/advantage/advantages/${id}`,
+    BY_SLUG: (slug: string) => `/advantage/advantages/${slug}`,
+  },
+  WEBSITE_APPS: {
+    LIST: '/applications-section/applications-section',
+    DETAIL: (id: string | number) => `/applications-section/applications-section/${id}`,
+    SLUGS: '/applications-section/applications-slugs',
+    PLANS: '/applications-section/application-plans',
+  },
+  DEVICES: {
+    LIST: '/devices/devices',
+    DETAIL: (id: string | number) => `/devices/devices/${id}`,
+  },
+  PACKAGES: {
+    LIST: '/package/packages',
+    DETAIL: (id: string | number) => `/package/packages/${id}`,
+    ALL: '/package/all-packages',
+    REORDER: '/package/packages/reorder',
+    FEATURE_SLUGS: '/package/feature-slugs',
+    FEATURES: '/package/features',
+    FEATURE_DETAIL: (id: string | number) => `/package/features/${id}`,
+    FEATURE_SUBSCRIBERS: (id: string | number) => `/package/features/${id}/subscribers`,
+  },
+  AREAS_OF_WORK: {
+    LIST: '/area-of-work/area_of_works',
+    DETAIL: (id: string | number) => `/area-of-work/area_of_works/${id}`,
+  },
+  BLOG: {
+    LIST: '/blog/blogs',
+    DETAIL: (id: string | number) => `/blog/blogs/${id}`,
+    CATEGORIES: '/blog-category/blog-categories',
+    CATEGORY_DETAIL: (id: string | number) => `/blog-category/blog-categories/${id}`,
+  },
+  FAQ: {
+    LIST: '/f-a-q/faqs/admin',
+    ROOT: '/f-a-q/faqs',
+    DETAIL: (id: string | number) => `/f-a-q/faqs/${id}`,
+  },
+  TESTIMONIALS: {
+    LIST: '/testimonial/testimonials',
+    DETAIL: (id: string | number) => `/testimonial/testimonials/${id}`,
+  },
+  PARTNERS: {
+    LIST: '/partner/partners',
+    DETAIL: (id: string | number) => `/partner/partners/${id}`,
+  },
+  NEWSLETTER: {
+    LIST: '/newsletter/newsletter-subscribers',
+    DETAIL: (id: string | number) => `/newsletter/newsletter-subscribers/${id}`,
+  },
+  GOOGLE_ANALYTICS: {
+    OVERVIEW: '/google-analytics/overview',
+    VISITORS_TREND: '/google-analytics/visitors-trend',
+    USER_TYPES: '/google-analytics/user-types',
+    TOP_PAGES: '/google-analytics/top-pages',
+    TRAFFIC_SOURCES: '/google-analytics/traffic-sources',
+    COUNTRIES: '/google-analytics/countries',
+    DEVICES: '/google-analytics/devices',
+    REALTIME: '/google-analytics/realtime',
+    SETTINGS: '/google-analytics/settings',
+  },
+  SEARCH: '/search',
+} as const;

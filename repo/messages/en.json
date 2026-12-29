@@ -1,0 +1,81 @@
+{
+  "locale": { "dir": "ltr" },
+  "site": { "name": "7L" },
+  "navbar": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Our Services",
+    "features": "Features",
+    "pricing": "Pricing",
+    "apps": "Apps",
+    "devices": "Devices",
+    "industries": "Industries",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "login": "Login",
+    "getStarted": "Get Started Free"
+  },
+  "footer": {
+    "about": "7L Accounting System is an integrated platform for managing all financial operations for companies and institutions efficiently and professionally.",
+    "quickLinks": "Quick Links",
+    "helpCenter": "Help Center",
+    "contact": "Contact Us",
+    "followUs": "Follow Us:",
+    "copyright": "© 2025 7L Technology. All rights reserved.",
+    "services": "Our Services",
+    "ppf": "FAQ",
+    "nano": "Privacy Policy",
+    "insulation": "Terms of Use",
+    "polishing": "About Us",
+    "address": "Building 25, Al-Olaya District, Riyadh, Saudi Arabia",
+    "phoneLabel": "Phone:",
+    "emailLabel": "Email:",
+    "addressLabel": "Address:",
+    "website": "www.hal-sa.com",
+    "phone": "+966 50 000 0000"
+  },
+  "faq": {
+    "label": "Frequently Asked Questions",
+    "title": "These questions cover the most important inquiries and their answers to help you easily understand our services",
+    "subDescription": "We are committed to protecting user data privacy and handling information with full transparency and security",
+    "sectionTitle": "FAQ provides quick answers to the most common user inquiries",
+    "sectionSubDescription": "FAQ provides clear and detailed answers to the most common user inquiries to facilitate site usage and better understand its services",
+    "loadingData": "Loading questions...",
+    "noData": "No frequently asked questions available at the moment."
+  },
+  "privacy": {
+    "label": "Privacy Policy",
+    "title": "We are committed to protecting the privacy of user data and ensuring its safe and responsible use",
+    "sub_description": "We are committed to protecting user data privacy, and we work to collect and use information with full transparency and security, ensuring data confidentiality",
+    "sectionTitle": "We are committed to protecting user data privacy and handling information with the highest standards of security and confidentiality",
+    "sectionSubDescription": "The terms and conditions aim to clarify user rights and obligations, organize the use of site services, and ensure safe and fair usage that preserves the rights of all parties",
+    "loading": "Loading privacy policy..."
+  },
+  "terms": {
+    "label": "Terms & Conditions",
+    "title": "These terms and conditions govern the use of the website and its services, ensuring the rights of all parties",
+    "sub_description": "These terms and conditions outline the rules and regulations governing the use of the website and its services, aiming to protect the rights of all parties",
+    "sectionTitle": "The terms and conditions were established to organize the use of the website and ensure a safe and fair experience for all users",
+    "sectionSubDescription": "The terms and conditions aim to clarify user rights and obligations, organize the use of site services, and ensure safe and fair usage that preserves the rights of all parties",
+    "loading": "Loading terms and conditions..."
+  },
+  "home": {
+    "hero": {
+      "label": "Advanced Accounting Solutions in Saudi Arabia",
+      "title": "7L Accounting System gives you accurate and easy financial management through smart tools",
+      "description": "Control your financial operations from one place through an integrated accounting system that helps simplify procedures and reduce errors.",
+      "primaryBtn": "Start Free Now",
+      "secondaryBtn": "Subscribe Now",
+      "profileBtn": "My profile",
+      "trustedBy": "Trusted by leading brands"
+    },
+    "about": {
+      "label": "About Us",
+      "title": "7L Accounting System leads your business toward greater financial clarity",
+      "description": "A technology platform specialized in providing integrated accounting solutions that help companies manage their financial resources efficiently.",
+      "boxTitle": "7L Accounting System - complete financial control starts from a system designed for accuracy, speed, and confidence",
+      "boxDescription": "7L Accounting System provides an integrated platform for managing all financial operations for companies and institutions in Saudi Arabia.",
+      "moreBtn": "More Information"
+    }
+  }
+}

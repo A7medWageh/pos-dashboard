@@ -1,0 +1,523 @@
+@import './fonts.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: theme('colors.slate.200');
+  }
+  .dark * {
+    border-color: theme('colors.dark.border');
+  }
+
+  body {
+    font-feature-settings: normal;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+/* =========================================================================
+   Innovative & Smooth Page Navigation Transitions
+   ========================================================================= */
+
+@keyframes pageGlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.994);
+    filter: blur(4px);
+  }
+  50% {
+    filter: blur(1px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+}
+
+@keyframes staggerFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: pageGlideIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity, filter;
+}
+
+.animate-fade-up {
+  animation: staggerFadeUp 0.36s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
+}
+
+/* ---------- Google Analytics — tokens copied from the live app ---------- */
+.ga-page {
+  --ga-primary: #0d52d6;
+  --ga-primary-fg: #ffffff;
+  --ga-primary-soft: #eaf1fe;
+  --ga-success: #15803d;
+  --ga-success-soft: #f0fdf4;
+  --ga-destructive: #cf1f1f;
+  --ga-destructive-soft: #fef2f2;
+  --ga-warning: #b45309;
+  --ga-warning-soft: #fffbeb;
+  --ga-info: #26c6f9;
+  --ga-info-soft: #f0f9ff;
+  --ga-error: #cf1f1f;
+  --ga-purple: #9c27b0;
+  --ga-teal: #009688;
+  --ga-fg: #101828;
+  --ga-muted: #5f6577;
+  --ga-disabled: #a3aab8;
+  --ga-border: #e4e7ef;
+  --ga-card: #ffffff;
+  --ga-accent: #f3f5fa;
+  --ga-panel: #f3f5fa;
+  --ga-input: #d0d5e1;
+  --ga-radius-card: 18px;
+  --ga-shadow-xs: 0 1px 2px 0 rgb(13 35 90 / 5%);
+  --ga-shadow-sm: 0 1px 3px 0 rgb(13 35 90 / 6%), 0 6px 16px -8px rgb(13 35 90 / 12%);
+  --ga-shadow-md: 0 2px 6px -1px rgb(13 35 90 / 8%), 0 12px 28px -12px rgb(13 35 90 / 18%);
+  --ga-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark .ga-page {
+  --ga-primary: #7aa0e8;
+  --ga-primary-fg: #0b1530;
+  --ga-primary-soft: #1b2d57;
+  --ga-success: #22a355;
+  --ga-success-soft: #132619;
+  --ga-destructive: #ec5b60;
+  --ga-destructive-soft: #2f191a;
+  --ga-warning: #f5a524;
+  --ga-warning-soft: #30240e;
+  --ga-info: #26c6f9;
+  --ga-info-soft: #0c2533;
+  --ga-error: #ec5b60;
+  --ga-fg: #f5f7fb;
+  --ga-muted: #a3aab8;
+  --ga-disabled: #6f7684;
+  --ga-border: rgb(255 255 255 / 10%);
+  --ga-card: #161b28;
+  --ga-accent: #252d3e;
+  --ga-panel: #222a3a;
+  --ga-input: rgb(255 255 255 / 16%);
+  --ga-shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 30%);
+  --ga-shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 35%), 0 6px 16px -8px rgb(0 0 0 / 45%);
+  --ga-shadow-md: 0 2px 6px -1px rgb(0 0 0 / 40%), 0 12px 28px -12px rgb(0 0 0 / 55%);
+}
+
+.ga-page .ga-card {
+  background: var(--ga-card);
+  border: 1px solid var(--ga-border);
+  border-radius: var(--ga-radius-card);
+  box-shadow: var(--ga-shadow-xs);
+}
+
+/* Card component ships Tailwind dark utilities that win over the rule above. */
+.dark .ga-page .ga-card {
+  background-color: var(--ga-card);
+  border-color: var(--ga-border);
+}
+
+/* Vuetify tonal avatar: 12% tint of the theme colour. */
+.ga-page .ga-tonal {
+  background-color: color-mix(in srgb, currentcolor 12%, transparent);
+}
+
+/* v-progress-linear track: primary at 12%. */
+.ga-page .ga-track {
+  background-color: color-mix(in srgb, var(--ga-primary) 12%, transparent);
+}
+
+.ga-page .ga-card-title {
+  margin: 0;
+  color: var(--ga-fg);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ga-page .ga-overview-title {
+  margin: 0;
+  color: var(--ga-muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ga-page .ga-stat-card {
+  transition: box-shadow 0.15s var(--ga-ease);
+}
+
+.ga-page .ga-stat-card:hover {
+  box-shadow: var(--ga-shadow-sm);
+}
+
+.ga-page .ga-divider-dashed {
+  border-block-start: 1px dashed var(--ga-border);
+  font-size: 11px;
+}
+
+.ga-page .ga-live-pill {
+  border: 1px solid color-mix(in srgb, var(--ga-success) 25%, transparent);
+  background-color: var(--ga-success-soft);
+  color: var(--ga-success);
+  line-height: 1.2;
+}
+
+.ga-page .ga-live-pill--error {
+  border-color: color-mix(in srgb, var(--ga-destructive) 25%, transparent);
+  background-color: var(--ga-destructive-soft);
+  color: var(--ga-destructive);
+  cursor: pointer;
+}
+
+.ga-page .ga-live-dot {
+  block-size: 7px;
+  inline-size: 7px;
+  border-radius: 50%;
+  background-color: currentcolor;
+  box-shadow: 0 0 6px color-mix(in srgb, currentcolor 70%, transparent);
+  flex-shrink: 0;
+}
+
+.ga-page .ga-error-container {
+  border: 1px dashed color-mix(in srgb, var(--ga-destructive) 30%, transparent);
+  background-color: var(--ga-destructive-soft);
+  border-radius: 10px;
+}
+
+.ga-page .ga-empty {
+  padding-block: 24px;
+  text-align: center;
+  color: var(--ga-muted);
+}
+
+.ga-page .ga-legend-label {
+  color: var(--ga-muted);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.375;
+}
+
+.ga-page .ga-legend-dot {
+  display: inline-block;
+  block-size: 12px;
+  inline-size: 12px;
+  border-radius: 50%;
+}
+
+.ga-page .ga-field {
+  border: 1px solid var(--ga-input);
+  border-radius: 10px;
+  background: var(--ga-card);
+  color: var(--ga-fg);
+}
+
+.ga-page .ga-field:focus-within {
+  border-color: var(--ga-primary);
+}
+
+.ga-page .ga-primary-fill {
+  background-color: var(--ga-primary);
+  color: var(--ga-primary-fg);
+}
+
+.ga-page .ga-primary-fill:hover {
+  filter: brightness(0.94);
+}
+
+/* Material / Vuetify indeterminate circular progress */
+.ga-circular {
+  animation: ga-circular-rotate 1.4s linear infinite;
+  transform-origin: center;
+}
+
+.ga-circular circle {
+  animation: ga-circular-dash 1.4s ease-in-out infinite;
+}
+
+@keyframes ga-circular-rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ga-circular-dash {
+  0% {
+    stroke-dasharray: 1, 200;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 89, 200;
+    stroke-dashoffset: -35;
+  }
+  100% {
+    stroke-dasharray: 89, 200;
+    stroke-dashoffset: -124;
+  }
+}
+
+/* ---------- ds-dialog replica (live settings dialog) ---------- */
+.ga-scrim {
+  background: rgb(16 24 40 / 45%);
+}
+
+.dark .ga-scrim {
+  background: rgb(0 0 0 / 60%);
+}
+
+.ga-dialog {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: calc(100dvh - 32px);
+  border: 1px solid transparent;
+  border-radius: 22px;
+  background: var(--ga-card);
+  box-shadow: var(--ga-shadow-md);
+  color: var(--ga-fg);
+}
+
+.dark .ga-dialog {
+  border-color: var(--ga-border);
+}
+
+.ga-dialog__header {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-block-size: 56px;
+  padding-block: 12px;
+  padding-inline: 20px;
+  border-block-end: 1px solid var(--ga-border);
+}
+
+.ga-dialog__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+}
+
+.ga-dialog__title {
+  margin: 0;
+  color: var(--ga-fg);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: start;
+}
+
+.ga-dialog__subtitle {
+  margin: 0;
+  color: var(--ga-muted);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: start;
+}
+
+.ga-dialog__close {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  inline-size: 32px;
+  block-size: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ga-muted);
+  cursor: pointer;
+  transition: background-color 0.15s var(--ga-ease), color 0.15s var(--ga-ease);
+}
+
+.ga-dialog__close:hover {
+  background: var(--ga-accent);
+  color: var(--ga-fg);
+}
+
+.ga-dialog__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 16px;
+  min-block-size: 0;
+  overflow-y: auto;
+  padding: 20px;
+  color: var(--ga-fg);
+  overscroll-behavior: contain;
+}
+
+.ga-dialog__footer {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-block: 12px;
+  padding-inline: 20px;
+  border-block-start: 1px solid var(--ga-border);
+}
+
+.ga-panel {
+  padding: 14px 16px;
+  border: 1px solid var(--ga-border);
+  border-radius: 10px;
+  background: var(--ga-panel);
+  color: var(--ga-fg);
+}
+
+.ga-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  block-size: 24px;
+  padding-inline: 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.ga-pill--success {
+  background: var(--ga-success-soft);
+  color: var(--ga-success);
+}
+
+.ga-pill--warning {
+  background: var(--ga-warning-soft);
+  color: var(--ga-warning);
+}
+
+.ga-field-label {
+  display: block;
+  margin: 0;
+  color: var(--ga-fg);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: start;
+}
+
+.ga-hint {
+  margin: 0;
+  color: var(--ga-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: start;
+}
+
+.ga-textarea {
+  width: 100%;
+  border: 1px solid var(--ga-input);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ga-fg);
+  font-size: 14px;
+  line-height: 1.5;
+  padding-block: 7px;
+  padding-inline-start: 40px;
+  padding-inline-end: 36px;
+  resize: none;
+  transition: box-shadow 0.15s var(--ga-ease), border-color 0.15s var(--ga-ease);
+}
+
+.ga-textarea::placeholder {
+  color: var(--ga-muted);
+  opacity: 1;
+}
+
+.ga-textarea:focus {
+  outline: none;
+  border-color: var(--ga-primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ga-primary) 18%, transparent);
+}
+
+.ga-hover-tint:hover {
+  background: color-mix(in srgb, currentcolor 12%, transparent);
+}
+
+.ga-dialog__alert {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ga-error) 12%, transparent);
+  color: var(--ga-error);
+}
+
+.ga-dialog__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  block-size: 38px;
+  min-inline-size: 80px;
+  padding-inline: 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s var(--ga-ease), filter 0.15s var(--ga-ease);
+}
+
+.ga-dialog__btn:disabled {
+  cursor: not-allowed;
+}
+
+.ga-dialog__btn--outlined {
+  border: 1px solid var(--ga-input);
+  background: transparent;
+  color: var(--ga-fg);
+}
+
+.ga-dialog__btn--outlined:disabled {
+  color: color-mix(in srgb, var(--ga-fg) 26%, transparent);
+}
+
+.ga-dialog__btn--primary:disabled {
+  background: var(--ga-card);
+  color: color-mix(in srgb, var(--ga-fg) 26%, transparent);
+}
+
+.ga-dialog__btn--outlined:not(:disabled):hover {
+  background: var(--ga-accent);
+}
+
+.ga-dialog__btn--primary {
+  border: none;
+  background: var(--ga-primary);
+  color: var(--ga-primary-fg);
+}
+
+.ga-dialog__btn--primary:not(:disabled):hover {
+  filter: brightness(0.94);
+}
